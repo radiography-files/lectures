@@ -229,7 +229,7 @@
           "n": 7,
           "title": "Measurement System in Mechatronics",
           "file": "videos/mechatronics/lecture-07-measurement-system-in-mechatronics.mp4",
-          "dur": "10:17",
+          "dur": "10:18",
           "thumb": "thumbs/mechatronics-lecture-07.jpg",
           "desc": "محاضرة ٧: الـ measurement systems في الميكاترونيكس — ليه نظام القياس مهم (التحكم في العالم الفيزيائي، دقة القياس، تحويل الإشارات، والـ feedback للتحكم)، وأهدافه في المراقبة والتشخيص وتحسين الأداء والأمان وتحليل البيانات، ومثال الـ digital thermometer من الـ sensor للـ signal conditioning للـ ADC للعرض، والفرق بين analog و digital signals، وخطوات الـ signal conditioning (amplification و filtering و isolation و linearization والـ analog-to-digital conversion)، وتطبيقات طبية زي الـ pulse oximeter و ECG monitoring والـ ventilator والـ infusion pump."
         }

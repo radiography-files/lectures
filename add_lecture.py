@@ -39,7 +39,7 @@ subprocess.run(["cp", str(src), str(MEDIA_DIR / video_rel)], check=True)
 dur = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
                       "-of", "default=nw=1:nk=1", str(MEDIA_DIR / video_rel)],
                      capture_output=True, text=True, check=True).stdout.strip()
-secs = int(float(dur))
+secs = int(round(float(dur)))
 mmss = f"{secs//60}:{secs%60:02d}"
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "12", "-i", str(MEDIA_DIR / video_rel),
                 "-frames:v", "1", "-vf", "scale=640:-2", "-q:v", "5",
