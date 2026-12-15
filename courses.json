@@ -106,6 +106,15 @@
           "thumb": "thumbs/pathology-section-04.jpg",
           "desc": "سكشن ٤: أمراض العظام الأيضية — الـ osteoporosis وعلاماته الإشعاعية (osteopenia و cortical thinning و vertebral fractures والشكل الـ washed-out) والـ DXA و BMD، والـ osteomalacia والـ rickets (cupping و fraying في الـ metaphysis و Looser's zone والـ pseudofracture)، والـ Paget's disease (cortical thickening و bone enlargement و coarse trabeculae)، مع صور أشعة لكل حالة.",
           "note": "ملفك مرقّم ٤، والسلايد عند الدكتور مكتوب عليه Practical Session 3 — نفس المحتوى، والترقيم على الصفحة ماشي بترقيم ملفاتك."
+        },
+        {
+          "n": 5,
+          "title": "Bone Tumours",
+          "file": "videos/pathology/section-05-bone-tumours.mp4",
+          "dur": "39:51",
+          "thumb": "thumbs/pathology-section-05.jpg",
+          "desc": "سكشن ٥: أورام العظام، وماشي عليه بطريقة قراءة أي ليزيون سلايد بسلايد قبل ما يسمّي الأمراض: الـ site (epiphysis و metaphysis و diaphysis)، والـ nature (expanding أو destructive)، والـ zone of transition (narrow أو wide)، والـ margin والـ pattern of destruction، والـ periosteal reaction بأنواعه (continuous thick و laminated و spiculated)، وكثافة الليزيون (lucent أو sclerotic أو mixed) — وده اللي بيفرّق بيه بين benign و malignant. وبعد كده الأورام نفسها بالتفصيل: osteoma، والـ osteoid osteoma (nidus صغير محاط بـ sclerosis)، والـ osteochondroma (exostosis بعرق stalk)، والـ enchondroma (chondroid matrix و endosteal scalloping في عظام اليد والقدم)، والـ giant cell tumour (eccentric lytic في الـ epiphysio-metaphyseal)، والـ simple bone cyst، وبعدهم الخبيثة: osteosarcoma، والـ chondrosarcoma (popcorn calcification)، والـ multiple myeloma (punched-out lesions)، والـ bone metastases (lytic و sclerotic و mixed).",
+          "note": "السكشن ده أطول من الباقي لأنه بيبني طريقة قراءة الليزيون سلايد بسلايد قبل ما يدخل في الأورام نفسها."
         }
       ],
       "sections_gaps": [
