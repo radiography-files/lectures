@@ -389,6 +389,42 @@
           "dur": "9:03",
           "thumb": "thumbs/anatomy-lecture-07.jpg",
           "desc": "المحاضرة السابعة: مفصل الكاحل — أجزاء عظام الساق (medial malleolus و lateral malleolus والـ articular facets والـ fibular notch والـ malleolar fossa)، وعظام القدم (talus و calcaneus والـ cuboid والـ navicular والـ cuneiforms والـ metatarsals والـ phalanges)، ومفصل الكاحل بين الـ tibia والـ fibula والـ talus، وشكله في الـ AP والـ lateral view مع تسمية كل عظمة."
+        },
+        {
+          "n": 9,
+          "title": "المحاضرة ٩: الجمجمة والفك السفلي",
+          "file": "videos/anatomy/lecture-09.mp4",
+          "dur": "11:04",
+          "thumb": "thumbs/anatomy-lecture-09.jpg",
+          "desc": "المحاضرة التاسعة: الجمجمة والفك السفلي — عظام الجمجمة الـ 22 (21 عظمة ثابتة + mandible)، والـ sutures اللي بتربطهم كـ fibrous joints، والـ neurocranium و viscerocranium والـ calvaria، والـ normae الخمسة (verticalis و frontalis و lateralis و occipitalis و basalis) والـ coronal و sagittal و lambdoid sutures، وعظام الوجه والـ orbit والـ nasal bones والـ vomer والـ maxilla، وشكل الجمجمة في الـ AP view والخطوط اللي بتتشاف في الفيلم (sagittal suture و crista galli و cribriform plate و petrous ridge و maxillary sinus و nasal septum و base of skull)."
+        }
+      ],
+      "pending": [
+        8
+      ]
+    },
+    {
+      "slug": "radiation-physics",
+      "name": "Radiation Physics",
+      "ar": "فيزياء الأشعة",
+      "repo": "lectures",
+      "year": "current",
+      "lectures": [
+        {
+          "n": 1,
+          "title": "المحاضرة ١: مقدمة في فيزياء الأشعة وأقسام الأجهزة في قسم الأشعة",
+          "file": "videos/radiation-physics/lecture-01.mp4",
+          "dur": "13:47",
+          "thumb": "thumbs/radiation-physics-lecture-01.jpg",
+          "desc": "المحاضرة الأولى: مقدمة في فيزياء الأشعة — تعريف الإشعاع (emission و propagation للطاقة في الفراغ أو داخل مادة)، والفرق بين ionizing و non-ionizing radiation، والـ electromagnetic spectrum من radio waves لحد gamma rays، وأمثلة الإشعاع غير المؤين (UV و visible light و IR و microwaves) وفوائده وأخطاره، وأجهزة القسم غير المؤينة (MRI و ultrasound و optical imaging)، والإشعاع المؤين وتأثيره على الـ DNA، والـ PPE (lead apron و lead gloves و lead glasses و thyroid shield) والـ structural barriers، وقاعدة ALARA والـ inverse square law، وجدول أجهزة التصوير (CT و fluoroscopy و mammography و ultrasound) والـ generations بتاعة الـ CT، وأخيراً أنواع أشعة X: الـ low energy (soft X-rays) والـ high energy (hard X-rays) والـ photoelectric effect والـ Compton scatter."
+        },
+        {
+          "n": 2,
+          "title": "المحاضرة ٢: تصميم جهاز الأشعة السينية",
+          "file": "videos/radiation-physics/lecture-02.mp4",
+          "dur": "20:23",
+          "thumb": "thumbs/radiation-physics-lecture-02.jpg",
+          "desc": "المحاضرة الثانية: تصميم جهاز الأشعة السينية — الـ X-ray tube كـ diode: الـ cathode والـ filament (tungsten) والـ thermionic emission والـ focusing cup، والـ anode (tungsten target) والـ actual و effective focal spot والـ line focus principle والـ anode heel effect والـ rotating anode، والـ tube envelope والـ housing والـ shielding والـ filtration، والفرق بين filament current و tube current والـ saturation والـ space charge، وعلاقة الـ kVp بطاقة الفوتون والـ mA و mAs بعدد الفوتونات، وكفاءة إنتاج الأشعة (أقل من 1% X-rays والباقي heat)، والـ characteristic radiation والـ bremsstrahlung، وأسباب تلف الأنبوبة (filament breakage و anode pitting و bearing wear و loss of vacuum) والـ rating charts والـ cooling، والـ focal spot blur والـ penumbra."
         }
       ]
     }
