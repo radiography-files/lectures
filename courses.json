@@ -458,6 +458,39 @@
           "dur": "21:52",
           "thumb": "thumbs/mathematics-lecture-03.jpg",
           "desc": "المحاضرة الثالثة: الأنواع الشائعة للدوال — الـ piecewise function وتعريفها وحساب قيمها من مثال (f(x) = 2x + 1 لو x ≤ 0 و x² لو x > 0)، والـ polynomials ودرجاتها (constant و linear و quadratic و cubic) وإمتى التعبير ميبقاش polynomial، والـ power function f(x) = x^a وأمثلتها، والـ root function f(x) = √P(x) ودرجة الجذر والـ domain بتاعها حسب ما n زوجي ولا فردي، والـ rational function وإزاي نعرف إذا كانت الدالة rational ولا لأ، والـ absolute value function (Df = R و Rf = [0, ∞) وهي even)، والدوال المثلثية sin و cos و tan و cot و sec و csc بالـ domain والـ range والـ odd و even لكل واحدة، والـ exponential function f(x) = a^x والـ natural exponential e^x وخواص الأسس، وقايمة بأنواع الدوال."
+        },
+        {
+          "n": 4,
+          "title": "الرياضيات ٤: النهايات",
+          "file": "videos/mathematics/lecture-04.mp4",
+          "dur": "21:47",
+          "thumb": "thumbs/mathematics-lecture-04.jpg",
+          "desc": "المحاضرة الرابعة: النهايات — تعريف الـ limit (الدالة بتقرب من قيمة L لما x تقرب من a)، وفكرة الـ limit من جدول قيم لدالة غير معرّفة عند النقطة زي (√x - 1)/(x - 1) عند x = 1، وقوانين النهايات (الجمع والطرح والضرب والقسمة والثابت)، والـ one-sided limits (x → a⁺ و x → a⁻) وإمتى النهاية موجودة، ومثال على دالة piecewise النهاية عندها مش موجودة، وإيجاد النهاية بالتعويض المباشر في الـ polynomials والـ rational functions، وبعدها الـ algebraic manipulation للكسور اللي بتطلع صفر على صفر."
+        }
+      ]
+    },
+    {
+      "slug": "mechanics",
+      "name": "Mechanics",
+      "ar": "الميكانيكا ١",
+      "repo": "lectures",
+      "year": "first",
+      "lectures": [
+        {
+          "n": 1,
+          "title": "الميكانيكا ١: مقدمة الميكانيكا والميكانيكا الحيوية والكميات والوحدات — الجزء الأول",
+          "file": "videos/mechanics/lecture-01.mp4",
+          "dur": "19:30",
+          "thumb": "thumbs/mechanics-lecture-01.jpg",
+          "desc": "الجزء الأول: مقدمة الميكانيكا والميكانيكا الحيوية — تعريف mechanics كفرع من الـ physical science بيتعامل مع الـ forces وتأثيرها على الأجسام، والـ statics و dynamics و kinematics و kinetics، وتعريف الـ biomechanics (Bio + mechanics) ودراسة حركة وتركيب جسم الإنسان والـ internal و external forces، وتطبيقاتها في تحليل حركة الجسم كنظام segments، والـ mechanics في المجال الطبي: muscle force و joint mechanics و work و energy و power، والـ fluid mechanics في الجسم (hemodynamics و airflow و synovial fluid)، وتطبيقات الأمان في الشغل (proper lifting و fall prevention و ergonomics)."
+        },
+        {
+          "n": 2,
+          "title": "الميكانيكا ١: مقدمة الميكانيكا والميكانيكا الحيوية والكميات والوحدات — الجزء الثاني",
+          "file": "videos/mechanics/lecture-02.mp4",
+          "dur": "19:09",
+          "thumb": "thumbs/mechanics-lecture-02.jpg",
+          "desc": "الجزء الثاني: الكميات والوحدات — تقسيم الـ engineering mechanics لـ solid mechanics و fluid mechanics وبعدها rigid bodies و deformable bodies و statics و dynamics، وتعريف الـ physical quantities (mass و force و displacement و velocity و acceleration) ووحداتهم، وتعريف length و mass و time و force، والـ idealizations (particle و rigid body)، ونظم الوحدات: الـ base units والـ derived units والـ SI units (meter و second و kilogram و g = 9.81 m/s²) والـ newton، والـ British system (foot و pound و second و pound-force و horsepower)، وجدول الـ SI prefixes."
         }
       ]
     }
