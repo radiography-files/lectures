@@ -1,6 +1,6 @@
 import json, html, pathlib, shutil
 
-RAW = "https://raw.githubusercontent.com/radiography-files/lectures/main/"
+RAW = "https://raw.githubusercontent.com/radiography-files/%s/main/"
 data = json.load(open("courses.json", encoding="utf-8"))
 out = pathlib.Path("docs")
 out.mkdir(exist_ok=True)
@@ -58,7 +58,7 @@ body = (f"<h1>{html.escape(data['title'])}</h1>\n<p class=\"sub\">{html.escape(d
 for c in data["courses"]:
     items = []
     for L in c["lectures"]:
-        url = RAW + L["file"]
+        url = RAW % c.get("repo", "lectures") + L["file"]
         desc = f"<p class=\"desc\">{html.escape(L['desc'])}</p>" if L.get("desc") else ""
         items.append(
             "<li class=\"lecture\">"

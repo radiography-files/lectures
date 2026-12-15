@@ -15,7 +15,8 @@
           "thumb": "thumbs/pathology-01.jpg",
           "desc": "يعرّف علم الباثولوجي والمرض والـ pathogenesis، والفرق بين symptom و sign، والـ etiology وأنواعها (منها iatrogenic و idiopathic)، والـ cellular injury وتصنيفاتها، والالتهاب وعلاماته الخمسة، والـ oedema وأنواعه، والـ neoplasia (benign و malignant والـ grading و staging)، والـ ischemia والـ infarct والـ haemorrhage، وخطوات الـ myocardial infarction."
         }
-      ]
+      ],
+      "repo": "lectures"
     }
   ]
 }

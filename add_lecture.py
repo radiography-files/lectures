@@ -6,7 +6,7 @@ usage: add_lecture.py <course-slug> <course-name-en> <course-ar> <number> \
 
 Then: git add -A && git commit -m "..." && git push <remote> main
 """
-import json, subprocess, sys, pathlib, re
+import json, os, subprocess, sys, pathlib, re
 
 if len(sys.argv) < 7:
     sys.exit(__doc__)
@@ -16,25 +16,28 @@ num = int(num)
 src = pathlib.Path(src)
 data = json.load(open("courses.json", encoding="utf-8"))
 
+REPO = os.environ.get("MEDIA_REPO", "lectures")      # repo that holds the mp4s
+MEDIA_DIR = pathlib.Path(os.environ.get("MEDIA_DIR", "."))  # its working copy
+
 course = next((c for c in data["courses"] if c["slug"] == slug), None)
 if course is None:
-    course = {"slug": slug, "name": name, "ar": ar, "lectures": []}
+    course = {"slug": slug, "name": name, "ar": ar, "repo": REPO, "lectures": []}
     data["courses"].append(course)
 
 stem = f"lecture-{num:02d}-" + re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")
 stem = stem[:60].rstrip("-")
 video_rel = f"videos/{slug}/{stem}.mp4"
 thumb_rel = f"thumbs/{slug}-{num:02d}.jpg"
-pathlib.Path(video_rel).parent.mkdir(parents=True, exist_ok=True)
+(MEDIA_DIR / video_rel).parent.mkdir(parents=True, exist_ok=True)
 pathlib.Path("docs/thumbs").mkdir(parents=True, exist_ok=True)
 
-subprocess.run(["cp", str(src), video_rel], check=True)
+subprocess.run(["cp", str(src), str(MEDIA_DIR / video_rel)], check=True)
 dur = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
-                      "-of", "default=nw=1:nk=1", video_rel],
+                      "-of", "default=nw=1:nk=1", str(MEDIA_DIR / video_rel)],
                      capture_output=True, text=True, check=True).stdout.strip()
 secs = int(float(dur))
 mmss = f"{secs//60}:{secs%60:02d}"
-subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "12", "-i", video_rel,
+subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "12", "-i", str(MEDIA_DIR / video_rel),
                 "-frames:v", "1", "-vf", "scale=640:-2", "-q:v", "5",
                 f"docs/{thumb_rel}"], check=True)
 
