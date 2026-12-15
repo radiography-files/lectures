@@ -27,7 +27,7 @@ if course is None:
     data["courses"].append(course)
 course.setdefault(GROUP, [])
 
-prefix = "section" if GROUP == "sections" else "lecture"
+prefix = {"sections": "section", "practice": "practice"}.get(GROUP, "lecture")
 stem = f"{prefix}-{num:02d}-" + re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")
 stem = stem[:60].rstrip("-")
 video_rel = f"videos/{slug}/{stem}.mp4"

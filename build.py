@@ -51,7 +51,7 @@ def item_html(course, item, kind):
     desc = f"<p class=\"desc\">{html.escape(item['desc'])}</p>" if item.get("desc") else ""
     tag = f" · <span class=\"tag\">{html.escape(item['tag'])}</span>" if item.get("tag") else ""
     note = f"<div class=\"inote\">{html.escape(item['note'])}</div>" if item.get("note") else ""
-    label = "سكشن" if kind == "section" else "محاضرة"
+    label = {"section": "سكشن", "practice": "جزء"}.get(kind, "محاضرة")
     return ("<li class=\"lecture\">"
             "<div class=\"head\">"
             f"<span class=\"num\">{item['n']:02d}</span>"
@@ -83,9 +83,12 @@ cards = []
 for c in data["courses"]:
     n_lec = len(c.get("lectures") or [])
     n_sec = len(c.get("sections") or [])
+    n_pra = len(c.get("practice") or [])
     parts = [f"{n_lec} محاضرة"] if n_lec else []
     if n_sec:
         parts.append(f"{n_sec} سكشن")
+    if n_pra:
+        parts.append(f"{n_pra} براكتس")
     cards.append(
         f"<li><a class=\"course\" href=\"{c['slug']}.html\">"
         f"<span class=\"name\">{html.escape(c['name'])}</span>"
@@ -101,11 +104,14 @@ body = (f"<h1>{html.escape(data['title'])}</h1>\n<p class=\"sub\">{html.escape(d
 for c in data["courses"]:
     n_lec = len(c.get("lectures") or [])
     n_sec = len(c.get("sections") or [])
+    n_pra = len(c.get("practice") or [])
     bits = []
     if n_lec:
         bits.append(f"{n_lec} محاضرة")
     if n_sec:
         bits.append(f"{n_sec} سكشن")
+    if n_pra:
+        bits.append(f"{n_pra} براكتس")
     body = (f"<a class=\"back\" href=\"index.html\">← كل المواد</a>\n"
             f"<h1>{html.escape(c['name'])}</h1>\n"
             f"<p class=\"sub\">{html.escape(c['ar'])} · {' · '.join(bits)}</p>\n")
@@ -113,6 +119,9 @@ for c in data["courses"]:
     body += group_html(c, "sections", "السكاشن",
                        "مفيش سكشن ٣ في ملفات الدكتور، فالترقيم مكمّل زي ما هو (١، ٢، ٤، ٥…) ومش هنعيد ترقيم الباقي.",
                        "section")
+    body += group_html(c, "practice", "البراكتس — ٥٠ حالة",
+                       "البراكتس مقسوم جزئين، كل جزء بياخد نص الحالات بالترتيب (١–٢٥ و٢٦–٥٠).",
+                       "practice")
     body += "<footer>Designed by Omar Khaled · @aimo011</footer>"
     (out / f"{c['slug']}.html").write_text(page(c["name"], body), encoding="utf-8")
 

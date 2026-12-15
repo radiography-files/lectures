@@ -151,6 +151,24 @@
       ],
       "sections_gaps": [
         3
+      ],
+      "practice": [
+        {
+          "n": 1,
+          "title": "Part 1 (cases 1 to 25)",
+          "file": "videos/pathology/practice-01-part-1-cases-1-to-25.mp4",
+          "dur": "19:57",
+          "thumb": "thumbs/pathology-practice-01.jpg",
+          "desc": "الجزء الأول من البراكتس: الحالات ١–٢٥، كل حالة بصورة الأشعة بتاعتها وبعدها الإجابة عليها."
+        },
+        {
+          "n": 2,
+          "title": "Part 2 (cases 26 to 50)",
+          "file": "videos/pathology/practice-02-part-2-cases-26-to-50.mp4",
+          "dur": "18:53",
+          "thumb": "thumbs/pathology-practice-02.jpg",
+          "desc": "الجزء التاني من البراكتس: الحالات ٢٦–٥٠، بنفس الترتيب، صورة الحالة وبعدها الإجابة."
+        }
       ]
     }
   ]
