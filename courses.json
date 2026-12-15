@@ -208,6 +208,14 @@
           "dur": "19:50",
           "thumb": "thumbs/mechatronics-lecture-04.jpg",
           "desc": "محاضرة ٤: الـ control systems في الميكاترونيكس — تعريف النظام والـ plant والـ controller والـ input والـ output، والفرق بين open-loop control (بيشتغل من غير feedback زي الـ drug infusion pump المفتوح) و closed-loop control (بياخد feedback من sensor ويقارن الـ output بالـ reference ويعمل error signal زي الـ incubator وتنظيم الحرارة والـ closed-loop drug delivery pump)، ومصطلحات الأداء (accuracy و stability و response)، ومقارنة بين النوعين بمميزات وعيوب كل واحد، وتطبيقات في الأنظمة الطبية والميكاترونيكس."
+        },
+        {
+          "n": 5,
+          "title": "Actuators in Mechatronics",
+          "file": "videos/mechatronics/lecture-05-actuators-in-mechatronics.mp4",
+          "dur": "21:31",
+          "thumb": "thumbs/mechatronics-lecture-05.jpg",
+          "desc": "محاضرة ٥: الـ actuators في الميكاترونيكس — وظيفة الـ actuator (محرك أو صمام بيحوّل إشارة التحكم لحركة)، وتقسيمها حسب مصدر الطاقة لثلاث أنواع: hydraulic (بتشتغل بضغط السائل و F = P × A، قوية جداً زي الـ jacks والـ presses)، و pneumatic (هوا مضغوط، أرخص وأسرع في الحركة بس دقتها أقل زي الـ grippers في خطوط التعبئة)، و electric (الـ torque والـ speed والـ power هما الخصائص الثلاثة الأساسية للموتور)، وإزاي تختار الـ actuator المناسب للـ joint، و special actuators زي piezoelectric والـ shape memory alloy (SMA)، وجدول تطبيقاتها الطبية زي الـ prosthetics والأجهزة الجراحية والـ infusion pumps."
         }
       ]
     }
