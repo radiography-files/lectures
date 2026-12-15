@@ -184,6 +184,14 @@
           "dur": "24:20",
           "thumb": "thumbs/mechatronics-lecture-01.jpg",
           "desc": "محاضرة ١: مقدمة الميكاترونيكس — تعريف المصطلح وأصله (Tetsuro Mori في Yaskawa سنة 1969، والكلمة من mecha + tronics)، وإنه مجال متعدد التخصصات (mechanical و electronics و computer و telecommunications و systems و control engineering)، ومكونات أي نظام ميكاترونيكس (sensors و actuators و controller وإزاي بيشتغلوا مع بعض)، ومميزاته وعيوبه، وتطبيقاته في المجال الصحي زي الكراسي المتحركة الذكية والـ assistive mobility."
+        },
+        {
+          "n": 2,
+          "title": "Components of Mechatronic Systems",
+          "file": "videos/mechatronics/lecture-02-components-of-mechatronic-systems.mp4",
+          "dur": "28:29",
+          "thumb": "thumbs/mechatronics-lecture-02.jpg",
+          "desc": "محاضرة ٢: مكونات أنظمة الميكاترونيكس — فكرة النظام (input ← process ← output ← feedback)، والمكونات الأساسية: sensors كمصادر إدخال (بتقرا physical quantity وتحوّلها لإشارة كهربية)، وactuators كمصادر إخراج (بتحوّل الإشارة الكهربية لحركة أو فعل)، والـ electro-mechanical elements، والـ electrical/electronic elements (switches و relays و motors وغيرها)، والـ main functions زي dynamic system modelling و simulation و optimization و control system design و real-time interfacing، وبعدها تطبيق كامل على جهاز الـ ventilator كميكاترونيك system."
         }
       ]
     }
