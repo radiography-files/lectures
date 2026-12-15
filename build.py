@@ -26,7 +26,7 @@ h1{font-size:1.6rem;margin:0 0 6px}
 .ltitle{margin:0;font-size:1rem;font-weight:600}
 .meta{color:#8fa1c2;font-size:.82rem;margin-top:2px}
 .desc{color:#a9b8d4;font-size:.88rem;margin:0 0 12px}
-video{width:100%;border-radius:12px;background:#000;display:block}
+video{width:100%;max-width:420px;margin:0 auto;border-radius:12px;background:#000;display:block}
 .dl{display:inline-block;margin-top:10px;color:#8fd9cb;font-size:.85rem;text-decoration:none;border-bottom:1px solid #24544c;padding-bottom:1px}
 footer{margin-top:40px;color:#6c7c9a;font-size:.8rem;text-align:center}
 .note{background:#131c2e;border:1px dashed #24334f;border-radius:14px;padding:14px;color:#93a4c4;font-size:.88rem;margin-top:22px}
