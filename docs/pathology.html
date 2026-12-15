@@ -24,7 +24,7 @@ h1{font-size:1.6rem;margin:0 0 6px}
 .head{display:flex;gap:12px;align-items:flex-start;margin-bottom:10px}
 .num{flex:0 0 auto;width:34px;height:34px;border-radius:10px;background:#0f2a2a;color:#5ee0c0;display:grid;place-items:center;font-weight:700;font-size:.9rem}
 .ltitle{margin:0;font-size:1rem;font-weight:600}
-.meta{color:#8fa1c2;font-size:.82rem;margin-top:2px}
+.meta{color:#8fa1c2;font-size:.82rem;margin-top:2px;line-height:1.9}
 .desc{color:#a9b8d4;font-size:.88rem;margin:0 0 12px}
 video{width:100%;max-width:420px;margin:0 auto;border-radius:12px;background:#000;display:block}
 .tag{display:inline-block;margin-right:6px;background:#2a2413;border:1px solid #4d4220;color:#f0d98a;border-radius:999px;padding:1px 8px;font-size:.75rem}
