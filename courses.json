@@ -14,6 +14,14 @@
           "dur": "15:43",
           "thumb": "thumbs/pathology-01.jpg",
           "desc": "يعرّف علم الباثولوجي والمرض والـ pathogenesis، والفرق بين symptom و sign، والـ etiology وأنواعها (منها iatrogenic و idiopathic)، والـ cellular injury وتصنيفاتها، والالتهاب وعلاماته الخمسة، والـ oedema وأنواعه، والـ neoplasia (benign و malignant والـ grading و staging)، والـ ischemia والـ infarct والـ haemorrhage، وخطوات الـ myocardial infarction."
+        },
+        {
+          "n": 2,
+          "title": "Congenital Skeletal Diseases",
+          "file": "videos/pathology/lecture-02-congenital-skeletal-diseases.mp4",
+          "dur": "12:31",
+          "thumb": "thumbs/pathology-02.jpg",
+          "desc": "بيمشي على أمراض العظام الخلقية والوراثية: تشوهات الفقرات (butterfly vertebra و transitional vertebra و spina bifida و cervical rib و scoliosis)، والـ osteopetrosis، والـ achondroplasia، والـ osteogenesis imperfecta والكسور المتكررة اللي بتسببها، والـ Marfan syndrome، وتشوهات اليد والقدم زي syndactyly و polydactyly، مع صور الأشعة لكل حالة."
         }
       ],
       "repo": "lectures"
