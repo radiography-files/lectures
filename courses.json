@@ -216,6 +216,22 @@
           "dur": "21:31",
           "thumb": "thumbs/mechatronics-lecture-05.jpg",
           "desc": "محاضرة ٥: الـ actuators في الميكاترونيكس — وظيفة الـ actuator (محرك أو صمام بيحوّل إشارة التحكم لحركة)، وتقسيمها حسب مصدر الطاقة لثلاث أنواع: hydraulic (بتشتغل بضغط السائل و F = P × A، قوية جداً زي الـ jacks والـ presses)، و pneumatic (هوا مضغوط، أرخص وأسرع في الحركة بس دقتها أقل زي الـ grippers في خطوط التعبئة)، و electric (الـ torque والـ speed والـ power هما الخصائص الثلاثة الأساسية للموتور)، وإزاي تختار الـ actuator المناسب للـ joint، و special actuators زي piezoelectric والـ shape memory alloy (SMA)، وجدول تطبيقاتها الطبية زي الـ prosthetics والأجهزة الجراحية والـ infusion pumps."
+        },
+        {
+          "n": 6,
+          "title": "Applications in Medical Devices",
+          "file": "videos/mechatronics/lecture-06-applications-in-medical-devices.mp4",
+          "dur": "13:29",
+          "thumb": "thumbs/mechatronics-lecture-06.jpg",
+          "desc": "محاضرة ٦: تطبيقات الميكاترونيكس في الأجهزة الطبية — إزاي نحلّل أي جهاز طبي على إنه input ← process ← output مع feedback لو كان closed-loop، وأمثلة بالتفصيل: الـ fingertip pulse oximeter والـ ECG (measurement and monitoring)، ولمبة الفحص examination lamp (open-loop control)، وثلاجة الأدوية thermostat-controlled medical refrigerator (closed-loop control)، والفرق بين قياس الحرارة في الـ digital thermometer وفي الـ infant incubator، وإجابات أنشطة المحاضرة (jet nebulizer كمثال open-loop)."
+        },
+        {
+          "n": 7,
+          "title": "Measurement System in Mechatronics",
+          "file": "videos/mechatronics/lecture-07-measurement-system-in-mechatronics.mp4",
+          "dur": "10:17",
+          "thumb": "thumbs/mechatronics-lecture-07.jpg",
+          "desc": "محاضرة ٧: الـ measurement systems في الميكاترونيكس — ليه نظام القياس مهم (التحكم في العالم الفيزيائي، دقة القياس، تحويل الإشارات، والـ feedback للتحكم)، وأهدافه في المراقبة والتشخيص وتحسين الأداء والأمان وتحليل البيانات، ومثال الـ digital thermometer من الـ sensor للـ signal conditioning للـ ADC للعرض، والفرق بين analog و digital signals، وخطوات الـ signal conditioning (amplification و filtering و isolation و linearization والـ analog-to-digital conversion)، وتطبيقات طبية زي الـ pulse oximeter و ECG monitoring والـ ventilator والـ infusion pump."
         }
       ]
     }
