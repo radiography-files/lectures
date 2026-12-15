@@ -450,6 +450,14 @@
           "dur": "18:55",
           "thumb": "thumbs/mathematics-lecture-02.jpg",
           "desc": "المحاضرة الثانية: الدوال ومجالها — تعريف الـ function كـ relation من مجموعة X لمجموعة Y بحيث لكل x قيمة y واحدة، والـ domain (Df) والـ codomain والـ range (Rf) والـ image والـ independent و dependent variable، واختبار إذا كانت العلاقة دالة ولا لأ من أمثلة الأسهم، وإيجاد الـ domain لدوال زي x² و 1/(x² - x) والجذر التربيعي، وحساب f(0) و f(1/2) و f(-1)، وخواص الدوال: الـ even function (f(-x) = f(x) وتماثل حول محور y) والـ odd function (f(-x) = -f(x) وتماثل حول نقطة الأصل)، وجمع وضرب الدوال الزوجية والفردية، وقراءة الزوجية من الرسم البياني."
+        },
+        {
+          "n": 3,
+          "title": "الرياضيات ٣: الأنواع الشائعة للدوال",
+          "file": "videos/mathematics/lecture-03.mp4",
+          "dur": "21:52",
+          "thumb": "thumbs/mathematics-lecture-03.jpg",
+          "desc": "المحاضرة الثالثة: الأنواع الشائعة للدوال — الـ piecewise function وتعريفها وحساب قيمها من مثال (f(x) = 2x + 1 لو x ≤ 0 و x² لو x > 0)، والـ polynomials ودرجاتها (constant و linear و quadratic و cubic) وإمتى التعبير ميبقاش polynomial، والـ power function f(x) = x^a وأمثلتها، والـ root function f(x) = √P(x) ودرجة الجذر والـ domain بتاعها حسب ما n زوجي ولا فردي، والـ rational function وإزاي نعرف إذا كانت الدالة rational ولا لأ، والـ absolute value function (Df = R و Rf = [0, ∞) وهي even)، والدوال المثلثية sin و cos و tan و cot و sec و csc بالـ domain والـ range والـ odd و even لكل واحدة، والـ exponential function f(x) = a^x والـ natural exponential e^x وخواص الأسس، وقايمة بأنواع الدوال."
         }
       ]
     }
