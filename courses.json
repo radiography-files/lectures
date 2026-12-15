@@ -1,0 +1,21 @@
+{
+  "title": "مكتبة المحاضرات",
+  "subtitle": "شرح كل محاضرة بالصوت، مرتّب بالمادة",
+  "courses": [
+    {
+      "slug": "pathology",
+      "name": "Radiographic Pathology",
+      "ar": "الباثولوجي",
+      "lectures": [
+        {
+          "n": 1,
+          "title": "Introduction to Pathology",
+          "file": "videos/pathology/lecture-01-introduction.mp4",
+          "dur": "15:43",
+          "thumb": "thumbs/pathology-01.jpg",
+          "desc": "يعرّف علم الباثولوجي والمرض والـ pathogenesis، والفرق بين symptom و sign، والـ etiology وأنواعها (منها iatrogenic و idiopathic)، والـ cellular injury وتصنيفاتها، والالتهاب وعلاماته الخمسة، والـ oedema وأنواعه، والـ neoplasia (benign و malignant والـ grading و staging)، والـ ischemia والـ infarct والـ haemorrhage، وخطوات الـ myocardial infarction."
+        }
+      ]
+    }
+  ]
+}
