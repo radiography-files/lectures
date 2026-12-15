@@ -320,6 +320,23 @@
       "pending": [
         9
       ]
+    },
+    {
+      "slug": "anatomy",
+      "name": "Applied Anatomy",
+      "ar": "التشريح التطبيقي",
+      "repo": "lectures",
+      "year": "current",
+      "lectures": [
+        {
+          "n": 1,
+          "title": "المحاضرة ١: أساسيات الأشعة (أنواع الأفلام والأوضاع وتشريح العظام)",
+          "file": "videos/anatomy/lecture-01.mp4",
+          "dur": "15:00",
+          "thumb": "thumbs/anatomy-lecture-01.jpg",
+          "desc": "المحاضرة الأولى: أساسيات الأشعة التشريحية — الأوضاع القياسية للفيلم (AP و PA و lateral و oblique و axial)، وأنواع الأفلام (plain radiograph والـ contrast بنوعيه opaque زي الباريوم واليود و translucent زي الهوا والأكسجين)، وتشريح العظام: أجزاء العظمة الطويلة (diaphysis و epiphysis و metaphysis والـ periosteum والـ medullary cavity)، والـ bone elevations والـ bone markings زي process و spine و tubercle و tuberosity و trochanter و epicondyle و condyle."
+        }
+      ]
     }
   ]
 }
