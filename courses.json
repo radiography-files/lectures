@@ -64,6 +64,15 @@
           "thumb": "thumbs/pathology-07.jpg",
           "desc": "بيشرح أمراض الرئة المنتشرة (diffuse lung diseases): الـ COPD والـ emphysema (hyperinflation و flat diaphragm و bullae)، والـ sarcoidosis ومراحلها الأربعة، والـ pneumoconiosis زي silicosis (eggshell calcification و hilar lymphadenopathy)، مع مقارنات أشعة عادية و HRCT.",
           "tag": "نسخة مفصّلة"
+        },
+        {
+          "n": 8,
+          "title": "Pleura and Neoplasms",
+          "file": "videos/pathology/lecture-08-pleura-and-neoplasms.mp4",
+          "dur": "14:50",
+          "thumb": "thumbs/pathology-08.jpg",
+          "desc": "بيشرح أمراض الـ pleura: الـ pneumothorax (العادي والـ tension pneumothorax) والـ pleural effusion وعلاماته الإشعاعية (blunting of the costophrenic angle و meniscus sign)، وبعدها أورام الرئة: أسباب الـ multiple lung nodules والـ lung carcinoma والـ pulmonary metastases (cannonball)، مع صور أشعة لكل حالة.",
+          "tag": "نسخة مفصّلة"
         }
       ],
       "repo": "lectures"
