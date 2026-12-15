@@ -51,6 +51,8 @@ lecture = {"n": num, "title": title, "file": video_rel, "dur": mmss,
 if TAG:
     lecture["tag"] = TAG
 course[GROUP] = [l for l in course[GROUP] if l["n"] != num] + [lecture]
+if course.get("pending"):
+    course["pending"] = [x for x in course["pending"] if x != num]
 course[GROUP].sort(key=lambda l: l["n"])
 json.dump(data, open("courses.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
 

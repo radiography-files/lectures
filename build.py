@@ -88,7 +88,12 @@ def counts(c):
     n_lec = len(c.get("lectures") or [])
     n_sec = len(c.get("sections") or [])
     n_pra = len(c.get("practice") or [])
-    parts = [f"{n_lec} محاضرة"] if n_lec else []
+    n_pend = len(c.get("pending") or [])
+    parts = []
+    if n_pend:
+        parts.append(f"{n_lec} من {n_lec + n_pend} محاضرة")
+    elif n_lec:
+        parts.append(f"{n_lec} محاضرة")
     if n_sec:
         parts.append(f"{n_sec} سكشن")
     if n_pra:
@@ -147,10 +152,21 @@ for c in data["courses"]:
     if n_pra:
         bits.append(f"{n_pra} براكتس")
     back = "first-year.html" if c.get("year") == "first" else "index.html"
+    sub_bits = " · ".join([x for x in [html.escape(c.get("ar") or "")] + bits if x])
     body = (f"<a class=\"back\" href=\"{back}\">← {'السنة الأولى' if c.get('year') == 'first' else 'كل المواد'}</a>\n"
             f"<h1>{html.escape(c['name'])}</h1>\n"
-            f"<p class=\"sub\">{html.escape(c['ar'])} · {' · '.join(bits)}</p>\n")
-    body += group_html(c, "lectures", "المحاضرات", "", "lecture")
+            f"<p class=\"sub\">{sub_bits}</p>\n")
+    lec = {l["n"]: l for l in (c.get("lectures") or [])}
+    pend = set(c.get("pending") or [])
+    top = max(list(lec) + list(pend) + [0])
+    rows = []
+    for n in range(1, top + 1):
+        if n in lec:
+            rows.append(item_html(c, lec[n], "lecture"))
+        elif n in pend:
+            rows.append(f"<li class=\"gap\">محاضرة {n} — قريباً</li>")
+    if rows:
+        body += "<h2 class=\"group\">المحاضرات</h2>\n<ol class=\"lectures\">" + "\n".join(rows) + "</ol>\n"
     body += group_html(c, "sections", "السكاشن",
                        "مفيش سكشن ٣ في ملفات الدكتور، فالترقيم مكمّل زي ما هو (١، ٢، ٤، ٥…) ومش هنعيد ترقيم الباقي.",
                        "section")
