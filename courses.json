@@ -200,6 +200,14 @@
           "dur": "22:58",
           "thumb": "thumbs/mechatronics-lecture-03.jpg",
           "desc": "محاضرة ٣: الحساسات والـ transducers في الميكاترونيكس — الفرق بين active transducer (بيولّد إشارة كهربية لوحده زي thermocouple و piezoelectric) و passive transducer (محتاج مصدر قدرة خارجي زي LVDT و photovoltaic cell و strain gauge)، وخصائص الحساس (range و resolution و response time و stability)، والـ displacement sensors (potentiometer و strain gauge و capacitive و inductive LVDT)، والـ position sensors (hall effect و optical encoder وغيرها)، وتطبيقاتها في الطب زي الـ prosthetics والـ respiratory monitoring والأجهزة التشخيصية."
+        },
+        {
+          "n": 4,
+          "title": "Control System in Mechatronics",
+          "file": "videos/mechatronics/lecture-04-control-system-in-mechatronics.mp4",
+          "dur": "19:50",
+          "thumb": "thumbs/mechatronics-lecture-04.jpg",
+          "desc": "محاضرة ٤: الـ control systems في الميكاترونيكس — تعريف النظام والـ plant والـ controller والـ input والـ output، والفرق بين open-loop control (بيشتغل من غير feedback زي الـ drug infusion pump المفتوح) و closed-loop control (بياخد feedback من sensor ويقارن الـ output بالـ reference ويعمل error signal زي الـ incubator وتنظيم الحرارة والـ closed-loop drug delivery pump)، ومصطلحات الأداء (accuracy و stability و response)، ومقارنة بين النوعين بمميزات وعيوب كل واحد، وتطبيقات في الأنظمة الطبية والميكاترونيكس."
         }
       ]
     }
