@@ -79,8 +79,12 @@ def group_html(course, key, heading, note, kind):
     note_html = f"<p class=\"groupnote\">{html.escape(note)}</p>" if note else ""
     return f"<h2 class=\"group\">{html.escape(heading)}</h2>\n{note_html}\n<ol class=\"lectures\">" + "\n".join(rows) + "</ol>\n"
 
-cards = []
-for c in data["courses"]:
+YEARS = [("current", "مواد سنتك", None),
+         ("first", "السنة الأولى", "first-year.html")]
+EMPTY = ("لسه مفيش محاضرات هنا — أول ما أول محاضرة تتنزل هتظهر في المكان ده على طول.")
+
+
+def counts(c):
     n_lec = len(c.get("lectures") or [])
     n_sec = len(c.get("sections") or [])
     n_pra = len(c.get("practice") or [])
@@ -89,17 +93,47 @@ for c in data["courses"]:
         parts.append(f"{n_sec} سكشن")
     if n_pra:
         parts.append(f"{n_pra} براكتس")
-    cards.append(
+    return " · ".join(parts) or "قريب"
+
+
+def course_card(c):
+    return (
         f"<li><a class=\"course\" href=\"{c['slug']}.html\">"
         f"<span class=\"name\">{html.escape(c['name'])}</span>"
         f"<span class=\"ar\">{html.escape(c['ar'])}</span>"
-        f"<span class=\"count\">{' · '.join(parts)}</span></a></li>")
+        f"<span class=\"count\">{counts(c)}</span></a></li>")
+
+
+def year_block(key, heading, door):
+    items = [c for c in data["courses"] if c.get("year", "current") == key]
+    out_html = f"<h2 class=\"group\">{html.escape(heading)}</h2>\n"
+    if door:
+        out_html += (f"<p class=\"groupnote\">لينك {html.escape(heading)} لوحده: "
+                     f"<a class=\"back\" href=\"{door}\">افتح الصفحة</a></p>\n")
+    if items:
+        out_html += "<ul class=\"courses\">" + "\n".join(course_card(c) for c in items) + "</ul>\n"
+    else:
+        out_html += f"<ul class=\"courses\"><li class=\"gap\">{EMPTY}</li></ul>\n"
+    return out_html
+
 
 body = (f"<h1>{html.escape(data['title'])}</h1>\n<p class=\"sub\">{html.escape(data['subtitle'])}</p>\n"
-        "<ul class=\"courses\">" + "\n".join(cards) + "</ul>\n"
-        "<div class=\"note\">باقي المواد بتتضاف واحدة واحدة، وكل محاضرة أو سكشن جديد بيظهر هنا على طول.</div>\n"
+        + "".join(year_block(k, h, d) for k, h, d in YEARS)
+        + "<div class=\"note\">باقي المواد بتتضاف واحدة واحدة، وكل محاضرة أو سكشن جديد بيظهر هنا على طول.</div>\n"
         "<footer>Designed by Omar Khaled · @aimo011</footer>")
 (out / "index.html").write_text(page(data["title"], body), encoding="utf-8")
+
+fy = [c for c in data["courses"] if c.get("year") == "first"]
+fy_body = ("<a class=\"back\" href=\"index.html\">← كل المواد</a>\n"
+           f"<h1>السنة الأولى</h1>\n<p class=\"sub\">مكتبة المحاضرات · شرح كل مادة بالصوت، مرتّب بالمادة</p>\n")
+if fy:
+    fy_body += "<ul class=\"courses\">" + "\n".join(course_card(c) for c in fy) + "</ul>\n"
+else:
+    fy_body += f"<ul class=\"courses\"><li class=\"gap\">{EMPTY}</li></ul>\n"
+fy_body += ("<div class=\"note\">كل مادة من مواد السنة الأولى بتظهر هنا في نفس اللينك، "
+            "وكل محاضرة جديدة بتتضاف في آخر المادة بتاعتها.</div>\n"
+            "<footer>Designed by Omar Khaled · @aimo011</footer>")
+(out / "first-year.html").write_text(page("السنة الأولى", fy_body), encoding="utf-8")
 
 for c in data["courses"]:
     n_lec = len(c.get("lectures") or [])
@@ -112,7 +146,8 @@ for c in data["courses"]:
         bits.append(f"{n_sec} سكشن")
     if n_pra:
         bits.append(f"{n_pra} براكتس")
-    body = (f"<a class=\"back\" href=\"index.html\">← كل المواد</a>\n"
+    back = "first-year.html" if c.get("year") == "first" else "index.html"
+    body = (f"<a class=\"back\" href=\"{back}\">← {'السنة الأولى' if c.get('year') == 'first' else 'كل المواد'}</a>\n"
             f"<h1>{html.escape(c['name'])}</h1>\n"
             f"<p class=\"sub\">{html.escape(c['ar'])} · {' · '.join(bits)}</p>\n")
     body += group_html(c, "lectures", "المحاضرات", "", "lecture")

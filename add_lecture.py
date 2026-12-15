@@ -18,12 +18,13 @@ num = int(num)
 src = pathlib.Path(src)
 data = json.load(open("courses.json", encoding="utf-8"))
 
+YEAR = os.environ.get("YEAR", "current")   # current | first
 REPO = os.environ.get("MEDIA_REPO", "lectures")      # repo that holds the mp4s
 MEDIA_DIR = pathlib.Path(os.environ.get("MEDIA_DIR", "."))  # its working copy
 
 course = next((c for c in data["courses"] if c["slug"] == slug), None)
 if course is None:
-    course = {"slug": slug, "name": name, "ar": ar, "repo": REPO, "lectures": []}
+    course = {"slug": slug, "name": name, "ar": ar, "repo": REPO, "year": YEAR, "lectures": []}
     data["courses"].append(course)
 course.setdefault(GROUP, [])
 
