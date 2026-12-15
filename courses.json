@@ -30,6 +30,14 @@
           "dur": "14:38",
           "thumb": "thumbs/pathology-03.jpg",
           "desc": "بيشرح الأمراض الالتهابية والمعدية في العظام والمفاصل: rheumatoid arthritis والـ bone erosion والـ joint space narrowing، والـ ankylosing spondylitis وعلامة bamboo sign، والـ osteoarthritis والـ cartilage loss والـ subchondral sclerosis والـ osteophytes، والـ osteomyelitis الحاد والمزمن (sequestrum و involucrum و periosteal reaction)، والـ infective arthritis وعلاماته الأولى زي soft tissue swelling والـ joint effusion، مع صور الأشعة."
+        },
+        {
+          "n": 4,
+          "title": "Metabolic Diseases of Bone",
+          "file": "videos/pathology/lecture-04-metabolic-diseases-of-bone.mp4",
+          "dur": "15:45",
+          "thumb": "thumbs/pathology-04.jpg",
+          "desc": "بيغطي أمراض العظام الأيضية: osteoporosis والـ osteomalacia والـ rickets (نقص فيتامين D و cupping و fraying في الـ metaphysis)، والـ gout والـ gouty arthritis، والـ Paget's disease، مع صور الأشعة والـ MRI لكل حالة."
         }
       ],
       "repo": "lectures"
