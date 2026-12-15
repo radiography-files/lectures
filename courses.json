@@ -22,6 +22,14 @@
           "dur": "12:31",
           "thumb": "thumbs/pathology-02.jpg",
           "desc": "بيمشي على أمراض العظام الخلقية والوراثية: تشوهات الفقرات (butterfly vertebra و transitional vertebra و spina bifida و cervical rib و scoliosis)، والـ osteopetrosis، والـ achondroplasia، والـ osteogenesis imperfecta والكسور المتكررة اللي بتسببها، والـ Marfan syndrome، وتشوهات اليد والقدم زي syndactyly و polydactyly، مع صور الأشعة لكل حالة."
+        },
+        {
+          "n": 3,
+          "title": "Inflammatory and Infectious Diseases",
+          "file": "videos/pathology/lecture-03-inflammatory-and-infectious-diseases.mp4",
+          "dur": "14:38",
+          "thumb": "thumbs/pathology-03.jpg",
+          "desc": "بيشرح الأمراض الالتهابية والمعدية في العظام والمفاصل: rheumatoid arthritis والـ bone erosion والـ joint space narrowing، والـ ankylosing spondylitis وعلامة bamboo sign، والـ osteoarthritis والـ cartilage loss والـ subchondral sclerosis والـ osteophytes، والـ osteomyelitis الحاد والمزمن (sequestrum و involucrum و periosteal reaction)، والـ infective arthritis وعلاماته الأولى زي soft tissue swelling والـ joint effusion، مع صور الأشعة."
         }
       ],
       "repo": "lectures"
