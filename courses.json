@@ -84,7 +84,21 @@
           "tag": "نسخة مفصّلة"
         }
       ],
-      "repo": "lectures"
+      "repo": "lectures",
+      "sections": [
+        {
+          "n": 1,
+          "title": "Pathology of the Skeletal System",
+          "file": "videos/pathology/section-01-pathology-of-the-skeletal-system.mp4",
+          "dur": "23:58",
+          "thumb": "thumbs/pathology-section-01.jpg",
+          "desc": "سكشن ١: تشوهات الفقرات (vertebral anomalies و spina bifida)، والـ osteopetrosis (bone within bone)، والـ osteogenesis imperfecta، والـ achondroplasia، والـ congenital hip dysplasia، مع صور الأشعة والـ CT لكل حالة.",
+          "tag": "سكشن"
+        }
+      ],
+      "sections_gaps": [
+        3
+      ]
     }
   ]
 }

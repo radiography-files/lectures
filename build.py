@@ -1,4 +1,4 @@
-import json, html, pathlib, shutil
+import json, html, pathlib
 
 RAW = "https://raw.githubusercontent.com/radiography-files/%s/main/"
 data = json.load(open("courses.json", encoding="utf-8"))
@@ -19,16 +19,20 @@ h1{font-size:1.6rem;margin:0 0 6px}
 .course .ar{display:block;color:#9fb0cf;font-size:.9rem;margin-top:2px}
 .course .count{display:inline-block;margin-top:10px;font-size:.8rem;color:#5ee0c0;background:#0f2a2a;border:1px solid #1b4a44;border-radius:999px;padding:2px 10px}
 .back{display:inline-block;color:#7fd7c4;text-decoration:none;font-size:.9rem;margin-bottom:18px}
+h2.group{font-size:1.15rem;margin:34px 0 4px;padding-top:18px;border-top:1px solid #1e2b45}
+h2.group:first-of-type{border-top:0;padding-top:0}
+.groupnote{color:#8fa1c2;font-size:.85rem;margin:0 0 16px}
 .lectures{list-style:none;padding:0;margin:0;display:grid;gap:18px}
 .lecture{background:#131c2e;border:1px solid #1e2b45;border-radius:16px;padding:14px;overflow:hidden}
 .head{display:flex;gap:12px;align-items:flex-start;margin-bottom:10px}
-.num{flex:0 0 auto;width:34px;height:34px;border-radius:10px;background:#0f2a2a;color:#5ee0c0;display:grid;place-items:center;font-weight:700;font-size:.9rem}
+.num{flex:0 0 auto;min-width:34px;height:34px;padding:0 6px;border-radius:10px;background:#0f2a2a;color:#5ee0c0;display:grid;place-items:center;font-weight:700;font-size:.9rem}
 .ltitle{margin:0;font-size:1rem;font-weight:600}
 .meta{color:#8fa1c2;font-size:.82rem;margin-top:2px;line-height:1.9}
 .desc{color:#a9b8d4;font-size:.88rem;margin:0 0 12px}
 video{width:100%;max-width:420px;margin:0 auto;border-radius:12px;background:#000;display:block}
 .tag{display:inline-block;margin-right:6px;background:#2a2413;border:1px solid #4d4220;color:#f0d98a;border-radius:999px;padding:1px 8px;font-size:.75rem}
 .dl{display:inline-block;margin-top:10px;color:#8fd9cb;font-size:.85rem;text-decoration:none;border-bottom:1px solid #24544c;padding-bottom:1px}
+.gap{background:transparent;border:1px dashed #2a3a58;border-radius:14px;padding:14px;color:#7d8fb0;font-size:.88rem;text-align:center}
 footer{margin-top:40px;color:#6c7c9a;font-size:.8rem;text-align:center}
 .note{background:#131c2e;border:1px dashed #24334f;border-radius:14px;padding:14px;color:#93a4c4;font-size:.88rem;margin-top:22px}
 """
@@ -41,44 +45,73 @@ def page(title, body):
             f"<title>{html.escape(title)}</title>\n<style>{CSS}</style>\n</head>\n<body>\n"
             f"<div class=\"wrap\">{body}</div>\n</body>\n</html>\n")
 
+def item_html(course, item, kind):
+    url = RAW % course.get("repo", "lectures") + item["file"]
+    desc = f"<p class=\"desc\">{html.escape(item['desc'])}</p>" if item.get("desc") else ""
+    tag = f" · <span class=\"tag\">{html.escape(item['tag'])}</span>" if item.get("tag") else ""
+    label = "سكشن" if kind == "section" else "محاضرة"
+    return ("<li class=\"lecture\">"
+            "<div class=\"head\">"
+            f"<span class=\"num\">{item['n']:02d}</span>"
+            f"<div><h2 class=\"ltitle\">{html.escape(item['title'])}</h2>"
+            f"<div class=\"meta\">{label} {item['n']} · {html.escape(item.get('dur',''))}{tag}</div></div>"
+            "</div>"
+            f"{desc}"
+            f"<video controls preload=\"none\" playsinline poster=\"{item['thumb']}\" src=\"{url}\"></video>"
+            f"<a class=\"dl\" href=\"{url}\" download>تحميل</a>"
+            "</li>")
+
+def group_html(course, key, heading, note, kind):
+    items = course.get(key) or []
+    if not items:
+        return ""
+    gaps = set(course.get(key + "_gaps") or [])
+    by_n = {i["n"]: i for i in items}
+    top = max(by_n) if by_n else 0
+    rows = []
+    for n in range(1, top + 1):
+        if n in by_n:
+            rows.append(item_html(course, by_n[n], kind))
+        elif n in gaps:
+            rows.append(f"<li class=\"gap\">مفيش سكشن {n} في ملفات الدكتور، فالترقيم مكمّل زي ما هو</li>")
+    note_html = f"<p class=\"groupnote\">{html.escape(note)}</p>" if note else ""
+    return f"<h2 class=\"group\">{html.escape(heading)}</h2>\n{note_html}\n<ol class=\"lectures\">" + "\n".join(rows) + "</ol>\n"
+
 cards = []
 for c in data["courses"]:
-    n = len(c["lectures"])
+    n_lec = len(c.get("lectures") or [])
+    n_sec = len(c.get("sections") or [])
+    parts = [f"{n_lec} محاضرة"] if n_lec else []
+    if n_sec:
+        parts.append(f"{n_sec} سكشن")
     cards.append(
         f"<li><a class=\"course\" href=\"{c['slug']}.html\">"
         f"<span class=\"name\">{html.escape(c['name'])}</span>"
         f"<span class=\"ar\">{html.escape(c['ar'])}</span>"
-        f"<span class=\"count\">{n} محاضرة</span></a></li>")
+        f"<span class=\"count\">{' · '.join(parts)}</span></a></li>")
 
 body = (f"<h1>{html.escape(data['title'])}</h1>\n<p class=\"sub\">{html.escape(data['subtitle'])}</p>\n"
         "<ul class=\"courses\">" + "\n".join(cards) + "</ul>\n"
-        "<div class=\"note\">باقي المواد بتتضاف واحدة واحدة، وكل محاضرة جديدة بتظهر هنا على طول.</div>\n"
+        "<div class=\"note\">باقي المواد بتتضاف واحدة واحدة، وكل محاضرة أو سكشن جديد بيظهر هنا على طول.</div>\n"
         "<footer>Designed by Omar Khaled · @aimo011</footer>")
 (out / "index.html").write_text(page(data["title"], body), encoding="utf-8")
 
 for c in data["courses"]:
-    items = []
-    for L in c["lectures"]:
-        url = RAW % c.get("repo", "lectures") + L["file"]
-        desc = f"<p class=\"desc\">{html.escape(L['desc'])}</p>" if L.get("desc") else ""
-        items.append(
-            "<li class=\"lecture\">"
-            "<div class=\"head\">"
-            f"<span class=\"num\">{L['n']:02d}</span>"
-            f"<div><h2 class=\"ltitle\">{html.escape(L['title'])}</h2>"
-            f"<div class=\"meta\">محاضرة {L['n']} · {html.escape(L.get('dur',''))}"
-            + (f" · <span class=\"tag\">{html.escape(L['tag'])}</span>" if L.get("tag") else "")
-            + "</div></div>"
-            "</div>"
-            f"{desc}"
-            f"<video controls preload=\"none\" playsinline poster=\"{L['thumb']}\" src=\"{url}\"></video>"
-            f"<a class=\"dl\" href=\"{url}\" download>تحميل المحاضرة</a>"
-            "</li>")
+    n_lec = len(c.get("lectures") or [])
+    n_sec = len(c.get("sections") or [])
+    bits = []
+    if n_lec:
+        bits.append(f"{n_lec} محاضرة")
+    if n_sec:
+        bits.append(f"{n_sec} سكشن")
     body = (f"<a class=\"back\" href=\"index.html\">← كل المواد</a>\n"
             f"<h1>{html.escape(c['name'])}</h1>\n"
-            f"<p class=\"sub\">{html.escape(c['ar'])} · {len(c['lectures'])} محاضرة</p>\n"
-            "<ol class=\"lectures\">" + "\n".join(items) + "</ol>\n"
-            "<footer>Designed by Omar Khaled · @aimo011</footer>")
+            f"<p class=\"sub\">{html.escape(c['ar'])} · {' · '.join(bits)}</p>\n")
+    body += group_html(c, "lectures", "المحاضرات", "", "lecture")
+    body += group_html(c, "sections", "السكاشن",
+                       "مفيش سكشن ٣ في ملفات الدكتور، فالترقيم مكمّل زي ما هو (١، ٢، ٤، ٥…) ومش هنعيد ترقيم الباقي.",
+                       "section")
+    body += "<footer>Designed by Omar Khaled · @aimo011</footer>"
     (out / f"{c['slug']}.html").write_text(page(c["name"], body), encoding="utf-8")
 
 (out / ".nojekyll").write_text("", encoding="utf-8")

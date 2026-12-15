@@ -13,6 +13,7 @@ if len(sys.argv) < 7:
 slug, name, ar, num, title, src = sys.argv[1:7]
 desc = sys.argv[7] if len(sys.argv) > 7 else ""
 TAG = os.environ.get("TAG", "")
+GROUP = os.environ.get("GROUP", "lectures")   # lectures | sections
 num = int(num)
 src = pathlib.Path(src)
 data = json.load(open("courses.json", encoding="utf-8"))
@@ -24,11 +25,13 @@ course = next((c for c in data["courses"] if c["slug"] == slug), None)
 if course is None:
     course = {"slug": slug, "name": name, "ar": ar, "repo": REPO, "lectures": []}
     data["courses"].append(course)
+course.setdefault(GROUP, [])
 
-stem = f"lecture-{num:02d}-" + re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")
+prefix = "section" if GROUP == "sections" else "lecture"
+stem = f"{prefix}-{num:02d}-" + re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")
 stem = stem[:60].rstrip("-")
 video_rel = f"videos/{slug}/{stem}.mp4"
-thumb_rel = f"thumbs/{slug}-{num:02d}.jpg"
+thumb_rel = f"thumbs/{slug}-{prefix}-{num:02d}.jpg"
 (MEDIA_DIR / video_rel).parent.mkdir(parents=True, exist_ok=True)
 pathlib.Path("docs/thumbs").mkdir(parents=True, exist_ok=True)
 
@@ -46,9 +49,9 @@ lecture = {"n": num, "title": title, "file": video_rel, "dur": mmss,
            "thumb": thumb_rel, "desc": desc}
 if TAG:
     lecture["tag"] = TAG
-course["lectures"] = [l for l in course["lectures"] if l["n"] != num] + [lecture]
-course["lectures"].sort(key=lambda l: l["n"])
+course[GROUP] = [l for l in course[GROUP] if l["n"] != num] + [lecture]
+course[GROUP].sort(key=lambda l: l["n"])
 json.dump(data, open("courses.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
 
 subprocess.run([sys.executable, "build.py"], check=True)
-print(f"added {slug} lecture {num}: {video_rel} ({mmss})")
+print(f"added {slug} {GROUP} {num}: {video_rel} ({mmss})")
