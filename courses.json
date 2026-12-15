@@ -55,6 +55,15 @@
           "thumb": "thumbs/pathology-06.jpg",
           "desc": "أول محاضرة بالشرح المفصّل. بيشرح الأمراض الالتهابية في الرئة: pneumonia بأنواعها (lobar pneumonia و bronchopneumonia و aspiration pneumonia)، والـ lung abscess، والـ tuberculosis (primary و post-primary و miliary)، والـ Adult Respiratory Distress Syndrome والانتقال من lobar pneumonia لـ ARDS، مع صور الأشعة.",
           "tag": "نسخة مفصّلة"
+        },
+        {
+          "n": 7,
+          "title": "COPD, Emphysema and Sarcoidosis",
+          "file": "videos/pathology/lecture-07-copd-emphysema-and-sarcoidosis.mp4",
+          "dur": "13:12",
+          "thumb": "thumbs/pathology-07.jpg",
+          "desc": "بيشرح أمراض الرئة المنتشرة (diffuse lung diseases): الـ COPD والـ emphysema (hyperinflation و flat diaphragm و bullae)، والـ sarcoidosis ومراحلها الأربعة، والـ pneumoconiosis زي silicosis (eggshell calcification و hilar lymphadenopathy)، مع مقارنات أشعة عادية و HRCT.",
+          "tag": "نسخة مفصّلة"
         }
       ],
       "repo": "lectures"
