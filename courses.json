@@ -192,6 +192,14 @@
           "dur": "28:29",
           "thumb": "thumbs/mechatronics-lecture-02.jpg",
           "desc": "محاضرة ٢: مكونات أنظمة الميكاترونيكس — فكرة النظام (input ← process ← output ← feedback)، والمكونات الأساسية: sensors كمصادر إدخال (بتقرا physical quantity وتحوّلها لإشارة كهربية)، وactuators كمصادر إخراج (بتحوّل الإشارة الكهربية لحركة أو فعل)، والـ electro-mechanical elements، والـ electrical/electronic elements (switches و relays و motors وغيرها)، والـ main functions زي dynamic system modelling و simulation و optimization و control system design و real-time interfacing، وبعدها تطبيق كامل على جهاز الـ ventilator كميكاترونيك system."
+        },
+        {
+          "n": 3,
+          "title": "Sensors and Transducers in Mechatronics",
+          "file": "videos/mechatronics/lecture-03-sensors-and-transducers-in-mechatronics.mp4",
+          "dur": "22:58",
+          "thumb": "thumbs/mechatronics-lecture-03.jpg",
+          "desc": "محاضرة ٣: الحساسات والـ transducers في الميكاترونيكس — الفرق بين active transducer (بيولّد إشارة كهربية لوحده زي thermocouple و piezoelectric) و passive transducer (محتاج مصدر قدرة خارجي زي LVDT و photovoltaic cell و strain gauge)، وخصائص الحساس (range و resolution و response time و stability)، والـ displacement sensors (potentiometer و strain gauge و capacitive و inductive LVDT)، والـ position sensors (hall effect و optical encoder وغيرها)، وتطبيقاتها في الطب زي الـ prosthetics والـ respiratory monitoring والأجهزة التشخيصية."
         }
       ]
     }
