@@ -90,6 +90,15 @@
           "thumb": "thumbs/pathology-section-01.jpg",
           "desc": "سكشن ١: تشوهات الفقرات (vertebral anomalies و spina bifida)، والـ osteopetrosis (bone within bone)، والـ osteogenesis imperfecta، والـ achondroplasia، والـ congenital hip dysplasia، مع صور الأشعة والـ CT لكل حالة.",
           "tag": "سكشن"
+        },
+        {
+          "n": 2,
+          "title": "Inflammatory and Infectious Disorders",
+          "file": "videos/pathology/section-02-inflammatory-and-infectious-disorders.mp4",
+          "dur": "31:50",
+          "thumb": "thumbs/pathology-section-02.jpg",
+          "desc": "سكشن ٢: الأمراض الالتهابية والمعدية — rheumatoid arthritis (bone erosion و joint space narrowing)، والـ ankylosing spondylitis (bamboo spine)، والـ osteoarthritis (joint space obliteration و osteophytes)، والـ osteomyelitis الحاد والمزمن، مع صور أشعة لكل حالة.",
+          "tag": "سكشن"
         }
       ],
       "sections_gaps": [

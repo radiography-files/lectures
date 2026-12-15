@@ -67,7 +67,7 @@ def group_html(course, key, heading, note, kind):
         return ""
     gaps = set(course.get(key + "_gaps") or [])
     by_n = {i["n"]: i for i in items}
-    top = max(by_n) if by_n else 0
+    top = (max(by_n) + 1) if by_n else 0   # a gap right after the last item still shows
     rows = []
     for n in range(1, top + 1):
         if n in by_n:
