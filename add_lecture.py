@@ -12,6 +12,7 @@ if len(sys.argv) < 7:
     sys.exit(__doc__)
 slug, name, ar, num, title, src = sys.argv[1:7]
 desc = sys.argv[7] if len(sys.argv) > 7 else ""
+TAG = os.environ.get("TAG", "")
 num = int(num)
 src = pathlib.Path(src)
 data = json.load(open("courses.json", encoding="utf-8"))
@@ -43,6 +44,8 @@ subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "12", "-i", str(MEDIA_DIR 
 
 lecture = {"n": num, "title": title, "file": video_rel, "dur": mmss,
            "thumb": thumb_rel, "desc": desc}
+if TAG:
+    lecture["tag"] = TAG
 course["lectures"] = [l for l in course["lectures"] if l["n"] != num] + [lecture]
 course["lectures"].sort(key=lambda l: l["n"])
 json.dump(data, open("courses.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)

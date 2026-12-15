@@ -27,6 +27,7 @@ h1{font-size:1.6rem;margin:0 0 6px}
 .meta{color:#8fa1c2;font-size:.82rem;margin-top:2px}
 .desc{color:#a9b8d4;font-size:.88rem;margin:0 0 12px}
 video{width:100%;max-width:420px;margin:0 auto;border-radius:12px;background:#000;display:block}
+.tag{display:inline-block;margin-right:6px;background:#2a2413;border:1px solid #4d4220;color:#f0d98a;border-radius:999px;padding:1px 8px;font-size:.75rem}
 .dl{display:inline-block;margin-top:10px;color:#8fd9cb;font-size:.85rem;text-decoration:none;border-bottom:1px solid #24544c;padding-bottom:1px}
 footer{margin-top:40px;color:#6c7c9a;font-size:.8rem;text-align:center}
 .note{background:#131c2e;border:1px dashed #24334f;border-radius:14px;padding:14px;color:#93a4c4;font-size:.88rem;margin-top:22px}
@@ -65,7 +66,9 @@ for c in data["courses"]:
             "<div class=\"head\">"
             f"<span class=\"num\">{L['n']:02d}</span>"
             f"<div><h2 class=\"ltitle\">{html.escape(L['title'])}</h2>"
-            f"<div class=\"meta\">محاضرة {L['n']} · {html.escape(L.get('dur',''))}</div></div>"
+            f"<div class=\"meta\">محاضرة {L['n']} · {html.escape(L.get('dur',''))}"
+            + (f" · <span class=\"tag\">{html.escape(L['tag'])}</span>" if L.get("tag") else "")
+            + "</div></div>"
             "</div>"
             f"{desc}"
             f"<video controls preload=\"none\" playsinline poster=\"{L['thumb']}\" src=\"{url}\"></video>"

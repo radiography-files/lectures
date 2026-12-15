@@ -46,6 +46,15 @@
           "dur": "18:16",
           "thumb": "thumbs/pathology-05.jpg",
           "desc": "بيغطي الأورام العظمية الحميدة والخبيثة: osteochondroma و osteoma و enchondroma والـ giant cell tumour، والـ osteosarcoma و chondrosarcoma و Ewing sarcoma والـ bone metastases والـ multiple myeloma، بجداول الأماكن والشكل الإشعاعي لكل ورم، وبعدها الـ fractures وتعريفها وأنواعها (simple و compound و comminuted و greenstick وغيرها)."
+        },
+        {
+          "n": 6,
+          "title": "Inflammatory Diseases of the Lung",
+          "file": "videos/pathology/lecture-06-inflammatory-diseases-of-the-lung.mp4",
+          "dur": "14:12",
+          "thumb": "thumbs/pathology-06.jpg",
+          "desc": "أول محاضرة بالشرح المفصّل. بيشرح الأمراض الالتهابية في الرئة: pneumonia بأنواعها (lobar pneumonia و bronchopneumonia و aspiration pneumonia)، والـ lung abscess، والـ tuberculosis (primary و post-primary و miliary)، والـ Adult Respiratory Distress Syndrome والانتقال من lobar pneumonia لـ ARDS، مع صور الأشعة.",
+          "tag": "نسخة مفصّلة"
         }
       ],
       "repo": "lectures"
