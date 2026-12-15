@@ -73,6 +73,15 @@
           "thumb": "thumbs/pathology-08.jpg",
           "desc": "بيشرح أمراض الـ pleura: الـ pneumothorax (العادي والـ tension pneumothorax) والـ pleural effusion وعلاماته الإشعاعية (blunting of the costophrenic angle و meniscus sign)، وبعدها أورام الرئة: أسباب الـ multiple lung nodules والـ lung carcinoma والـ pulmonary metastases (cannonball)، مع صور أشعة لكل حالة.",
           "tag": "نسخة مفصّلة"
+        },
+        {
+          "n": 9,
+          "title": "Gastrointestinal System",
+          "file": "videos/pathology/lecture-09-gastrointestinal-system.mp4",
+          "dur": "13:39",
+          "thumb": "thumbs/pathology-09.jpg",
+          "desc": "بيشرح أمراض الجهاز الهضمي: الـ esophagus (achalasia وعلامة bird-beak والـ foreign bodies)، والـ peptic ulcer، والـ small bowel obstruction وعلاماته (multiple air-fluid levels و valgus pattern)، والـ adynamic ileus والفرق بينه وبين الانسداد، مع صور أشعة و contrast studies.",
+          "tag": "نسخة مفصّلة"
         }
       ],
       "repo": "lectures"
