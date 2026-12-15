@@ -442,6 +442,14 @@
           "dur": "19:22",
           "thumb": "thumbs/mathematics-lecture-01.jpg",
           "desc": "المحاضرة الأولى: نظام الأعداد الحقيقية — مجموعات الأعداد N و Z و Q و R والعلاقة بينهم (N ⊂ Z ⊂ Q ⊂ R)، والفرق بين الأعداد الـ rational والـ irrational والـ Q′ وإن R = Q ∪ Q′، وتمثيل الأعداد على الـ real number line والـ coordinate line، وقواعد الترتيب (a < b و a + c < b + c وتأثير الضرب أو القسمة على عدد سالب في إشارة المتباينة)، والـ intervals وأنواعها (open و closed و half-open و finite و infinite) بالشكل الهندسي لكل نوع، وحل الـ inequalities خطوة بخطوة، والـ absolute value وتعريفها |x| وخواصها وحل المعادلات والمتباينات اللي فيها زي |x| < a."
+        },
+        {
+          "n": 2,
+          "title": "الرياضيات ٢: الدوال ومجالها واختبار الخط الرأسي",
+          "file": "videos/mathematics/lecture-02.mp4",
+          "dur": "18:55",
+          "thumb": "thumbs/mathematics-lecture-02.jpg",
+          "desc": "المحاضرة الثانية: الدوال ومجالها — تعريف الـ function كـ relation من مجموعة X لمجموعة Y بحيث لكل x قيمة y واحدة، والـ domain (Df) والـ codomain والـ range (Rf) والـ image والـ independent و dependent variable، واختبار إذا كانت العلاقة دالة ولا لأ من أمثلة الأسهم، وإيجاد الـ domain لدوال زي x² و 1/(x² - x) والجذر التربيعي، وحساب f(0) و f(1/2) و f(-1)، وخواص الدوال: الـ even function (f(-x) = f(x) وتماثل حول محور y) والـ odd function (f(-x) = -f(x) وتماثل حول نقطة الأصل)، وجمع وضرب الدوال الزوجية والفردية، وقراءة الزوجية من الرسم البياني."
         }
       ]
     }
