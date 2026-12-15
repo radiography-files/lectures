@@ -170,6 +170,22 @@
           "desc": "الجزء التاني من البراكتس: الحالات ٢٦–٥٠، بنفس الترتيب، صورة الحالة وبعدها الإجابة."
         }
       ]
+    },
+    {
+      "slug": "mechatronics",
+      "name": "Mechatronics (OFRME200)",
+      "ar": "ميكاترونيكس",
+      "repo": "lectures",
+      "lectures": [
+        {
+          "n": 1,
+          "title": "Introduction to Mechatronics",
+          "file": "videos/mechatronics/lecture-01-introduction-to-mechatronics.mp4",
+          "dur": "24:20",
+          "thumb": "thumbs/mechatronics-lecture-01.jpg",
+          "desc": "محاضرة ١: مقدمة الميكاترونيكس — تعريف المصطلح وأصله (Tetsuro Mori في Yaskawa سنة 1969، والكلمة من mecha + tronics)، وإنه مجال متعدد التخصصات (mechanical و electronics و computer و telecommunications و systems و control engineering)، ومكونات أي نظام ميكاترونيكس (sensors و actuators و controller وإزاي بيشتغلوا مع بعض)، ومميزاته وعيوبه، وتطبيقاته في المجال الصحي زي الكراسي المتحركة الذكية والـ assistive mobility."
+        }
+      ]
     }
   ]
 }
