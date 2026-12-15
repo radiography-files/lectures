@@ -29,9 +29,10 @@ data = json.load(open("courses.json", encoding="utf-8"))
 course = next((c for c in data["courses"] if c["slug"] == slug), None)
 if course is None:
     sys.exit(f"no course {slug}")
-lecture = next((l for l in course["lectures"] if l["n"] == num), None)
+GROUP = os.environ.get("GROUP", "lectures")      # lectures | sections | practice
+lecture = next((l for l in (course.get(GROUP) or []) if l["n"] == num), None)
 if lecture is None:
-    sys.exit(f"no lecture {num} in {slug}; use add_lecture.py to add it")
+    sys.exit(f"no {GROUP} item {num} in {slug}; use add_lecture.py to add it")
 
 video_path = MEDIA_DIR / lecture["file"]          # same path on purpose: URL stays put
 thumb_path = pathlib.Path("docs") / lecture["thumb"]
@@ -56,4 +57,4 @@ if "tag" in opts:
 
 json.dump(data, open("courses.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
 subprocess.run([sys.executable, "build.py"], check=True)
-print(f"replaced {slug} lecture {num} at {lecture['file']} ({lecture['dur']})")
+print(f"replaced {slug} {GROUP} {num} at {lecture['file']} ({lecture['dur']})")
