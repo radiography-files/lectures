@@ -466,6 +466,22 @@
           "dur": "21:47",
           "thumb": "thumbs/mathematics-lecture-04.jpg",
           "desc": "المحاضرة الرابعة: النهايات — تعريف الـ limit (الدالة بتقرب من قيمة L لما x تقرب من a)، وفكرة الـ limit من جدول قيم لدالة غير معرّفة عند النقطة زي (√x - 1)/(x - 1) عند x = 1، وقوانين النهايات (الجمع والطرح والضرب والقسمة والثابت)، والـ one-sided limits (x → a⁺ و x → a⁻) وإمتى النهاية موجودة، ومثال على دالة piecewise النهاية عندها مش موجودة، وإيجاد النهاية بالتعويض المباشر في الـ polynomials والـ rational functions، وبعدها الـ algebraic manipulation للكسور اللي بتطلع صفر على صفر."
+        },
+        {
+          "n": 5,
+          "title": "الرياضيات ٥: الاستمرارية",
+          "file": "videos/mathematics/lecture-05.mp4",
+          "dur": "16:47",
+          "thumb": "thumbs/mathematics-lecture-05.jpg",
+          "desc": "المحاضرة الخامسة: الاستمرارية — تعريف إن الدالة continuous عند نقطة، واختبار الاستمرارية بشروطه الثلاثة (إن c جوّه الـ domain، وإن الـ limit موجود، وإن الـ limit = f(c))، والاستمرارية عند نقطة داخلية أو عند طرف الـ interval (left endpoint و right endpoint)، وأمثلة على فحص استمرارية دوال piecewise عند نقطة زي x = 2 و x = 1، وخواص الدوال المستمرة (الجمع والطرح والضرب والقسمة والـ constant multiples والـ powers والـ roots)، وإن الـ polynomials مستمرة على R والـ rational functions مستمرة ما عدا أصفار المقام، واستمرارية الدوال المثلثية sin و cos و tan و cot و sec و csc والنقاط اللي بتنكسر عندها."
+        },
+        {
+          "n": 6,
+          "title": "الرياضيات ٦: المشتقات",
+          "file": "videos/mathematics/lecture-06.mp4",
+          "dur": "22:50",
+          "thumb": "thumbs/mathematics-lecture-06.jpg",
+          "desc": "المحاضرة السادسة: المشتقات — قواعد الـ differentiation: الـ constant rule (مشتقة الثابت صفر)، والـ power rule (x^n → n x^{n-1}) بجدول أمثلة، والـ constant multiple rule، وقاعدتي الجمع والطرح مع أمثلة على الـ polynomials، والـ product rule (مشتقة الأول × الثاني + الأول × مشتقة الثاني) بمثال، والـ quotient rule بمثال على كسر، والـ chain rule أو مشتقة قوة دالة d/dx [f(x)]^n = n [f(x)]^{n-1} f'(x)، ومشتقات بعض الدوال الأساسية زي 1/√x."
         }
       ]
     },
