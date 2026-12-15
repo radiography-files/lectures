@@ -34,6 +34,7 @@ video{width:100%;max-width:420px;margin:0 auto;border-radius:12px;background:#00
 .dl{display:inline-block;margin-top:10px;color:#8fd9cb;font-size:.85rem;text-decoration:none;border-bottom:1px solid #24544c;padding-bottom:1px}
 .gap{background:transparent;border:1px dashed #2a3a58;border-radius:14px;padding:14px;color:#7d8fb0;font-size:.88rem;text-align:center}
 footer{margin-top:40px;color:#6c7c9a;font-size:.8rem;text-align:center}
+.inote{background:#0f1826;border:1px dashed #24334f;border-radius:10px;padding:8px 10px;color:#8fa1c2;font-size:.82rem;margin:0 0 10px}
 .note{background:#131c2e;border:1px dashed #24334f;border-radius:14px;padding:14px;color:#93a4c4;font-size:.88rem;margin-top:22px}
 """
 
@@ -49,6 +50,7 @@ def item_html(course, item, kind):
     url = RAW % course.get("repo", "lectures") + item["file"]
     desc = f"<p class=\"desc\">{html.escape(item['desc'])}</p>" if item.get("desc") else ""
     tag = f" · <span class=\"tag\">{html.escape(item['tag'])}</span>" if item.get("tag") else ""
+    note = f"<div class=\"inote\">{html.escape(item['note'])}</div>" if item.get("note") else ""
     label = "سكشن" if kind == "section" else "محاضرة"
     return ("<li class=\"lecture\">"
             "<div class=\"head\">"
@@ -56,7 +58,7 @@ def item_html(course, item, kind):
             f"<div><h2 class=\"ltitle\">{html.escape(item['title'])}</h2>"
             f"<div class=\"meta\">{label} {item['n']} · {html.escape(item.get('dur',''))}{tag}</div></div>"
             "</div>"
-            f"{desc}"
+            f"{note}{desc}"
             f"<video controls preload=\"none\" playsinline poster=\"{item['thumb']}\" src=\"{url}\"></video>"
             f"<a class=\"dl\" href=\"{url}\" download>تحميل</a>"
             "</li>")

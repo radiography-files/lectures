@@ -88,8 +88,7 @@
           "file": "videos/pathology/section-01-pathology-of-the-skeletal-system.mp4",
           "dur": "23:58",
           "thumb": "thumbs/pathology-section-01.jpg",
-          "desc": "سكشن ١: تشوهات الفقرات (vertebral anomalies و spina bifida)، والـ osteopetrosis (bone within bone)، والـ osteogenesis imperfecta، والـ achondroplasia، والـ congenital hip dysplasia، مع صور الأشعة والـ CT لكل حالة.",
-          "tag": "سكشن"
+          "desc": "سكشن ١: تشوهات الفقرات (vertebral anomalies و spina bifida)، والـ osteopetrosis (bone within bone)، والـ osteogenesis imperfecta، والـ achondroplasia، والـ congenital hip dysplasia، مع صور الأشعة والـ CT لكل حالة."
         },
         {
           "n": 2,
@@ -97,8 +96,16 @@
           "file": "videos/pathology/section-02-inflammatory-and-infectious-disorders.mp4",
           "dur": "31:50",
           "thumb": "thumbs/pathology-section-02.jpg",
-          "desc": "سكشن ٢: الأمراض الالتهابية والمعدية — rheumatoid arthritis (bone erosion و joint space narrowing)، والـ ankylosing spondylitis (bamboo spine)، والـ osteoarthritis (joint space obliteration و osteophytes)، والـ osteomyelitis الحاد والمزمن، مع صور أشعة لكل حالة.",
-          "tag": "سكشن"
+          "desc": "سكشن ٢: الأمراض الالتهابية والمعدية — rheumatoid arthritis (bone erosion و joint space narrowing)، والـ ankylosing spondylitis (bamboo spine)، والـ osteoarthritis (joint space obliteration و osteophytes)، والـ osteomyelitis الحاد والمزمن، مع صور أشعة لكل حالة."
+        },
+        {
+          "n": 4,
+          "title": "Metabolic Bone Diseases",
+          "file": "videos/pathology/section-04-metabolic-bone-diseases.mp4",
+          "dur": "25:53",
+          "thumb": "thumbs/pathology-section-04.jpg",
+          "desc": "سكشن ٤: أمراض العظام الأيضية — الـ osteoporosis وعلاماته الإشعاعية (osteopenia و cortical thinning و vertebral fractures والشكل الـ washed-out) والـ DXA و BMD، والـ osteomalacia والـ rickets (cupping و fraying في الـ metaphysis و Looser's zone والـ pseudofracture)، والـ Paget's disease (cortical thickening و bone enlargement و coarse trabeculae)، مع صور أشعة لكل حالة.",
+          "note": "ملفك مرقّم ٤، والسلايد عند الدكتور مكتوب عليه Practical Session 3 — نفس المحتوى، والترقيم على الصفحة ماشي بترقيم ملفاتك."
         }
       ],
       "sections_gaps": [
