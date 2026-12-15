@@ -427,6 +427,23 @@
           "desc": "المحاضرة الثانية: تصميم جهاز الأشعة السينية — الـ X-ray tube كـ diode: الـ cathode والـ filament (tungsten) والـ thermionic emission والـ focusing cup، والـ anode (tungsten target) والـ actual و effective focal spot والـ line focus principle والـ anode heel effect والـ rotating anode، والـ tube envelope والـ housing والـ shielding والـ filtration، والفرق بين filament current و tube current والـ saturation والـ space charge، وعلاقة الـ kVp بطاقة الفوتون والـ mA و mAs بعدد الفوتونات، وكفاءة إنتاج الأشعة (أقل من 1% X-rays والباقي heat)، والـ characteristic radiation والـ bremsstrahlung، وأسباب تلف الأنبوبة (filament breakage و anode pitting و bearing wear و loss of vacuum) والـ rating charts والـ cooling، والـ focal spot blur والـ penumbra."
         }
       ]
+    },
+    {
+      "slug": "mathematics",
+      "name": "Mathematics",
+      "ar": "الرياضيات ١",
+      "repo": "lectures",
+      "year": "first",
+      "lectures": [
+        {
+          "n": 1,
+          "title": "الرياضيات ١: نظام الأعداد الحقيقية والفترات والمتباينات والقيمة المطلقة",
+          "file": "videos/mathematics/lecture-01.mp4",
+          "dur": "19:22",
+          "thumb": "thumbs/mathematics-lecture-01.jpg",
+          "desc": "المحاضرة الأولى: نظام الأعداد الحقيقية — مجموعات الأعداد N و Z و Q و R والعلاقة بينهم (N ⊂ Z ⊂ Q ⊂ R)، والفرق بين الأعداد الـ rational والـ irrational والـ Q′ وإن R = Q ∪ Q′، وتمثيل الأعداد على الـ real number line والـ coordinate line، وقواعد الترتيب (a < b و a + c < b + c وتأثير الضرب أو القسمة على عدد سالب في إشارة المتباينة)، والـ intervals وأنواعها (open و closed و half-open و finite و infinite) بالشكل الهندسي لكل نوع، وحل الـ inequalities خطوة بخطوة، والـ absolute value وتعريفها |x| وخواصها وحل المعادلات والمتباينات اللي فيها زي |x| < a."
+        }
+      ]
     }
   ]
 }
