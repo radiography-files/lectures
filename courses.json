@@ -4470,6 +4470,23 @@
           "desc": "سكشن ٨ عن تقييم جودة الصورة وأخطاء الفيلم (film errors and prevention): تصنيف الأخطاء وأسبابها وطريقة منعها — الأفلام اللي فيها gray fog (تخزين غلط أو تعريض للأشعة قبل التحميض، أو كيماويات مستهلكة، أو إضاءة آمنة مش شغالة، أو خلل في الـ potassium bromide)، والـ parallel white lines (الـ grid cutoff)، والـ black dots والـ branching static lines (كهرباء ستاتيكية)، والـ longitudinal lines والـ film yellowing، والـ cracked gelatin layer (reticulation) من فروق حرارة التحميض، والـ gelatin scratches والـ transparent strip — ولكل خطأ الـ primary cause والـ practical prevention."
         }
       ]
+    },
+    {
+      "slug": "english-language",
+      "name": "English Language and Terminology (ENG101)",
+      "ar": "الإنجليزية والمصطلحات",
+      "repo": "lectures",
+      "year": "first",
+      "lectures": [
+        {
+          "n": 1,
+          "title": "Lecture 1 — Week 1 (Lesson 1 + Lesson 2)",
+          "file": "videos/english-language/lecture-01-week-1-lesson-1-and-2.mp4",
+          "dur": "11:04",
+          "thumb": "thumbs/english-language-01.jpg",
+          "desc": "محاضرة ١ — الأسبوع الأول: الدرس الأول والتاني (الجزء الأول). الخلفية: صفحات كتاب د. أمل جلال ٢–٧."
+        }
+      ]
     }
   ]
 }
