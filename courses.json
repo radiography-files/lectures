@@ -1305,6 +1305,22 @@
           "dur": "11:28",
           "thumb": "thumbs/dark-room-section-01.jpg",
           "desc": "سكشن ١ (مقدمة) عن الغرفة المظلمة (dark room): إيه هي وليه موجودة، والـ dark room layout (مكانها في القسم، والـ hatches من غرفة التصوير، وإنها بعيدة عن الرطوبة والحرارة)، والـ size (١٠ متر مربع على الأقل)، والـ wall & ceiling، والـ revolving door entrance، والـ safe lighting (direct و indirect)، والـ pass box اللي فيه درجين للفيلم المعرّض وغير المعرّض."
+        },
+        {
+          "n": 2,
+          "title": "سكشن ٢: الأجهزة والسلامة — وحدات التحميض",
+          "file": "videos/dark-room/section-02.mp4",
+          "dur": "8:47",
+          "thumb": "thumbs/dark-room-section-02.jpg",
+          "desc": "سكشن ٢ عن الأجهزة والسلامة في الغرفة المظلمة: الـ manual processing unit (خزان التحميض اللي فيه developer و fixer و water)، وخطوات الـ film processing unit من المريض للفيلم للتحميض والغسيل، والـ automatic processing unit، ومواصفات الغرفة المظلمة المتظبطة (فصل الجزء الجاف عن المبلول، ترتيب الخطوات، ترتيب الأجهزة، وممرات واضحة للفنيين)، وبعدها الـ general safety measures (أقصى إضاءة آمنة، تهوية كويسة، مخرج تاني للحريق) والـ chemical safety measures (قراءة اللabels والتعليمات وتواريخ انتهاء المواد الكيميائية قبل الاستخدام)."
+        },
+        {
+          "n": 3,
+          "title": "سكشن ٣: تحميض الفيلم — الخطوات الخمس",
+          "file": "videos/dark-room/section-03.mp4",
+          "dur": "11:13",
+          "thumb": "thumbs/dark-room-section-03.jpg",
+          "desc": "سكشن ٣ عن تحميض الفيلم (radiographic film processing): الخمس خطوات الأساسية — developing و rinsing (stop bath) و fixing و washing و drying، وبعدها الـ manual processing sequence خطوة خطوة (الـ rinse/stop والـ final wash والوقت ودرجة الحرارة)، والـ automatic processing وليه أسرع وأكتر ثبات، والـ drying في المعمل الأوتوماتيك، والـ temperature و replenishment و filter/circulation والـ drain اللي بيحافظوا على كيمياء التحميض."
         }
       ]
     }
