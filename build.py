@@ -127,7 +127,7 @@ def course_card(c):
 
 
 def year_block(key, heading, door):
-    items = [c for c in data["courses"] if c.get("year", "current") == key]
+    items = [c for c in data["courses"] if c.get("year", "current") == key and not c.get("hidden")]
     out_html = f"<h2 class=\"group\">{html.escape(heading)}</h2>\n"
     if door:
         out_html += (f"<p class=\"groupnote\">لينك {html.escape(heading)} لوحده: "
@@ -146,7 +146,7 @@ body = (f"<h1>{html.escape(data['title'])}</h1>\n<p class=\"sub\">{html.escape(d
 (out / "index.html").write_text(page(data["title"], body), encoding="utf-8")
 
 def door_page(filename, heading, key, note):
-    items = [c for c in data["courses"] if c.get("year", "current") == key]
+    items = [c for c in data["courses"] if c.get("year", "current") == key and not c.get("hidden")]
     body = (f"<h1>{html.escape(heading)}</h1>\n"
             "<p class=\"sub\">مكتبة المحاضرات · شرح كل مادة بالصوت، مرتّب بالمادة</p>\n")
     if items:
