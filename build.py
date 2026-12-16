@@ -120,6 +120,7 @@ def counts(c):
     n_pra = len(c.get("practice") or [])
     n_tut = len(c.get("tutorials") or [])
     n_pend = len(c.get("pending") or [])
+    n_cards = sum(len(c.get(k) or []) for k in ("revision", "part1", "qbank", "extras_cards"))
     parts = []
     if n_pend:
         parts.append(f"{lec_text(c, n_lec)} من {lec_text(c, n_lec + n_pend)}")
@@ -131,6 +132,8 @@ def counts(c):
         parts.append(f"{n_pra} براكتس")
     if n_tut:
         parts.append(f"{n_tut} توتوريال")
+    if n_cards and not n_lec:
+        parts.append(f"{n_cards} كارت")
     return " · ".join(parts) or "قريب"
 
 
