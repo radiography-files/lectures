@@ -33,6 +33,8 @@ video{width:100%;max-width:420px;margin:0 auto;border-radius:12px;background:#00
 .tag{display:inline-block;margin-right:6px;background:#2a2413;border:1px solid #4d4220;color:#f0d98a;border-radius:999px;padding:1px 8px;font-size:.75rem}
 .dl{display:inline-block;margin-top:10px;color:#8fd9cb;font-size:.85rem;text-decoration:none;border-bottom:1px solid #24544c;padding-bottom:1px}
 .gap{background:transparent;border:1px dashed #2a3a58;border-radius:14px;padding:14px;color:#7d8fb0;font-size:.88rem;text-align:center}
+.lechead{list-style:none}
+.lechead h2.group{display:flex;align-items:center;justify-content:space-between;gap:10px;border-top:1px solid #1e2b45}
 footer{margin-top:40px;color:#6c7c9a;font-size:.8rem;text-align:center}
 .inote{background:#0f1826;border:1px dashed #24334f;border-radius:10px;padding:8px 10px;color:#8fa1c2;font-size:.82rem;margin:0 0 10px}
 .note{background:#131c2e;border:1px dashed #24334f;border-radius:14px;padding:14px;color:#93a4c4;font-size:.88rem;margin-top:22px}
@@ -46,7 +48,7 @@ def page(title, body):
             f"<title>{html.escape(title)}</title>\n<style>{CSS}</style>\n</head>\n<body>\n"
             f"<div class=\"wrap\">{body}</div>\n</body>\n</html>\n")
 
-def item_html(course, item, kind):
+def item_html(course, item, kind, badge=None):
     url = RAW % course.get("repo", "lectures") + item["file"]
     desc = f"<p class=\"desc\">{html.escape(item['desc'])}</p>" if item.get("desc") else ""
     tag = f" · <span class=\"tag\">{html.escape(item['tag'])}</span>" if item.get("tag") else ""
@@ -55,7 +57,7 @@ def item_html(course, item, kind):
     shown = item.get("lec", item["n"])
     return ("<li class=\"lecture\">"
             "<div class=\"head\">"
-            f"<span class=\"num\">{item['n']:02d}</span>"
+            f"<span class=\"num\">{(badge if badge is not None else item['n']):02d}</span>"
             f"<div><h2 class=\"ltitle\">{html.escape(item['title'])}</h2>"
             f"<div class=\"meta\">{label} {shown} · {html.escape(item.get('dur',''))}{tag}</div></div>"
             "</div>"
@@ -200,11 +202,26 @@ for c in data["courses"]:
     pend = set(c.get("pending") or [])
     top = max(list(lec) + list(pend) + [0])
     rows = []
-    for n in range(1, top + 1):
-        if n in lec:
-            rows.append(item_html(c, lec[n], "lecture"))
-        elif n in pend:
-            rows.append(f"<li class=\"gap\">محاضرة {n} — قريباً</li>")
+    if c.get("group_lectures"):
+        # one heading per lecture, cards numbered inside their lecture
+        by_lec = {}
+        for it in (c.get("lectures") or []):
+            by_lec.setdefault(it.get("lec", it["n"]), []).append(it)
+        for lec_no in sorted(set(by_lec) | set(pend)):
+            items = sorted(by_lec.get(lec_no, []), key=lambda i: i["n"])
+            if not items:
+                rows.append(f"<li class=\"gap\">محاضرة {lec_no} — قريباً</li>")
+                continue
+            rows.append(f"<li class=\"lechead\"><h2 class=\"group\">المحاضرة {lec_no}"
+                        f"<span class=\"count\">{len(items)} كارت</span></h2></li>")
+            for k, it in enumerate(items, 1):
+                rows.append(item_html(c, it, "lecture", badge=k))
+    else:
+        for n in range(1, top + 1):
+            if n in lec:
+                rows.append(item_html(c, lec[n], "lecture"))
+            elif n in pend:
+                rows.append(f"<li class=\"gap\">محاضرة {n} — قريباً</li>")
     if rows:
         body += "<h2 class=\"group\">المحاضرات</h2>\n<ol class=\"lectures\">" + "\n".join(rows) + "</ol>\n"
     elif not (c.get("tutorials") or c.get("sections") or c.get("practice")):
