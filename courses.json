@@ -177,6 +177,12 @@
           "heading": "المراجعة النهائية",
           "note": "المراجعة النهائية على المنهج — ٥ أجزاء: الجهاز العظمي (صفحات ١–٦٧)، الصدر (٦٨–١٠٧)، البطن والخاتمة (١٠٨–١١٨).",
           "kind": "practice"
+        },
+        {
+          "key": "practical",
+          "heading": "العملي",
+          "kind": "practice",
+          "note": "العملي — ٦ أجزاء، ٥٢ صفحة، ٣٧:٥٥ إجمالي."
         }
       ],
       "final_revision": [
@@ -219,6 +225,56 @@
           "dur": "6:58",
           "thumb": "thumbs/pathology-final-revision-05.jpg",
           "desc": "المراجعة النهائية — الجزء الخامس والأخير: البطن والخاتمة، صفحات ١٠٨–١١٨."
+        }
+      ],
+      "practical": [
+        {
+          "n": 1,
+          "title": "العملي — الجزء ١ (صفحات ١–١٠)",
+          "file": "videos/pathology/practical-part-01-pages-1-10.mp4",
+          "dur": "7:17",
+          "thumb": "thumbs/pathology-practical-01.jpg",
+          "desc": "العملي — الجزء ١، صفحات ١–١٠."
+        },
+        {
+          "n": 2,
+          "title": "العملي — الجزء ٢ (صفحات ١١–٢٠)",
+          "file": "videos/pathology/practical-part-02-pages-11-20.mp4",
+          "dur": "7:47",
+          "thumb": "thumbs/pathology-practical-02.jpg",
+          "desc": "العملي — الجزء ٢، صفحات ١١–٢٠."
+        },
+        {
+          "n": 3,
+          "title": "العملي — الجزء ٣ (صفحات ٢١–٣٠)",
+          "file": "videos/pathology/practical-part-03-pages-21-30.mp4",
+          "dur": "8:02",
+          "thumb": "thumbs/pathology-practical-03.jpg",
+          "desc": "العملي — الجزء ٣، صفحات ٢١–٣٠."
+        },
+        {
+          "n": 4,
+          "title": "العملي — الجزء ٤ (صفحات ٣١–٤٠)",
+          "file": "videos/pathology/practical-part-04-pages-31-40.mp4",
+          "dur": "7:40",
+          "thumb": "thumbs/pathology-practical-04.jpg",
+          "desc": "العملي — الجزء ٤، صفحات ٣١–٤٠."
+        },
+        {
+          "n": 5,
+          "title": "العملي — الجزء ٥ (صفحات ٤١–٥٠)",
+          "file": "videos/pathology/practical-part-05-pages-41-50.mp4",
+          "dur": "6:20",
+          "thumb": "thumbs/pathology-practical-05.jpg",
+          "desc": "العملي — الجزء ٥، صفحات ٤١–٥٠."
+        },
+        {
+          "n": 6,
+          "title": "العملي — الجزء ٦ (صفحات ٥١–٥٢)",
+          "file": "videos/pathology/practical-part-06-pages-51-52.mp4",
+          "dur": "0:49",
+          "thumb": "thumbs/pathology-practical-06.jpg",
+          "desc": "العملي — الجزء ٦، صفحات ٥١–٥٢."
         }
       ]
     },
