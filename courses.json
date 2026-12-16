@@ -170,7 +170,25 @@
           "desc": "الجزء التاني من البراكتس: الحالات ٢٦–٥٠، بنفس الترتيب، صورة الحالة وبعدها الإجابة."
         }
       ],
-      "year": "current"
+      "year": "current",
+      "extras": [
+        {
+          "key": "final_revision",
+          "heading": "المراجعة النهائية",
+          "note": "المراجعة النهائية على المنهج مقسّمة أجزاء، بتنزل بالترتيب.",
+          "kind": "practice"
+        }
+      ],
+      "final_revision": [
+        {
+          "n": 1,
+          "title": "الجزء الأول (صفحات ١–٣٤)",
+          "file": "videos/pathology/final-revision-01-pages-1-34.mp4",
+          "dur": "21:45",
+          "thumb": "thumbs/pathology-final-revision-01.jpg",
+          "desc": "المراجعة النهائية على الباثولوجي — الجزء الأول، صفحات ١–٣٤."
+        }
+      ]
     },
     {
       "slug": "mechatronics",
