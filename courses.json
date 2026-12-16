@@ -389,7 +389,8 @@
           "file": "videos/mechatronics/safety-in-labs.mp4",
           "dur": "3:12",
           "thumb": "thumbs/mechatronics-lab-05.jpg",
-          "desc": "السلامة في اللاب — ٧ سلايدات."
+          "desc": "السلامة في اللاب — ٧ سلايدات.",
+          "label": "فيديو"
         }
       ]
     },

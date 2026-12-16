@@ -53,7 +53,7 @@ def item_html(course, item, kind, badge=None):
     desc = f"<p class=\"desc\">{html.escape(item['desc'])}</p>" if item.get("desc") else ""
     tag = f" · <span class=\"tag\">{html.escape(item['tag'])}</span>" if item.get("tag") else ""
     note = f"<div class=\"inote\">{html.escape(item['note'])}</div>" if item.get("note") else ""
-    label = {"section": "سكشن", "practice": "جزء", "tutorial": "توتوريال", "revision": "كارت", "labs": "لاب"}.get(kind, "محاضرة")
+    label = item.get("label") or {"section": "سكشن", "practice": "جزء", "tutorial": "توتوريال", "revision": "كارت", "labs": "لاب"}.get(kind, "محاضرة")
     shown = item.get("lec", item["n"])
     return ("<li class=\"lecture\">"
             "<div class=\"head\">"
