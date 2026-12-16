@@ -71,8 +71,9 @@ def group_html(course, key, heading, note, kind):
     gaps = set(course.get(key + "_gaps") or [])
     by_n = {i["n"]: i for i in items}
     top = (max(by_n) + 1) if by_n else 0   # a gap right after the last item still shows
+    lo = min(list(by_n) + list(gaps) + [1])  # a list can start at 0 (Section 0)
     rows = []
-    for n in range(1, top + 1):
+    for n in range(lo, top + 1):
         if n in by_n:
             rows.append(item_html(course, by_n[n], kind))
         elif n in gaps:
@@ -199,7 +200,8 @@ for c in data["courses"]:
                  f"<li class=\"gap\">{EMPTY}</li></ol>\n")
     body += group_html(c, "tutorials", "التوتوريالز", "", "tutorial")
     body += group_html(c, "sections", "السكاشن",
-                       "مفيش سكشن ٣ في ملفات الدكتور، فالترقيم مكمّل زي ما هو (١، ٢، ٤، ٥…) ومش هنعيد ترقيم الباقي.",
+                       c.get("sections_note",
+                             "مفيش سكشن ٣ في ملفات الدكتور، فالترقيم مكمّل زي ما هو (١، ٢، ٤، ٥…) ومش هنعيد ترقيم الباقي."),
                        "section")
     body += group_html(c, "practice", "البراكتس — ٥٠ حالة",
                        "البراكتس مقسوم جزئين، كل جزء بياخد نص الحالات بالترتيب (١–٢٥ و٢٦–٥٠).",

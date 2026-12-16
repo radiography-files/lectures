@@ -1102,7 +1102,18 @@
           "thumb": "thumbs/basic-radiation-technique-lecture-01-part-4.jpg",
           "desc": "الجزء الرابع عن الكوع (elbow) والساعد: الوضعية AP للكوع وهو مفرود بالكامل، والبروزات الخاصة للكوع (elbow special projections) زي الـ acute flexion بطريقة Jones والـ trauma axial lateral بطريقة Coyle وبروزات رأس الكعبرة (radial head projections)، والوضعيات البديلة للمريض المستلقي (alternative supine projections)، والـ radial head lateromedial projection، وبيختم على الساعد عند الأطفال (pediatric forearm) ومناقشة أخطاء الوضعية والممارسات الغلط اللي باينة في الصورة."
         }
-      ]
+      ],
+      "sections": [
+        {
+          "n": 0,
+          "title": "سكشن ٠: مقدمة — المصطلحات التشريحية ووضعيات الجسم وتقييم الصورة",
+          "file": "videos/basic-radiation-technique/section-00.mp4",
+          "dur": "16:56",
+          "thumb": "thumbs/basic-radiation-technique-section-00.jpg",
+          "desc": "سكشن ٠ (مقدمة): المصطلحات التشريحية (anatomical terminology) زي الـ anterior و posterior و medial و lateral، ومصطلحات الوضعية (positioning terminology): الـ extension والـ flexion والـ abduction والـ adduction والـ rotation والـ supination والـ pronation، ووضعيات الجسم المختلفة، وبعدها الـ aftercare وتقييم جودة الصورة (assessment of image quality): تحديد هوية المريض والمنطقة المطلوبة والـ markers والـ projection الصحيحة والـ exposure المناسب والـ resolution والـ collimation والـ artifacts وإمتى نحتاج إعادة التصوير، وبيختم على معاملات التعريض في جهاز الأشعة (exposure parameters): الـ kVp والـ mAs وزمن التعريض."
+        }
+      ],
+      "sections_note": ""
     },
     {
       "slug": "scientific-research",
