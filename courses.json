@@ -562,6 +562,51 @@
           "desc": "بيكمّل تحليل المتجهات: الـ CLOs بتاعت المحاضرة (تمثيل الـ vector وحل مسائل المتجهات بالطرق الرياضية)، وطرق جمع المتجهات وإيجاد الـ resultant بقاعدة الـ parallelogram law والـ triangle law، والصيغة الـ Cartesian A = Ax i + Ay j وإيجاد الـ magnitude والاتجاه، وبعدها مسائل محلولة بالتفصيل: محصلة قوتين F1 = 100 N و F2 = 150 N بينهم زاوية ١١٥° بقانون الـ cosine (الـ resultant ٢١٢.٥٥ N) واتجاهها بقانون الـ sine (٣٩.٧٦°)، ومسألة تانية على قانوني الجيب وجيب التمام مع رسم مثلث القوى، وشكل لقوى مستوية متلاقية (coplanar concurrent forces) بزواياها ومحصلتها."
         }
       ]
+    },
+    {
+      "slug": "physics",
+      "name": "Physics",
+      "ar": "الفيزياء الأساسية",
+      "repo": "lectures",
+      "year": "first",
+      "lectures": [
+        {
+          "n": 1,
+          "lec": 1,
+          "title": "الفيزياء الأساسية (الأسبوع الأول): مقدمة وخريطة المقرر — الجزء الأول",
+          "file": "videos/physics/week-01-part-1.mp4",
+          "dur": "13:59",
+          "thumb": "thumbs/physics-week-01-part-1.jpg",
+          "desc": "الجزء الأول: مقدمة مقرر Basic Physics (OFRPY102) — بيانات المحاضرة ومعلومات تهمك (الحضور والـ quizzes)، وتوزيع الدرجات في الـ Assessment (الـ Practical والـ Quizzes and Assignments والـ Midterm والـ Final ودرجة النجاح)، وقواعد المحاضرة (الوقت والموبايل والـ contributions)، وخريطة المقرر (Tentative Course map) من الأسبوع السادس لحد الثاني عشر: states of matter والـ pressure in fluids والـ buoyancy والـ Archimedes principle والـ fluids at rest و flow والـ viscosity و Stokes law والـ oscillatory و damped motion والـ waves والـ sound والـ Doppler effect والـ magnetic field والـ induction والـ Lenz's law والـ elasticity و plasticity، وبعدها يعني إيه physics وأهداف المقرر، وتقسيم الفيزياء لستة أقسام كبيرة (classical physics قبل ١٩٠٠ والـ thermodynamics والـ optics والـ electromagnetism والـ modern physics)."
+        },
+        {
+          "n": 2,
+          "lec": 1,
+          "title": "الفيزياء الأساسية (الأسبوع الأول): مقدمة وخريطة المقرر — الجزء الثاني",
+          "file": "videos/physics/week-01-part-2.mp4",
+          "dur": "13:22",
+          "thumb": "thumbs/physics-week-01-part-2.jpg",
+          "desc": "الجزء الثاني: تطبيقات الفيزياء في الطب — الـ heat and temperature (الترمومترات الزئبقية والرقمية وغير التلامسية والـ cold compress)، والـ body mechanics وأنواع الـ levers في الجسم، والـ waves (الـ ECG والـ stethoscope)، والـ optics and imaging (الـ microscopy والـ endoscope)، والـ CT scan وطريقة عمله، والـ MRA والفرق بينها وبين الـ angiography، والـ PET scan والـ radiotracers، وأخيراً الـ dental materials (الـ hardness والـ tarnish والـ creep والـ thermal expansion والـ colour)."
+        },
+        {
+          "n": 3,
+          "lec": 2,
+          "title": "الفيزياء الأساسية (الأسبوع الثاني): الوحدات والأبعاد — الجزء الأول",
+          "file": "videos/physics/week-02-part-1.mp4",
+          "dur": "10:57",
+          "thumb": "thumbs/physics-week-02-part-1.jpg",
+          "desc": "الجزء الأول: Units & Dimensions — تعريف الـ fundamental quantities والـ units والـ dimensions، والـ fundamental quantities السبعة (mass و length و time و electric current و temperature و amount of substance و luminous intensity)، ووحدات الطول والزمن في الـ SI وتعريفاتها (الـ meter بالـ speed of light والـ second بذبذبات السيزيوم ١٣٣)، ونظام الـ CGS، وجدول الـ SI prefixes، والـ derived quantities ووحداتها (الـ area والـ volume والـ density)، وأمثلة على التحويل بين الوحدات (micrometre و nanometer)، وبعدها الـ Conversion of Units: معاملات التحويل (inch و mile و foot و light-year و knot) وطريقة التحويل بالقسمة على معامل واحد وضرب في التاني، مع مثال محلول لتحويل ١٥ بوصة لسنتيمتر."
+        },
+        {
+          "n": 4,
+          "lec": 2,
+          "title": "الفيزياء الأساسية (الأسبوع الثاني): الوحدات والأبعاد — الجزء الثاني",
+          "file": "videos/physics/week-02-part-2.mp4",
+          "dur": "11:15",
+          "thumb": "thumbs/physics-week-02-part-2.jpg",
+          "desc": "الجزء الثاني: تكملة الـ Conversion of Units بمثال تحويل سرعة عربية من m/s لـ miles/h و km/h، و quiz على تحويل المسافات، وتطبيق في الصحة: الـ Body Mass Index (BMI = mass/height²) وحسابه بالـ kg و m وبعدها بالـ pounds و inches، ومثال محلول (٨٥ kg و ١.٧٢ m → ٢٨.٧ kg/m² overweight)، وبعدها الـ Dimensional Analysis: رموز الـ dimensions [M] و [L] و [T]، وأبعاد الـ area والـ velocity والـ acceleration، وجدول الأبعاد للـ force والـ pressure والـ energy والـ power والـ coefficient of viscosity، ومثال على استنتاج قانون المسافة a^n t^m بالـ dimensional analysis، وأسئلة على المحاضرة."
+        }
+      ]
     }
   ]
 }
