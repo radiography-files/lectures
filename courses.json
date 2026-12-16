@@ -512,7 +512,7 @@
     {
       "slug": "mechanics",
       "name": "Mechanics",
-      "ar": "الميكانيكا ١",
+      "ar": "الميكانيكا",
       "repo": "lectures",
       "year": "first",
       "lectures": [
@@ -522,7 +522,8 @@
           "file": "videos/mechanics/lecture-01.mp4",
           "dur": "19:30",
           "thumb": "thumbs/mechanics-lecture-01.jpg",
-          "desc": "الجزء الأول: مقدمة الميكانيكا والميكانيكا الحيوية — تعريف mechanics كفرع من الـ physical science بيتعامل مع الـ forces وتأثيرها على الأجسام، والـ statics و dynamics و kinematics و kinetics، وتعريف الـ biomechanics (Bio + mechanics) ودراسة حركة وتركيب جسم الإنسان والـ internal و external forces، وتطبيقاتها في تحليل حركة الجسم كنظام segments، والـ mechanics في المجال الطبي: muscle force و joint mechanics و work و energy و power، والـ fluid mechanics في الجسم (hemodynamics و airflow و synovial fluid)، وتطبيقات الأمان في الشغل (proper lifting و fall prevention و ergonomics)."
+          "desc": "الجزء الأول: مقدمة الميكانيكا والميكانيكا الحيوية — تعريف mechanics كفرع من الـ physical science بيتعامل مع الـ forces وتأثيرها على الأجسام، والـ statics و dynamics و kinematics و kinetics، وتعريف الـ biomechanics (Bio + mechanics) ودراسة حركة وتركيب جسم الإنسان والـ internal و external forces، وتطبيقاتها في تحليل حركة الجسم كنظام segments، والـ mechanics في المجال الطبي: muscle force و joint mechanics و work و energy و power، والـ fluid mechanics في الجسم (hemodynamics و airflow و synovial fluid)، وتطبيقات الأمان في الشغل (proper lifting و fall prevention و ergonomics).",
+          "lec": 1
         },
         {
           "n": 2,
@@ -530,7 +531,35 @@
           "file": "videos/mechanics/lecture-02.mp4",
           "dur": "19:09",
           "thumb": "thumbs/mechanics-lecture-02.jpg",
-          "desc": "الجزء الثاني: الكميات والوحدات — تقسيم الـ engineering mechanics لـ solid mechanics و fluid mechanics وبعدها rigid bodies و deformable bodies و statics و dynamics، وتعريف الـ physical quantities (mass و force و displacement و velocity و acceleration) ووحداتهم، وتعريف length و mass و time و force، والـ idealizations (particle و rigid body)، ونظم الوحدات: الـ base units والـ derived units والـ SI units (meter و second و kilogram و g = 9.81 m/s²) والـ newton، والـ British system (foot و pound و second و pound-force و horsepower)، وجدول الـ SI prefixes."
+          "desc": "الجزء الثاني: الكميات والوحدات — تقسيم الـ engineering mechanics لـ solid mechanics و fluid mechanics وبعدها rigid bodies و deformable bodies و statics و dynamics، وتعريف الـ physical quantities (mass و force و displacement و velocity و acceleration) ووحداتهم، وتعريف length و mass و time و force، والـ idealizations (particle و rigid body)، ونظم الوحدات: الـ base units والـ derived units والـ SI units (meter و second و kilogram و g = 9.81 m/s²) والـ newton، والـ British system (foot و pound و second و pound-force و horsepower)، وجدول الـ SI prefixes.",
+          "lec": 1
+        },
+        {
+          "n": 3,
+          "lec": 2,
+          "title": "الميكانيكا ٢: المتجهات والكميات القياسية والوحدات والأبعاد — الجزء الأول",
+          "file": "videos/mechanics/lecture-03.mp4",
+          "dur": "19:31",
+          "thumb": "thumbs/mechanics-lecture-03.jpg",
+          "desc": "الجزء الأول: الفرق بين الـ scalar quantity والـ vector quantity — الـ scalar زي الـ speed و distance و age و heat بكمية ووحدة بس من غير اتجاه، والـ vector بكمية واتجاه ووحدة زي الـ displacement و velocity و acceleration و force، وبعدها تمثيل الـ vector بالـ arrow (الطول = الـ magnitude والرأس = الـ direction) وبالـ polar notation (r و θ) والتحويل من polar لـ Cartesian بالقانون r cos θ و r sin θ، والـ scalar multiplication وقواعدها (الضرب في رقم سالب بيعكس الاتجاه)، والـ unit vector notation والـ components (A = Ax i + Ay j)، وتطبيقات الـ vector addition: جمع متجهين في نفس الاتجاه، والمتجهين المتعامدين (non-collinear vectors) باستخدام Pythagoras theorem."
+        },
+        {
+          "n": 4,
+          "lec": 2,
+          "title": "الميكانيكا ٢: المتجهات والكميات القياسية والوحدات والأبعاد — الجزء الثاني",
+          "file": "videos/mechanics/lecture-04.mp4",
+          "dur": "17:56",
+          "thumb": "thumbs/mechanics-lecture-04.jpg",
+          "desc": "الجزء الثاني: حساب زاوية الـ resultant باستخدام tan θ = opposite/adjacent، وإيجاد الـ component الناقص (مسافة ٦٥ متر بزاوية ٢٥° شرق الشمال وتحليلها لـ horizontal و vertical components بـ sin و cos)، وأمثلة على تحليل المتجهات (مركب بسرعة ٦.٨ m/s مع تيار ٤ m/s والـ resultant ٧.٩ m/s بزاوية ٢٨.٧°، وطيّارة بسرعة ٨٠.٦ m/s بزاوية ١٥° جنوب الشرق ومكوّناتها)، وبعدها الـ scalar dot product: تعريفه A·B = |A||B| cos θ وحسابه من الـ components A·B = AxBx + AyBy ومعناه، والـ dot product في الفيزياء زي الـ work W = F·d cos θ، وأخيراً تمارين على تطبيقات المتجهات في المجال الطبي (إزاحة عربية إسعاف، وقوة ٦٠ N من physiotherapist بزاوية ٣٠° ومكوّناتها الأفقية والرأسية)."
+        },
+        {
+          "n": 5,
+          "lec": 3,
+          "title": "الميكانيكا ٣: القوى المستوية وتحليل المتجهات ومحصلة القوى بقانوني الجيب وجيب التمام",
+          "file": "videos/mechanics/lecture-05.mp4",
+          "dur": "21:44",
+          "thumb": "thumbs/mechanics-lecture-05.jpg",
+          "desc": "بيكمّل تحليل المتجهات: الـ CLOs بتاعت المحاضرة (تمثيل الـ vector وحل مسائل المتجهات بالطرق الرياضية)، وطرق جمع المتجهات وإيجاد الـ resultant بقاعدة الـ parallelogram law والـ triangle law، والصيغة الـ Cartesian A = Ax i + Ay j وإيجاد الـ magnitude والاتجاه، وبعدها مسائل محلولة بالتفصيل: محصلة قوتين F1 = 100 N و F2 = 150 N بينهم زاوية ١١٥° بقانون الـ cosine (الـ resultant ٢١٢.٥٥ N) واتجاهها بقانون الـ sine (٣٩.٧٦°)، ومسألة تانية على قانوني الجيب وجيب التمام مع رسم مثلث القوى، وشكل لقوى مستوية متلاقية (coplanar concurrent forces) بزواياها ومحصلتها."
         }
       ]
     }

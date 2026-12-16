@@ -52,11 +52,12 @@ def item_html(course, item, kind):
     tag = f" · <span class=\"tag\">{html.escape(item['tag'])}</span>" if item.get("tag") else ""
     note = f"<div class=\"inote\">{html.escape(item['note'])}</div>" if item.get("note") else ""
     label = {"section": "سكشن", "practice": "جزء"}.get(kind, "محاضرة")
+    shown = item.get("lec", item["n"])
     return ("<li class=\"lecture\">"
             "<div class=\"head\">"
             f"<span class=\"num\">{item['n']:02d}</span>"
             f"<div><h2 class=\"ltitle\">{html.escape(item['title'])}</h2>"
-            f"<div class=\"meta\">{label} {item['n']} · {html.escape(item.get('dur',''))}{tag}</div></div>"
+            f"<div class=\"meta\">{label} {shown} · {html.escape(item.get('dur',''))}{tag}</div></div>"
             "</div>"
             f"{note}{desc}"
             f"<video controls preload=\"none\" playsinline poster=\"{item['thumb']}\" src=\"{url}\"></video>"
@@ -84,8 +85,16 @@ YEARS = [("current", "مواد سنتك", None),
 EMPTY = ("لسه مفيش محاضرات هنا — أول ما أول محاضرة تتنزل هتظهر في المكان ده على طول.")
 
 
+def lecture_count(items):
+    """Cards can be parts of one lecture (they share a "lec" number)."""
+    items = items or []
+    if any("lec" in i for i in items):
+        return len({i.get("lec", i["n"]) for i in items})
+    return len(items)
+
+
 def counts(c):
-    n_lec = len(c.get("lectures") or [])
+    n_lec = lecture_count(c.get("lectures"))
     n_sec = len(c.get("sections") or [])
     n_pra = len(c.get("practice") or [])
     n_pend = len(c.get("pending") or [])
@@ -141,7 +150,7 @@ fy_body += ("<div class=\"note\">كل مادة من مواد السنة الأو
 (out / "first-year.html").write_text(page("السنة الأولى", fy_body), encoding="utf-8")
 
 for c in data["courses"]:
-    n_lec = len(c.get("lectures") or [])
+    n_lec = lecture_count(c.get("lectures"))
     n_sec = len(c.get("sections") or [])
     n_pra = len(c.get("practice") or [])
     bits = []
