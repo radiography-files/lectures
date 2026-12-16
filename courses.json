@@ -772,23 +772,14 @@
         {
           "n": 3,
           "lec": 2,
-          "title": "الفيزياء الأساسية (الأسبوع الثاني): الوحدات والأبعاد — الجزء الأول",
-          "file": "videos/physics/week-02-part-1.mp4",
-          "dur": "10:57",
-          "thumb": "thumbs/physics-week-02-part-1.jpg",
-          "desc": "الجزء الأول: Units & Dimensions — تعريف الـ fundamental quantities والـ units والـ dimensions، والـ fundamental quantities السبعة (mass و length و time و electric current و temperature و amount of substance و luminous intensity)، ووحدات الطول والزمن في الـ SI وتعريفاتها (الـ meter بالـ speed of light والـ second بذبذبات السيزيوم ١٣٣)، ونظام الـ CGS، وجدول الـ SI prefixes، والـ derived quantities ووحداتها (الـ area والـ volume والـ density)، وأمثلة على التحويل بين الوحدات (micrometre و nanometer)، وبعدها الـ Conversion of Units: معاملات التحويل (inch و mile و foot و light-year و knot) وطريقة التحويل بالقسمة على معامل واحد وضرب في التاني، مع مثال محلول لتحويل ١٥ بوصة لسنتيمتر."
+          "title": "الفيزياء الأساسية (الأسبوع الثاني): الوحدات والأبعاد وتحليل الأبعاد",
+          "file": "videos/physics/week-02.mp4",
+          "dur": "22:12",
+          "thumb": "thumbs/physics-week-02.jpg",
+          "desc": "المحاضرة كلها في كارت واحد: الوحدات والأبعاد (units & dimensions) — الـ fundamental quantities السبعة ووحدات الطول والزمن في الـ SI وتعريفاتها، ونظام الـ CGS وجدول الـ SI prefixes، والـ derived quantities ووحداتها (area و volume و density)، وأمثلة على التحويل بين الوحدات، والـ conversion of units بمعاملات التحويل (inch و mile و foot و light-year و knot) وتحويل ١٥ بوصة لسنتيمتر، وتحويل سرعة عربية من m/s لـ miles/h و km/h، وتطبيق صحي على الـ Body Mass Index (مثال ٨٥ kg و ١.٧٢ m → ٢٨.٧ kg/m²)، وبعدها الـ dimensional analysis: رموز [M] و [L] و [T] وأبعاد الـ force والـ pressure والـ energy والـ power واستنتاج قانون المسافة a^n t^m، وأسئلة على المحاضرة."
         },
         {
           "n": 4,
-          "lec": 2,
-          "title": "الفيزياء الأساسية (الأسبوع الثاني): الوحدات والأبعاد — الجزء الثاني",
-          "file": "videos/physics/week-02-part-2.mp4",
-          "dur": "11:15",
-          "thumb": "thumbs/physics-week-02-part-2.jpg",
-          "desc": "الجزء الثاني: تكملة الـ Conversion of Units بمثال تحويل سرعة عربية من m/s لـ miles/h و km/h، و quiz على تحويل المسافات، وتطبيق في الصحة: الـ Body Mass Index (BMI = mass/height²) وحسابه بالـ kg و m وبعدها بالـ pounds و inches، ومثال محلول (٨٥ kg و ١.٧٢ m → ٢٨.٧ kg/m² overweight)، وبعدها الـ Dimensional Analysis: رموز الـ dimensions [M] و [L] و [T]، وأبعاد الـ area والـ velocity والـ acceleration، وجدول الأبعاد للـ force والـ pressure والـ energy والـ power والـ coefficient of viscosity، ومثال على استنتاج قانون المسافة a^n t^m بالـ dimensional analysis، وأسئلة على المحاضرة."
-        },
-        {
-          "n": 5,
           "lec": 3,
           "title": "الحرارة ودرجة الحرارة: التعريف والمقاييس والانتقال — Physics الأسبوع الثالث (OFRPY102) — الجزء الأول",
           "file": "videos/physics/week-03-part-1.mp4",
@@ -797,7 +788,7 @@
           "desc": "الجزء الأول: الـ Heat & Temperature — الـ Lecture Outline (temperature و thermometers و scales و heat transfer)، وأنواع الترمومترات (digital و forehead و mercury)، والأساس الفيزيائي للترمومتر (تغير منتظم مع الحرارة)، ومقاييس الحرارة والتحويل بينها (Celsius و Kelvin و Fahrenheit بالقوانين F = 9/5 C + 32 و C = 5/9 (F − 32))، ومثال محلول على التحويل من Fahrenheit لـ Celsius و Kelvin، وبعدها الفرق بين الـ temperature والـ heat: إن الـ heat طاقة بتنتقل بسبب فرق الحرارة مش محتوى الجسم، ووحدات الحرارة (الـ calorie والـ Btu والـ mechanical equivalent of heat 1 cal = 4.1868 J)."
         },
         {
-          "n": 6,
+          "n": 5,
           "lec": 3,
           "title": "الحرارة ودرجة الحرارة: السعة الحرارية والانتقال وتغيرات الطور — Physics الأسبوع الثالث (OFRPY102) — الجزء الثاني",
           "file": "videos/physics/week-03-part-2.mp4",
@@ -806,7 +797,7 @@
           "desc": "الجزء الثاني: الـ Heat Capacity (C = Q/ΔT) والـ Specific Heat (c = Q/mΔT) والـ Molar Specific Heat والفرق بين الـ heat capacity والـ specific heat، ومثال محلول على حساب ارتفاع حرارة جسم لاعب (٨.٠ × ١٠⁵ J → ΔT = ١.٥ °C)، وطرق انتقال الحرارة الثلاثة (conduction و convection و radiation)، وتغيرات الطور (melting و evaporation و sublimation و condensation و freezing) والـ Latent Heat of fusion والـ vaporization، ومثال محلول على إذابة التلج في كوب لمونيدا وحساب كتلة التلج اللي ساحت، وأسئلة على المحاضرة (الفرق بين temperature و temperature degree، ودرجة الحرارة اللي عندها القراءة بالـ Celsius تساوي الـ Fahrenheit وهي −٤٠)."
         },
         {
-          "n": 7,
+          "n": 6,
           "lec": 4,
           "title": "الترموديناميكا: القوانين والحالات والعمليات — Physics الأسبوع الرابع (OFRPY102) — الجزء الأول",
           "file": "videos/physics/week-04-part-1.mp4",
@@ -815,7 +806,7 @@
           "desc": "الجزء الأول: الـ Thermodynamics — تعريفه كدراسة العلاقة بين الـ heat والـ work والـ internal energy وتفاعل النظام مع الوسط حواليه، والـ Lecture Outline (القوانين والحالات، والـ zeroth و first و second law، وأنواع العمليات)، وأنواع الـ system (open و closed و isolated)، والـ state variables اللي بتوصف حالة النظام (pressure و temperature و volume و number of moles و internal energy)، والـ Zeroth Law of Thermodynamics (لو A في اتزان حراري مع B و B مع C يبقى A مع C، أي نفس الـ temperature)، والـ First Law (ΔU = Q − W وحفظ الطاقة)، والـ Second Law (الـ entropy بتزيد في النظام المعزول)."
         },
         {
-          "n": 8,
+          "n": 7,
           "lec": 4,
           "title": "الترموديناميكا: القوانين والحالات والعمليات — Physics الأسبوع الرابع (OFRPY102) — الجزء الثاني",
           "file": "videos/physics/week-04-part-2.mp4",
@@ -824,7 +815,7 @@
           "desc": "الجزء الثاني: تكملة الـ second law والفرق بين الـ reversible والـ irreversible process والـ entropy ΔS = Q/T، وأنواع العمليات حسب الـ first law: adiabatic (مفيش تبادل حرارة Q = 0 و ΔU = −W)، و isothermal (درجة الحرارة ثابتة و ΔU = 0 و Q = W)، و isobaric (ضغط ثابت و W = PΔV زي غليان الماية في حلة)، و isochoric (حجم ثابت و W = 0 و ΔU = Q زي تسخين غاز في container مقفول)، وأمثلة على كل عملية، وأسئلة على المحاضرة."
         },
         {
-          "n": 9,
+          "n": 8,
           "lec": 5,
           "title": "الحركة التوافقية البسيطة والبندول والتخميد — Physics الأسبوع الخامس (OFRPY102) — الجزء الأول",
           "file": "videos/physics/week-05-part-1.mp4",
@@ -833,7 +824,7 @@
           "desc": "الجزء الأول: الحركة الدورية والـ Simple Harmonic Motion — الـ Lecture Outline (مقدمة و SHM و Hooke's law والبندول البسيط والحركة الدائرية والبندول الفيزيائي والـ damped motion)، وأمثلة على الحركة الدورية، وقانون Hooke (F = −kx والـ spring constant)، ومعادلة الـ SHM (a = −ω²x) والـ angular frequency ω = 2πf = √(k/m) والـ period، ومثالين محلولين: ميزان زنبركي بكتلة ٠.٢٠٠ kg و k = ٤٠٠ N/m، ومساعدين عربية (shock absorbers) بـ k = ٥.٠٠ × ١٠⁴ N/m وكتلة ١١٠٠ kg وحساب الـ frequency."
         },
         {
-          "n": 10,
+          "n": 9,
           "lec": 5,
           "title": "الحركة التوافقية البسيطة والبندول والتخميد — Physics الأسبوع الخامس (OFRPY102) — الجزء الثاني",
           "file": "videos/physics/week-05-part-2.mp4",
@@ -842,7 +833,7 @@
           "desc": "الجزء الثاني: الـ Simple Pendulum (القوة المرجعية والـ small angle approximation و T = 2π√(L/g))، والـ Circular Motion وعلاقتها بالـ SHM (x = A cos ωt و ω = 2πf والـ phase)، والـ Physical Pendulum (T = 2π√(I/mgd))، ومثال محلول على قضيب منتظم (I = ⅓ mL² والـ period ٢.٥ s وحساب g)، والـ Damped Oscillations: معادلة الحركة ومعامل التخميد و ω_d، والحالات الثلاثة underdamped و critically damped و overdamped، وإزاي الـ damping بيطوّل الزمن اللي النظام بيوصل فيه للاتزان."
         },
         {
-          "n": 11,
+          "n": 10,
           "lec": 6,
           "title": "الأسبوع ٦: الضوء والطيف وطاقة الفوتون — الجزء الأول",
           "file": "videos/physics/week-06-part-1.mp4",
@@ -851,7 +842,7 @@
           "desc": "الجزء الأول: تعريف الـ Wave (disturbance في وسط بينقل طاقة من غير انتقال صافي للجزيئات) وأنواع الموجات حسب طبيعتها — الـ mechanical waves اللي محتاجة وسط زي الصوت وموجات الماء، والـ electromagnetic waves اللي مش محتاجة وسط وبتنتج من تغيّرات دورية في الـ electric والـ magnetic fields — وخصائص الموجة (الـ frequency والـ wavelength والعلاقة العكسية بينهم وتمثيلهم على الـ time والـ distance graphs)، وبعدها الضوء كـ electromagnetic radiation والـ electric والـ magnetic fields بتاعته المتعامدة على اتجاه الانتشار، وخصائص الضوء اللي بتتفسر بيه: الـ reflection والـ refraction والـ interference."
         },
         {
-          "n": 12,
+          "n": 11,
           "lec": 6,
           "title": "الأسبوع ٦: الانعكاس والانكسار وقانون سنل — الجزء الثاني",
           "file": "videos/physics/week-06-part-2.mp4",
@@ -860,7 +851,7 @@
           "desc": "الجزء الثاني: الـ Geometric Optics — الـ reflection وقانونه (زاوية السقوط = زاوية الانعكاس والزوايا بتتقاس من الـ normal على السطح)، والـ refraction وإزاي سرعة الضوء واتجاهه بيتغيّروا لما يعدي من وسط لوسط تاني، وقانون سنل n₁ sin θ₁ = n₂ sin θ₂ وإزاي الـ refractive index بيحدد ميل الشعاع: لو n₂ أكبر من n₁ الشعاع بيقرب من الـ normal، ولو n₂ أصغر بيبعد عنه، والـ critical angle والـ total internal reflection، والـ absorption والـ transmission للضوء عند السطح."
         },
         {
-          "n": 13,
+          "n": 12,
           "lec": 7,
           "title": "الأسبوع ٧: الموجات الميكانيكية والصوت والسمع — الجزء الأول",
           "file": "videos/physics/week-07-part-1.mp4",
@@ -869,7 +860,7 @@
           "desc": "الجزء الأول: تعريف الموجة (disturbance في وسط بينقل طاقة من غير انتقال صافي للجزيئات)، وخصائص الـ sound waves: إنها longitudinal waves يعني اهتزاز الجزيئات في نفس اتجاه انتشار الموجة، والـ compressions والـ rarefactions اللي بتنتج من الحركة لقدام ولورا، والـ amplitude والـ frequency والـ wavelength، وبعدها إزاي بنسمع الصوت: الـ pinna والـ ear canal والـ eardrum والـ ossicles (الـ incus والـ malleus والـ stapes) وإزاي الاهتزازات بتتوصّل للأذن الداخلية، وتصنيف الموجات (electromagnetic زي الضوء و mechanical زي الصوت) على شكل شجرة توضيحية."
         },
         {
-          "n": 14,
+          "n": 13,
           "lec": 7,
           "title": "الأسبوع ٧: المدى الترددي والكهروضغطي والسونار — الجزء الثاني",
           "file": "videos/physics/week-07-part-2.mp4",
@@ -878,7 +869,7 @@
           "desc": "الجزء الثاني: المدى الترددي للصوت (الـ infrasound والـ audible range والـ ultrasound) واستخداماته، والـ Piezoelectric Effect: الـ direct effect (ضغط ميكانيكي على وشين من بلورة زي الكوارتز بيولّد شحنات كهربية) والـ inverse effect (مجال كهربي على البلورة بيغيّر أبعادها)، وإزاي الـ transducer بيستخدمهم في توليد واستقبال الـ ultrasound (Tx pulse والـ echo والـ T/R switch والـ signal processing)، وتطبيقات الـ ultrasound في الطب والـ sonar، وربط ده بموجات الضوء والـ CT و MRI."
         },
         {
-          "n": 15,
+          "n": 14,
           "lec": 8,
           "title": "الأسبوع 8: الخواص الميكانيكية للمواد الصلبة — الجزء الأول",
           "file": "videos/physics/week-08-part-1.mp4",
@@ -887,7 +878,7 @@
           "desc": "الجزء الأول بيدخل على الخواص الميكانيكية للمواد الصلبة: تعريف الـ elasticity بأنها قدرة المادة الصلبة على الرجوع لشكلها وحجمها الأصلي بعد زوال القوة اللي شوّهتها، وإن قانون هوك (Hooke's law) مش قانون عام وصالح بس في مدى محدود من الإجهاد. وبيشرح الـ tensile stress والـ tensile strain والعلاقة بينهم، والـ compressive stress والـ compressive strain، ومعامل يونج (Young's modulus) اللي بيساوي tensile stress ÷ tensile strain، مع أمثلة محلولة على سلك صلب متعلّق فيه حمل وحساب الاستطالة."
         },
         {
-          "n": 16,
+          "n": 15,
           "lec": 8,
           "title": "الأسبوع 8: الإجهاد والانفعال ومعاملات المرونة والقص — الجزء الثاني",
           "file": "videos/physics/week-08-part-2.mp4",
@@ -896,7 +887,7 @@
           "desc": "الجزء الثاني بيكمّل أنواع الإجهاد: الـ bulk stress والـ bulk strain ومعامل الحجم (bulk modulus) وتحته مثال على مكبس هيدروليكي وحساب التغير في حجم الزيت، والـ shear stress والـ shear strain ومعامل القص (shear modulus) مع مثال على صفيحة، وبيختم بالفرق بين الـ elasticity والـ plasticity على منحنى الـ stress–strain: الجزء المستقيم (proportional limit) وبعده elastic limit و yield point وبعدها plastic deformation لحد ما المادة تتكسر عند الـ fracture."
         },
         {
-          "n": 17,
+          "n": 16,
           "lec": 9,
           "title": "الأسبوع 9: المادة وحالاتها وتغيراتها — الجزء الأول",
           "file": "videos/physics/week-09-part-1.mp4",
@@ -905,7 +896,7 @@
           "desc": "الجزء الأول بيعرّف المادة بأنها أي حاجة ليها كتلة وبتشغل حيز من الفراغ، وأنها بتتكوّن من ذرات وجزيئات بتترابط مع بعضها بقوى مختلفة، وأن حالة المادة (solid / liquid / gas) بتعتمد على ترتيب الجزيئات والطاقة اللي فيها وعلى درجة الحرارة والضغط وقوى التجاذب بين الجزيئات. وبيشرح الفرق بين الـ amorphous والـ crystalline من حيث الترتيب بعيد المدى ودرجة الانصهار، وبيعرض أمثلة على الغازات (Air وHelium وOzone وCO₂ وبخار الماء)، وبيخلص لتغيرات حالة المادة: الانصهار والتجمد والتبخر والتكاثف والتسامي والترسيب، وإزاي البلازما بتتكوّن من الغاز عن طريق التأين."
         },
         {
-          "n": 18,
+          "n": 17,
           "lec": 9,
           "title": "الأسبوع 9: الخصائص المرنة ومعاملات يونج والقص والحجم — الجزء الثاني",
           "file": "videos/physics/week-09-part-2.mp4",
@@ -914,7 +905,7 @@
           "desc": "الجزء الثاني بيكمّل تغيرات الحالة (التبخر والتكاثف والغليان والفرق بين التبخر والغليان ونقطة الغليان اللي بتقل مع انخفاض الضغط)، وبعدها يدخل على الخصائص المرنة للمواد الصلبة: الـ stress بأنه القوة على المساحة والـ strain بأنه التغير في الطول على الطول الأصلي، ومعامل المرونة (elastic modulus) اللي بيساوي stress ÷ strain، والـ shear modulus للقص، مع مثال محلول على سلك صلب لحساب الـ stress والـ strain، وبيشرح الفرق بين الـ elasticity والـ plasticity على منحنى الـ stress–strain: منطقة مرنة وبعدها yield point ثم ultimate strength ثم fracture، وأمثلة على مواد مرنة زي الألياف والمطاط والصلب."
         },
         {
-          "n": 19,
+          "n": 18,
           "lec": 10,
           "title": "الأسبوع 10: ميكانيكا الموائع — الضغط والعمق وقياس الضغط — الجزء الأول",
           "file": "videos/physics/week-10-part-1.mp4",
@@ -923,7 +914,7 @@
           "desc": "الجزء الأول عن ميكانيكا الموائع: حالات المادة وخصائص كل حالة، وتعريف الـ pressure في المائع بأنها القوة العمودية على المساحة (P = F/A) ووحدة قياسها الـ pascal، والعلاقة بين الضغط والعمق في مائع ساكن (p = −ρgy) مع مثال على خزان مياه، والفرق بين الضغط المطلق (absolute pressure) والضغط المقاس (gauge pressure)، وإزاي بنقيس الضغط بالـ manometer والـ barometer."
         },
         {
-          "n": 20,
+          "n": 19,
           "lec": 10,
           "title": "الأسبوع 10: الطفو وقاعدة أرخميدس — الجزء الثاني",
           "file": "videos/physics/week-10-part-2.mp4",
