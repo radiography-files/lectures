@@ -1321,6 +1321,38 @@
           "dur": "11:13",
           "thumb": "thumbs/dark-room-section-03.jpg",
           "desc": "سكشن ٣ عن تحميض الفيلم (radiographic film processing): الخمس خطوات الأساسية — developing و rinsing (stop bath) و fixing و washing و drying، وبعدها الـ manual processing sequence خطوة خطوة (الـ rinse/stop والـ final wash والوقت ودرجة الحرارة)، والـ automatic processing وليه أسرع وأكتر ثبات، والـ drying في المعمل الأوتوماتيك، والـ temperature و replenishment و filter/circulation والـ drain اللي بيحافظوا على كيمياء التحميض."
+        },
+        {
+          "n": 4,
+          "title": "سكشن ٤: فيلم الأشعة — تركيبه وأنواعه",
+          "file": "videos/dark-room/section-04.mp4",
+          "dur": "9:56",
+          "thumb": "thumbs/dark-room-section-04.jpg",
+          "desc": "سكشن ٤ عن فيلم الأشعة (X-ray film): أنواع الأفلام (screen type اللي بيبقى أسرع مع الـ intensifying screens، والـ orthochromatic الحساس للأخضر، والـ non-screen type للـ dental exposures)، وتركيب الفيلم (الـ ٧ طبقات: base من الـ cellulose polyester، والـ adhesive layer، والـ emulsion اللي فيها silver halide، والـ protective super coating، وسُمك الفيلم حوالي ٠.٢٥ مم)، والفرق بين single coated (زي أفلام الـ mammography) و double coated، ومقاسات الأفلام (١٤×١٧ و ١٤×١٤ و ١١×١٤ و ١٠×١٢ و ٨×١٠ بوصة)."
+        },
+        {
+          "n": 5,
+          "title": "سكشن ٥: شاشات التقوية (Intensifying Screens)",
+          "file": "videos/dark-room/section-05.mp4",
+          "dur": "6:19",
+          "thumb": "thumbs/dark-room-section-05.jpg",
+          "desc": "سكشن ٥ عن الـ intensifying screens: إزاي بتقوّي تأثير الـ x-ray photon بإنتاج عدد أكبر من الفوتونات الضوئية، وإنها بتقلل الـ mAs وبالتالي جرعة المريض، وبتقلل حركة المريض بتقليل زمن التعريض، وبتخفف الحمل على أنبوبة الأشعة وتخلي أجهزة الـ portable المحدودة تكفي — وطبقات الشاشة (base، reflecting layer، phosphor layer من calcium tungstate، protective layer)، والـ intensified radiography، والعناية بالشاشات (تنضيف بقماشة مبلولة، تجفيف قبل الـ cassette، وعدم ترك الـ cassette مفتوح)."
+        },
+        {
+          "n": 6,
+          "title": "سكشن ٦: التصوير الرقمي والـ CR",
+          "file": "videos/dark-room/section-06.mp4",
+          "dur": "12:04",
+          "thumb": "thumbs/dark-room-section-06.jpg",
+          "desc": "سكشن ٦ عن الـ computed radiography (CR): الـ imaging plate (IP) اللي فيها photostimulable phosphor بدل الفيلم، ودورة التسجيل والقراءة بالـ laser والـ photomultiplier والمسح (erasing) وإعادة الاستخدام، ومزايا الـ CR (من غير فيلم ولا كيماويات، معالجة بعد التعريض، تحسين الصورة رقميًا، وقت أقصر، وإعادة تصوير أقل)، ومقارنة بين الـ screen-film والـ CR."
+        },
+        {
+          "n": 7,
+          "title": "سكشن ٧: الـ DR والـ Flat Panel Detector",
+          "file": "videos/dark-room/section-07.mp4",
+          "dur": "5:08",
+          "thumb": "thumbs/dark-room-section-07.jpg",
+          "desc": "سكشن ٧ عن الـ digital radiography (DR): نظام من غير cassette ولا reader، والـ flat panel detector (FPD) اللي بيبقى مدمج في الترابيزة أو الـ Bucky أو جهاز portable، والفرق بين الـ direct conversion FPD (أحسن في الـ mammography) والـ indirect conversion FPD (أحسن في الـ fluoroscopy والتصوير العام)، ومكوناته ووظايفه، وشرح الـ CCD مقابل الـ TFT."
         }
       ]
     }
