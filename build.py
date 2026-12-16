@@ -51,7 +51,7 @@ def item_html(course, item, kind):
     desc = f"<p class=\"desc\">{html.escape(item['desc'])}</p>" if item.get("desc") else ""
     tag = f" · <span class=\"tag\">{html.escape(item['tag'])}</span>" if item.get("tag") else ""
     note = f"<div class=\"inote\">{html.escape(item['note'])}</div>" if item.get("note") else ""
-    label = {"section": "سكشن", "practice": "جزء"}.get(kind, "محاضرة")
+    label = {"section": "سكشن", "practice": "جزء", "tutorial": "توتوريال"}.get(kind, "محاضرة")
     shown = item.get("lec", item["n"])
     return ("<li class=\"lecture\">"
             "<div class=\"head\">"
@@ -97,6 +97,7 @@ def counts(c):
     n_lec = lecture_count(c.get("lectures"))
     n_sec = len(c.get("sections") or [])
     n_pra = len(c.get("practice") or [])
+    n_tut = len(c.get("tutorials") or [])
     n_pend = len(c.get("pending") or [])
     parts = []
     if n_pend:
@@ -107,6 +108,8 @@ def counts(c):
         parts.append(f"{n_sec} سكشن")
     if n_pra:
         parts.append(f"{n_pra} براكتس")
+    if n_tut:
+        parts.append(f"{n_tut} توتوريال")
     return " · ".join(parts) or "قريب"
 
 
@@ -159,6 +162,7 @@ for c in data["courses"]:
     n_lec = lecture_count(c.get("lectures"))
     n_sec = len(c.get("sections") or [])
     n_pra = len(c.get("practice") or [])
+    n_tut = len(c.get("tutorials") or [])
     bits = []
     if n_lec:
         bits.append(f"{n_lec} محاضرة")
@@ -166,6 +170,8 @@ for c in data["courses"]:
         bits.append(f"{n_sec} سكشن")
     if n_pra:
         bits.append(f"{n_pra} براكتس")
+    if n_tut:
+        bits.append(f"{n_tut} توتوريال")
     back = "first-year.html" if c.get("year") == "first" else "second-year.html"
     back_label = "السنة الأولى" if c.get("year") == "first" else "مواد سنتك"
     sub_bits = " · ".join([x for x in [html.escape(c.get("ar") or "")] + bits if x])
@@ -183,6 +189,7 @@ for c in data["courses"]:
             rows.append(f"<li class=\"gap\">محاضرة {n} — قريباً</li>")
     if rows:
         body += "<h2 class=\"group\">المحاضرات</h2>\n<ol class=\"lectures\">" + "\n".join(rows) + "</ol>\n"
+    body += group_html(c, "tutorials", "التوتوريالز", "", "tutorial")
     body += group_html(c, "sections", "السكاشن",
                        "مفيش سكشن ٣ في ملفات الدكتور، فالترقيم مكمّل زي ما هو (١، ٢، ٤، ٥…) ومش هنعيد ترقيم الباقي.",
                        "section")

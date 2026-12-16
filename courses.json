@@ -514,6 +514,26 @@
           "dur": "27:32",
           "thumb": "thumbs/radiation-physics-lecture-09.jpg",
           "desc": "المحاضرة دي عن الـ Grids: وظيفتها إنها تشيل الـ scattered radiation قبل ما يوصل للـ image receptor عشان تحسّن الـ contrast، وتركيبها (شرائح رصاص radiopaque بينها interspace material زي الـ aluminium أو الـ plastic)، وأنواعها: الـ linear parallel والـ focused والـ crossed، والـ Grid Ratio (h/D) والقيم الشائعة من 4:1 لـ 16:1 وجدول بيحدد الـ grid ratio المناسب لكل مدى kVp، والـ Grid Frequency (lines per inch أو cm) والفرق بين الـ low و medium و high frequency واستخدامات كل واحدة، وميكانيكية العمل (الـ primary radiation بيعدي والـ scatter بيتمتص)، وطرق التركيب (الـ grid cassette والـ Bucky)، وفي الآخر الـ artefacts: الـ grid cutoff اللي بيحصل من الـ off-level أو الـ off-center أو المسافة الغلط أو الـ tilted grid، والـ moiré والـ grid lines، ومعاملات زي الـ Contrast Improvement Factor والـ Bucky Factor."
+        },
+        {
+          "title": "المحاضرة ١٠: الـ Grids والـ Air Gap Technique — كفاءة الشبكة والـ Artefacts",
+          "file": "videos/radiation-physics/lecture-10.mp4",
+          "dur": "15:36",
+          "thumb": "thumbs/radiation-physics-lecture-10.jpg",
+          "desc": "المحاضرة دي بتكمّل موضوع الـ grids: إزاي نقيس كفاءتها وتحسينها للـ contrast، والعوامل اللي بتأثر على أدائها، وإزاي نختار الـ grid المناسب حسب الـ kVp وجرعة المريض والـ focal distance، و الـ Air Gap Technique كبديل للـ grid وإزاي بتشتغل (زيادة المسافة بين المريض والـ image receptor عشان الـ scatter يبعد عن الكاسيت قبل ما يوصله) ومميزاتها وعيوبها مقارنة بالـ grid، والأخطاء اللي بتعمل artefacts: الـ off-level والـ off-center والـ off-focus (grid cutoff) والـ Moiré effect والـ grid lines، وطرق تقليلها، والأثر الضار على الصورة والجرعة.",
+          "n": 12,
+          "lec": 10
+        }
+      ],
+      "tutorials": [
+        {
+          "title": "توتوريال ٩: مسائل الـ Grid Ratio و الـ Grid Conversion Factor",
+          "file": "videos/radiation-physics/tutorial-09.mp4",
+          "dur": "14:31",
+          "thumb": "thumbs/radiation-physics-tutorial-09.jpg",
+          "desc": "توتوريال محلول على الـ grids: تعريف الـ Grid Ratio (h/D) والـ Grid Frequency وإزاي بنحسبهم من أبعاد الشرائح (مثال: شرائح ٠.٢ مم وارتفاع ٣.٢ مم ومسافة ٠.٤ مم)، وقيم الـ grid ratio الشائعة وجدول الـ kVp المناسب لكل واحدة، والـ Grid Conversion Factor (GCF) أو الـ Bucky Factor وإزاي بيستخدم في حساب الـ mAs الجديد (mAs₂ = mAs₁ × GCF₂ / GCF₁) لما نغيّر الـ grid، ومسائل محلولة على التحويل من grid لآخر (مثلاً من 8:1 لـ 16:1 ومن 5:1 لـ 12:1) وحساب الـ mAs المطلوب للحفاظ على نفس الـ radiographic density.",
+          "n": 1,
+          "lec": 9
         }
       ]
     },
@@ -784,6 +804,33 @@
           "dur": "9:26",
           "thumb": "thumbs/physics-week-07-part-2.jpg",
           "desc": "الجزء الثاني: المدى الترددي للصوت (الـ infrasound والـ audible range والـ ultrasound) واستخداماته، والـ Piezoelectric Effect: الـ direct effect (ضغط ميكانيكي على وشين من بلورة زي الكوارتز بيولّد شحنات كهربية) والـ inverse effect (مجال كهربي على البلورة بيغيّر أبعادها)، وإزاي الـ transducer بيستخدمهم في توليد واستقبال الـ ultrasound (Tx pulse والـ echo والـ T/R switch والـ signal processing)، وتطبيقات الـ ultrasound في الطب والـ sonar، وربط ده بموجات الضوء والـ CT و MRI."
+        }
+      ]
+    },
+    {
+      "slug": "public-administration",
+      "name": "Public Administration",
+      "ar": "إدارة عامة",
+      "year": "current",
+      "repo": "lectures",
+      "lectures": [
+        {
+          "title": "المحاضرة ١: الإدارة العامة — المجال وأهميته",
+          "file": "videos/public-administration/lecture-01.mp4",
+          "dur": "9:56",
+          "thumb": "thumbs/public-administration-lecture-01.jpg",
+          "desc": "أول محاضرة في المادة: إيه هي الإدارة العامة وإيه اللي بيميزها، والمهارات القيادية اللي محتاجها الطالب عشان يعرف إزاي بتُمارَس القيادة جوه المؤسسات وإزاي بتُدار القوانين والأنظمة لضمان العدالة والتنظيم، ومهارة اتخاذ القرار وتحمل المسؤولية واختيار الحل المناسب، وخريطة موضوعات المادة: الفرق بين الإدارة العامة وإدارة الأعمال، والعلاقة بين الإدارة العامة والأخلاقيات، ووظائف الإدارة العامة، وأنواع المديرين ونقاط القوة والضعف، وأنواع الموظفين وشخصياتهم في بيئة العمل، ومستويات الإدارة.",
+          "n": 1,
+          "lec": 1
+        },
+        {
+          "title": "المحاضرة ٢: تعريف الإدارة العامة ونطاقها وأهدافها",
+          "file": "videos/public-administration/lecture-02.mp4",
+          "dur": "9:28",
+          "thumb": "thumbs/public-administration-lecture-02.jpg",
+          "desc": "المحاضرة دي بتحدد تعريف الإدارة العامة: مجموعة من العمليات الأساسية اللي بتشمل التخطيط والتنظيم والتوجيه والرقابة، وإزاي بتختلف عن الإدارة الخاصة اللي بتركز على تحقيق الربح، بينما الإدارة العامة بتوجّه جهودها نحو خدمة المجتمع وتلبية احتياجات المواطنين، مع أمثلة زي وزارة الصحة اللي بتتولى توفير العلاج والرعاية الصحية لكل المواطنين والمستشفى الخاص اللي بيسعى لتحقيق عائد مادي، وإزاي إن الإدارة العامة أكثر تعقيداً لأنها مسؤولة عن خدمة ملايين الأفراد والتعامل مع موارد ضخمة والتزامات اجتماعية واسعة النطاق.",
+          "n": 2,
+          "lec": 2
         }
       ]
     }
