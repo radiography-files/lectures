@@ -1103,6 +1103,114 @@
           "desc": "الجزء الرابع عن الكوع (elbow) والساعد: الوضعية AP للكوع وهو مفرود بالكامل، والبروزات الخاصة للكوع (elbow special projections) زي الـ acute flexion بطريقة Jones والـ trauma axial lateral بطريقة Coyle وبروزات رأس الكعبرة (radial head projections)، والوضعيات البديلة للمريض المستلقي (alternative supine projections)، والـ radial head lateromedial projection، وبيختم على الساعد عند الأطفال (pediatric forearm) ومناقشة أخطاء الوضعية والممارسات الغلط اللي باينة في الصورة."
         }
       ]
+    },
+    {
+      "slug": "scientific-research",
+      "name": "Scientific Research (OFRSR002)",
+      "ar": "البحث العلمي",
+      "year": "current",
+      "repo": "lectures",
+      "lectures": [
+        {
+          "n": 1,
+          "lec": 1,
+          "title": "الفصل الأول: البحث العلمي — البحث عن المعرفة (Research, the Search for Knowledge)",
+          "file": "videos/scientific-research/01-chapter-1.mp4",
+          "dur": "4:25",
+          "thumb": "thumbs/scientific-research-01-chapter-1.jpg",
+          "desc": "الفيديو بيفتح المقرر بتعريف البحث العلمي كبحث منظم عن المعرفة، وإيه اللي بيميّز البحث العلمي عن مجرد جمع المعلومات، وأهدافه وأهميته في المجال الطبي."
+        },
+        {
+          "n": 2,
+          "lec": 2,
+          "title": "المداخل الرسمية للبحث (Formal Approaches to Research)",
+          "file": "videos/scientific-research/02-formal-approaches.mp4",
+          "dur": "3:24",
+          "thumb": "thumbs/scientific-research-02-formal-approaches.jpg",
+          "desc": "بيشرح المداخل الرسمية للبحث (formal approaches) وإزاي بيتم التخطيط للبحث بخطوات واضحة من تحديد المشكلة لصياغة السؤال واختيار الطريقة."
+        },
+        {
+          "n": 3,
+          "lec": 3,
+          "title": "تصنيفات البحث الأربعة (Classification Pairs)",
+          "file": "videos/scientific-research/03-classification.mp4",
+          "dur": "3:31",
+          "thumb": "thumbs/scientific-research-03-classification.jpg",
+          "desc": "بيشرح تصنيفات البحث (classification pairs): إزاي البحث بيتصنّف لأزواج متقابلة حسب الهدف والطريقة والبيانات والمدة الزمنية، وإيه الفرق بين كل نوع والتاني."
+        },
+        {
+          "n": 4,
+          "lec": 4,
+          "title": "الورقة البحثية والمقالات الأخرى (Research Paper and Other Articles)",
+          "file": "videos/scientific-research/04-research-paper-articles.mp4",
+          "dur": "5:33",
+          "thumb": "thumbs/scientific-research-04-research-paper-articles.jpg",
+          "desc": "بيوضّح الفرق بين الـ research paper وأنواع المقالات العلمية التانية اللي بتتنشر في المجلات، وإيه اللي بيتحاسب عليه الباحث في كل نوع."
+        },
+        {
+          "n": 5,
+          "lec": 5,
+          "title": "الورقة العلمية: تشريحها وأجزاؤها (A Scientific Paper)",
+          "file": "videos/scientific-research/05-a-scientific-paper.mp4",
+          "dur": "10:12",
+          "thumb": "thumbs/scientific-research-05-a-scientific-paper.jpg",
+          "desc": "بيمشي على تشريح الورقة العلمية (the anatomy of a scientific paper) جزء جزء: العنوان والملخص والمقدمة والطرق والنتائج والمناقشة والمراجع، وإيه اللي بيتكتب في كل جزء."
+        },
+        {
+          "n": 6,
+          "lec": 6,
+          "title": "أبرز النقاط والكلمات المفتاحية (Research Highlights and Keywords)",
+          "file": "videos/scientific-research/06-highlights-keywords.mp4",
+          "dur": "2:59",
+          "thumb": "thumbs/scientific-research-06-highlights-keywords.jpg",
+          "desc": "بيشرح الـ research highlights والـ keywords في الورقة العلمية: إزاي بتتكتب، وإيه دورها في وصول البحث للقارئ الصحيح."
+        },
+        {
+          "n": 7,
+          "lec": 7,
+          "title": "المقدمة (Introduction Section)",
+          "file": "videos/scientific-research/07-introduction.mp4",
+          "dur": "1:59",
+          "thumb": "thumbs/scientific-research-07-introduction.jpg",
+          "desc": "الفيديو مخصص للمقدمة (introduction section): إيه اللي لازم يتقال فيها من خلفية المشكلة وأهميتها وسؤال البحث والهدف."
+        },
+        {
+          "n": 8,
+          "lec": 8,
+          "title": "النتائج والمناقشة والجداول والأشكال (Results, Discussion, Tables and Figures)",
+          "file": "videos/scientific-research/08-results-discussion.mp4",
+          "dur": "4:37",
+          "thumb": "thumbs/scientific-research-08-results-discussion.jpg",
+          "desc": "بيشرح كتابة النتائج والمناقشة (results و discussion) وإزاي بتتعرض البيانات في جداول وأشكال (tables و figures) بشكل واضح، وإزاي المناقشة بتربط النتائج بالدراسات السابقة."
+        },
+        {
+          "n": 9,
+          "lec": 9,
+          "title": "المواد والطرق (Materials and Methods)",
+          "file": "videos/scientific-research/09-materials-methods.mp4",
+          "dur": "3:50",
+          "thumb": "thumbs/scientific-research-09-materials-methods.jpg",
+          "desc": "بيشرح قسم المواد والطرق (materials and methods): إزاي بتتوصف العينة والأدوات والخطوات والإجراءات الإحصائية بشكل يسمح بتكرار البحث."
+        },
+        {
+          "n": 10,
+          "lec": 10,
+          "title": "الشكر والمراجع (Acknowledgements and References)",
+          "file": "videos/scientific-research/10-acknowledgements-references.mp4",
+          "dur": "2:14",
+          "thumb": "thumbs/scientific-research-10-acknowledgements-references.jpg",
+          "desc": "بيشرح قسم الشكر (acknowledgements) وإزاي بنكتب المراجع (references) في الورقة العلمية وأهمية توثيق المصادر."
+        },
+        {
+          "n": 11,
+          "lec": 11,
+          "title": "تصميمات الدراسة في البحث الطبي (Study Designs in Medical Research)",
+          "file": "videos/scientific-research/11-study-designs.mp4",
+          "dur": "5:24",
+          "thumb": "thumbs/scientific-research-11-study-designs.jpg",
+          "desc": "الفيديو الأخير عن تصميمات الدراسة في البحث الطبي (study designs): الأنواع المختلفة وإمتى نستخدم كل نوع وإيه مزايا وعيوب كل تصميم."
+        }
+      ]
     }
   ]
 }
