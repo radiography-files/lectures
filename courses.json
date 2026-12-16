@@ -490,6 +490,22 @@
           "dur": "26:25",
           "thumb": "thumbs/mathematics-lecture-07.jpg",
           "desc": "المحاضرة السابعة: مشتقات الدوال الأسية واللوغاريتمية — مشتقة الـ logarithmic function (d/dx ln u = (1/u) du/dx) ومشتقة log_a، وأمثلة زي ln(x² + 1) و log₂(3x² - 4x)، وأمثلة بتجمع الـ product و الـ quotient مع e^x و ln زي x²e^x + (x - 1)/(x + 1) و x ln(x² + 1) + e^{x³}، ومشتقات الدوال المثلثية الستة (sin و cos و tan و cot و sec و csc) بالـ chain rule وأمثلة عليها، ومشتقة الدوال الـ parametric (dy/dx = (dy/dt)/(dx/dt)) بأمثلة زي x = 3cos2t و y = 4sin3t، والـ logarithmic differentiation للحالات اللي الأس فيها فيه x زي y = x^x و y = (sin x)^{sec x}."
+        },
+        {
+          "n": 8,
+          "title": "الرياضيات ٨: المشتقات العليا وقاعدة لوبيتال والقيم العظمى والصغرى",
+          "file": "videos/mathematics/lecture-08.mp4",
+          "dur": "25:59",
+          "thumb": "thumbs/mathematics-lecture-08.jpg",
+          "desc": "المحاضرة الثامنة: المشتقات العليا وقاعدة لوبيتال والقيم العظمى والصغرى — الـ higher derivatives زي المشتقة التانية y'' بأمثلة على y = 2x⁴ - 5x³ + x² - 3x + 1 و e^{-2x} و sin3x + ln2x، وقاعدة L'Hôpital للـ indeterminate forms (0/0 و ∞/∞) بأمثلة زي (x² - 4)/(x - 2) و (e^{2x} - 1)/x و ln x / x و e^x / x، والـ critical points والـ local extrema: اختبار المشتقة الأولى f'(c) = 0، واختبار المشتقة التانية (f'' > 0 يعني قيمة صغرى محلية و f'' < 0 يعني قيمة عظمى محلية) بمثال x³ - 3x + 1 عند x = ±1."
+        },
+        {
+          "n": 9,
+          "title": "الرياضيات ٩: التكامل غير المحدود والمحدود",
+          "file": "videos/mathematics/lecture-09.mp4",
+          "dur": "16:30",
+          "thumb": "thumbs/mathematics-lecture-09.jpg",
+          "desc": "المحاضرة التاسعة: التكامل غير المحدود والمحدود — تعريف الـ antiderivative والـ indefinite integral ∫f(x)dx = F(x) + C، وقواعد التكامل (الـ power rule x^{n+1}/(n+1) والـ constant multiple والجمع والطرح وقاعدة [f(x)]^n وقاعدة f'/f = ln|f(x)|) بأمثلة زي ∫x²dx + ∫x dx و (x³ + 5)^10/10 و (sin x)^6 cos x و ln|3x³ + 9x² + 5|، والـ definite integral من a لـ b بإن F(b) - F(a)، وخواصه (الجمع والثابت وإن التكامل من a لـ a يساوي صفر وإن الدالة الـ even بتتضاعف والـ odd بصفر)، وأمثلة على حساب تكاملات محدودة."
         }
       ]
     },
