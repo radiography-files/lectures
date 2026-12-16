@@ -347,7 +347,7 @@
           "key": "labs",
           "heading": "اللابات",
           "kind": "labs",
-          "note": "لابات المادة — بتنزل بالترتيب."
+          "note": "لابات المادة والسلامة — ٥ فيديوهات، ٦٥ سلايد، ٣٢:٥٥ إجمالي."
         }
       ],
       "labs": [
@@ -366,6 +366,30 @@
           "dur": "8:08",
           "thumb": "thumbs/mechatronics-lab-02.jpg",
           "desc": "لاب ٢: خطوات التصميم — ١٤ سلايد."
+        },
+        {
+          "n": 3,
+          "title": "Lab 3 — Types of Sensors",
+          "file": "videos/mechatronics/lab-03-types-of-sensors.mp4",
+          "dur": "7:56",
+          "thumb": "thumbs/mechatronics-lab-03.jpg",
+          "desc": "لاب ٣: أنواع الـ sensors — ١٨ سلايد."
+        },
+        {
+          "n": 4,
+          "title": "Lab 4 — Sensors & Transducers",
+          "file": "videos/mechatronics/lab-04-sensors-and-transducers.mp4",
+          "dur": "5:29",
+          "thumb": "thumbs/mechatronics-lab-04.jpg",
+          "desc": "لاب ٤: الـ sensors والـ transducers — ١١ سلايد."
+        },
+        {
+          "n": 5,
+          "title": "Safety in Labs",
+          "file": "videos/mechatronics/safety-in-labs.mp4",
+          "dur": "3:12",
+          "thumb": "thumbs/mechatronics-lab-05.jpg",
+          "desc": "السلامة في اللاب — ٧ سلايدات."
         }
       ]
     },
