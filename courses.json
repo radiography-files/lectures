@@ -1105,6 +1105,14 @@
       ],
       "sections": [
         {
+          "n": 1,
+          "title": "سكشن ١: مفصل الكتف — الوضعيات (Shoulder Joint)",
+          "file": "videos/basic-radiation-technique/section-01.mp4",
+          "dur": "15:15",
+          "thumb": "thumbs/basic-radiation-technique-section-01.jpg",
+          "desc": "سكشن ١ عن مفصل الكتف (shoulder joint): عظام ومفاصل الحزام الصدري (shoulder girdle) — الـ clavicle والـ scapula والـ acromion والـ coracoid process والـ glenoid cavity، ومفاصل الـ acromioclavicular والـ sternoclavicular والـ glenohumeral، وبعدها الوضعيات (projections) بالـ centering والـ image characteristics بتاعة كل واحدة: الـ shoulder girdle AP والـ shoulder joint AP، والـ supero-inferior (axial) والـ lateral oblique (Y view) للـ scapula، والـ clavicle PA والـ infero-superior، والـ acromioclavicular joint AP، وبيختم إن الـ respiration تكون ممسوكة (arrested) في تصوير الـ clavicle عشان نقلل حركة المريض."
+        },
+        {
           "n": 0,
           "title": "سكشن ٠: مقدمة — المصطلحات التشريحية ووضعيات الجسم وتقييم الصورة",
           "file": "videos/basic-radiation-technique/section-00.mp4",
@@ -1113,7 +1121,8 @@
           "desc": "سكشن ٠ (مقدمة): المصطلحات التشريحية (anatomical terminology) زي الـ anterior و posterior و medial و lateral، ومصطلحات الوضعية (positioning terminology): الـ extension والـ flexion والـ abduction والـ adduction والـ rotation والـ supination والـ pronation، ووضعيات الجسم المختلفة، وبعدها الـ aftercare وتقييم جودة الصورة (assessment of image quality): تحديد هوية المريض والمنطقة المطلوبة والـ markers والـ projection الصحيحة والـ exposure المناسب والـ resolution والـ collimation والـ artifacts وإمتى نحتاج إعادة التصوير، وبيختم على معاملات التعريض في جهاز الأشعة (exposure parameters): الـ kVp والـ mAs وزمن التعريض."
         }
       ],
-      "sections_note": ""
+      "sections_note": "",
+      "sections_order": "desc"
     },
     {
       "slug": "scientific-research",

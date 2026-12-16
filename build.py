@@ -73,7 +73,10 @@ def group_html(course, key, heading, note, kind):
     top = (max(by_n) + 1) if by_n else 0   # a gap right after the last item still shows
     lo = min(list(by_n) + list(gaps) + [1])  # a list can start at 0 (Section 0)
     rows = []
-    for n in range(lo, top + 1):
+    order = (range(top, lo - 1, -1)
+             if (kind == "section" and course.get("sections_order") == "desc")
+             else range(lo, top + 1))
+    for n in order:
         if n in by_n:
             rows.append(item_html(course, by_n[n], kind))
         elif n in gaps:
