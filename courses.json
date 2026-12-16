@@ -1029,7 +1029,44 @@
       "ar": "الحاسب الآلي",
       "year": "first",
       "repo": "lectures",
-      "lectures": []
+      "lectures": [
+        {
+          "n": 1,
+          "lec": 7,
+          "title": "المحاضرة ٧: شبكات الحاسب (Computer Networks) — الجزء الأول",
+          "file": "videos/computer-skills/lecture-07-part-1.mp4",
+          "dur": "11:17",
+          "thumb": "thumbs/computer-skills-lecture-07-part-1.jpg",
+          "desc": "المحاضرة ٧ عن شبكات الحاسب (computer networks): إيه اللي لازم تكون عليه الشبكة — إنها تكون safe (الداتا اللي بتوصل هي نفس اللي اتبعتت) و secure (الداتا مش بتتضرر أثناء النقل) و reliable (المرسل والمستقبل عارفين حالة الداتا)، وبعدها الـ network topology زي الـ bus networks، والـ network architectures زي الـ peer-to-peer (P2P)، وأساسيات الشبكات: خدمات الشبكة (file services و print services و message services و application services) ووسائط النقل (cables و wireless) والـ protocols، ووسائط الشبكات السلكية (twisted-pair و coaxial و fiber-optic)، والـ protocols زي HTTP و HTTPS و FTP و SMTP و POP3، ونظام الـ IP address وإزاي كل جهاز ليه عنوان زي 129.41.38.1."
+        },
+        {
+          "n": 2,
+          "lec": 7,
+          "title": "المحاضرة ٧: شبكات الحاسب (Computer Networks) — الجزء الثاني",
+          "file": "videos/computer-skills/lecture-07-part-2.mp4",
+          "dur": "17:28",
+          "thumb": "thumbs/computer-skills-lecture-07-part-2.jpg",
+          "desc": "الجزء الثاني بيكمّل نفس الموضوع بتركيز على الويب والإنترنت: إزاي تعمل website بالـ HTML tags، والـ File Transfer Protocol (FTP) لنقل الملفات (برامج وصور وأغاني وخرايط)، والفرق بين الـ switch والـ hub والـ router وإزاي كل واحد بيوصّل الأجهزة والشبكات، وتعريف الـ World Wide Web: ملايين الصفحات وكل صفحة ليها عنوان اسمه URL زي http://www.bsu.edu.eg، ومجموعة الصفحات المترابطة بتكوّن web site وأول صفحة فيه هي الـ home page."
+        },
+        {
+          "n": 3,
+          "lec": 8,
+          "title": "المحاضرة ٨: الإنترنت والـ World Wide Web (Internet & WWW)",
+          "file": "videos/computer-skills/lecture-08.mp4",
+          "dur": "20:01",
+          "thumb": "thumbs/computer-skills-lecture-08.jpg",
+          "desc": "المحاضرة ٨ عن الإنترنت والـ World Wide Web: الفرق بين الإنترنت كشبكة عالمية والـ WWW كخدمة عليها، وإزاي بيتم تطوير website بالـ HTML tags وبنية الصفحة (head و body)، والـ File Transfer Protocol (FTP) واستخداماته في نقل الملفات، والأجهزة اللي بتشغّل الشبكة: الـ switch اللي بيبعت الداتا لجهاز واحد بس، والـ hub اللي بيبعتها لكل الأجهزة، والـ router اللي بيوصّل شبكتين أو أكتر ويوجّه الترافيك على الإنترنت، وتعريف الـ URL والـ home page والـ web site."
+        },
+        {
+          "n": 4,
+          "lec": 10,
+          "title": "المحاضرة ١٠: أمن المعلومات (Security)",
+          "file": "videos/computer-skills/lecture-10.mp4",
+          "dur": "19:30",
+          "thumb": "thumbs/computer-skills-lecture-10.jpg",
+          "desc": "المحاضرة ١٠ عن أمن المعلومات (security): أفضل الممارسات لتأمين الكمبيوتر والموبايل — تغيير الباسورد الافتراضي على الراوتر واستخدام تشفير قوي زي WPA2 أو WPA3، واستخدام VPN لما نتعامل مع معاملات حساسة على Wi-Fi عام، والنسخ الاحتياطي المنتظم على هارد خارجي أو cloud، وأشهر تهديدات الإنترنت: الـ malware وأنواعه (virus و worm و trojan و spyware و ransomware و adware و rootkit)، ومشاكل الـ public Wi-Fi المفتوح، وهجمات الـ man-in-the-middle، وأخيراً حماية الحسابات بباسوردات قوية ومختلفة لكل حساب و password manager والمصادقة متعددة العوامل (multi-factor authentication)."
+        }
+      ]
     }
   ]
 }
