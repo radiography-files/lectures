@@ -539,8 +539,8 @@
     },
     {
       "slug": "mathematics",
-      "name": "Mathematics",
-      "ar": "الرياضيات ١",
+      "name": "Mathematics (OFRMA103)",
+      "ar": "الرياضيات",
       "repo": "lectures",
       "year": "first",
       "lectures": [
