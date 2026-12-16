@@ -1167,6 +1167,14 @@
           "dur": "19:29",
           "thumb": "thumbs/basic-radiation-technique-section-07.jpg",
           "desc": "سكشن ٧ عن الفقرات العنقية والصدرية (cervical and thoracic spine): الـ cervical spine AP للـ C1-C2 بالـ open mouth، والـ cervical spine AP للـ C3-C7، والـ lateral erect، والـ lateral swimmer's، والـ posterior oblique، والـ flexion والـ extension، وبعدها الـ thoracic spine AP والـ thoracic spine lateral — مع الـ centering وزوايا الـ tube (زي الـ 5-10 درجات cranial في الـ open mouth) والـ image characteristics، وصور وضعية المريض، وشرح الخطوط التشريحية اللي لازم تبان في الصورة."
+        },
+        {
+          "n": 8,
+          "title": "سكشن ٨: الفقرات القطنية والعجز والعصعص — الوضعيات",
+          "file": "videos/basic-radiation-technique/section-08.mp4",
+          "dur": "22:39",
+          "thumb": "thumbs/basic-radiation-technique-section-08.jpg",
+          "desc": "سكشن ٨ عن الفقرات القطنية والعجز والعصعص (lumbar spine, sacrum, coccyx): الـ lumbar spine AP والـ lateral، والـ lumbosacral junction (L5-S1) lateral، والـ lumbar spine oblique، والـ flexion والـ extension والـ bending، والـ sacrum lateral والـ coccyx lateral — مع وضعية المريض والـ centering والـ image characteristics، وشرح أهمية كل وضعية من وضعيات الفقرات القطنية (إمتى تتصور واقف، وإمتى نشك في fracture)، وبيختم بـ OSPE checklist لتصوير الفقرات."
         }
       ],
       "sections_note": ""
@@ -1280,6 +1288,26 @@
       ],
       "unit": "فيديو",
       "arabic_digits": true
+    },
+    {
+      "slug": "dark-room",
+      "name": "Dark Room (RIDR203)",
+      "ar": "تقنيات الغرفة المظلمة",
+      "year": "current",
+      "repo": "lectures",
+      "hidden": true,
+      "sections_note": "",
+      "lectures": [],
+      "sections": [
+        {
+          "n": 1,
+          "title": "سكشن ١: مقدمة — الغرفة المظلمة وتجهيزاتها",
+          "file": "videos/dark-room/section-01.mp4",
+          "dur": "11:28",
+          "thumb": "thumbs/dark-room-section-01.jpg",
+          "desc": "سكشن ١ (مقدمة) عن الغرفة المظلمة (dark room): إيه هي وليه موجودة، والـ dark room layout (مكانها في القسم، والـ hatches من غرفة التصوير، وإنها بعيدة عن الرطوبة والحرارة)، والـ size (١٠ متر مربع على الأقل)، والـ wall & ceiling، والـ revolving door entrance، والـ safe lighting (direct و indirect)، والـ pass box اللي فيه درجين للفيلم المعرّض وغير المعرّض."
+        }
+      ]
     }
   ]
 }
