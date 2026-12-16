@@ -505,6 +505,15 @@
           "dur": "18:20",
           "thumb": "thumbs/radiation-physics-lecture-08-part-2.jpg",
           "desc": "الجزء التاني مخصص للـ scatter radiation: اتجاه الـ scatter (الـ small angle forward scatter) وإزاي بيوصل للـ image receptor، والعوامل اللي بتزيده — حجم الـ field وسمك الجزء المصوّر والـ kVp — وتأثير كل عامل على جودة الصورة وجرعة المريض، وبعدها الحماية: الـ radiation protection للعاملين في التصوير الطبي بالقواعد التلاتة (الـ time والـ distance والـ shielding) ومبدأ الـ ALARA وحدود الجرعة السنوية (20 mSv للعاملين و 1 mSv للجمهور)، والـ technical protection (الـ filtration والـ collimation والـ grids والـ gonadal shielding)، وتأثير الـ kVp على جرعة المريض، وجدول أنواع التفاعلات حسب الطاقة، والاعتبارات الخاصة بفحوصات الـ contrast."
+        },
+        {
+          "n": 11,
+          "lec": 9,
+          "title": "المحاضرة ٩: الـ Grids — تركيبها و الـ Grid Ratio والـ Artefacts اللي بتعملها",
+          "file": "videos/radiation-physics/lecture-09.mp4",
+          "dur": "27:32",
+          "thumb": "thumbs/radiation-physics-lecture-09.jpg",
+          "desc": "المحاضرة دي عن الـ Grids: وظيفتها إنها تشيل الـ scattered radiation قبل ما يوصل للـ image receptor عشان تحسّن الـ contrast، وتركيبها (شرائح رصاص radiopaque بينها interspace material زي الـ aluminium أو الـ plastic)، وأنواعها: الـ linear parallel والـ focused والـ crossed، والـ Grid Ratio (h/D) والقيم الشائعة من 4:1 لـ 16:1 وجدول بيحدد الـ grid ratio المناسب لكل مدى kVp، والـ Grid Frequency (lines per inch أو cm) والفرق بين الـ low و medium و high frequency واستخدامات كل واحدة، وميكانيكية العمل (الـ primary radiation بيعدي والـ scatter بيتمتص)، وطرق التركيب (الـ grid cassette والـ Bucky)، وفي الآخر الـ artefacts: الـ grid cutoff اللي بيحصل من الـ off-level أو الـ off-center أو المسافة الغلط أو الـ tilted grid، والـ moiré والـ grid lines، ومعاملات زي الـ Contrast Improvement Factor والـ Bucky Factor."
         }
       ]
     },
@@ -739,6 +748,42 @@
           "dur": "13:25",
           "thumb": "thumbs/physics-week-05-part-2.jpg",
           "desc": "الجزء الثاني: الـ Simple Pendulum (القوة المرجعية والـ small angle approximation و T = 2π√(L/g))، والـ Circular Motion وعلاقتها بالـ SHM (x = A cos ωt و ω = 2πf والـ phase)، والـ Physical Pendulum (T = 2π√(I/mgd))، ومثال محلول على قضيب منتظم (I = ⅓ mL² والـ period ٢.٥ s وحساب g)، والـ Damped Oscillations: معادلة الحركة ومعامل التخميد و ω_d، والحالات الثلاثة underdamped و critically damped و overdamped، وإزاي الـ damping بيطوّل الزمن اللي النظام بيوصل فيه للاتزان."
+        },
+        {
+          "n": 11,
+          "lec": 6,
+          "title": "الأسبوع ٦: الضوء والطيف وطاقة الفوتون — الجزء الأول",
+          "file": "videos/physics/week-06-part-1.mp4",
+          "dur": "18:36",
+          "thumb": "thumbs/physics-week-06-part-1.jpg",
+          "desc": "الجزء الأول: تعريف الـ Wave (disturbance في وسط بينقل طاقة من غير انتقال صافي للجزيئات) وأنواع الموجات حسب طبيعتها — الـ mechanical waves اللي محتاجة وسط زي الصوت وموجات الماء، والـ electromagnetic waves اللي مش محتاجة وسط وبتنتج من تغيّرات دورية في الـ electric والـ magnetic fields — وخصائص الموجة (الـ frequency والـ wavelength والعلاقة العكسية بينهم وتمثيلهم على الـ time والـ distance graphs)، وبعدها الضوء كـ electromagnetic radiation والـ electric والـ magnetic fields بتاعته المتعامدة على اتجاه الانتشار، وخصائص الضوء اللي بتتفسر بيه: الـ reflection والـ refraction والـ interference."
+        },
+        {
+          "n": 12,
+          "lec": 6,
+          "title": "الأسبوع ٦: الانعكاس والانكسار وقانون سنل — الجزء الثاني",
+          "file": "videos/physics/week-06-part-2.mp4",
+          "dur": "17:08",
+          "thumb": "thumbs/physics-week-06-part-2.jpg",
+          "desc": "الجزء الثاني: الـ Geometric Optics — الـ reflection وقانونه (زاوية السقوط = زاوية الانعكاس والزوايا بتتقاس من الـ normal على السطح)، والـ refraction وإزاي سرعة الضوء واتجاهه بيتغيّروا لما يعدي من وسط لوسط تاني، وقانون سنل n₁ sin θ₁ = n₂ sin θ₂ وإزاي الـ refractive index بيحدد ميل الشعاع: لو n₂ أكبر من n₁ الشعاع بيقرب من الـ normal، ولو n₂ أصغر بيبعد عنه، والـ critical angle والـ total internal reflection، والـ absorption والـ transmission للضوء عند السطح."
+        },
+        {
+          "n": 13,
+          "lec": 7,
+          "title": "الأسبوع ٧: الموجات الميكانيكية والصوت والسمع — الجزء الأول",
+          "file": "videos/physics/week-07-part-1.mp4",
+          "dur": "8:08",
+          "thumb": "thumbs/physics-week-07-part-1.jpg",
+          "desc": "الجزء الأول: تعريف الموجة (disturbance في وسط بينقل طاقة من غير انتقال صافي للجزيئات)، وخصائص الـ sound waves: إنها longitudinal waves يعني اهتزاز الجزيئات في نفس اتجاه انتشار الموجة، والـ compressions والـ rarefactions اللي بتنتج من الحركة لقدام ولورا، والـ amplitude والـ frequency والـ wavelength، وبعدها إزاي بنسمع الصوت: الـ pinna والـ ear canal والـ eardrum والـ ossicles (الـ incus والـ malleus والـ stapes) وإزاي الاهتزازات بتتوصّل للأذن الداخلية، وتصنيف الموجات (electromagnetic زي الضوء و mechanical زي الصوت) على شكل شجرة توضيحية."
+        },
+        {
+          "n": 14,
+          "lec": 7,
+          "title": "الأسبوع ٧: المدى الترددي والكهروضغطي والسونار — الجزء الثاني",
+          "file": "videos/physics/week-07-part-2.mp4",
+          "dur": "9:26",
+          "thumb": "thumbs/physics-week-07-part-2.jpg",
+          "desc": "الجزء الثاني: المدى الترددي للصوت (الـ infrasound والـ audible range والـ ultrasound) واستخداماته، والـ Piezoelectric Effect: الـ direct effect (ضغط ميكانيكي على وشين من بلورة زي الكوارتز بيولّد شحنات كهربية) والـ inverse effect (مجال كهربي على البلورة بيغيّر أبعادها)، وإزاي الـ transducer بيستخدمهم في توليد واستقبال الـ ultrasound (Tx pulse والـ echo والـ T/R switch والـ signal processing)، وتطبيقات الـ ultrasound في الطب والـ sonar، وربط ده بموجات الضوء والـ CT و MRI."
         }
       ]
     }
