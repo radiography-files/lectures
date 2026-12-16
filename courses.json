@@ -3501,7 +3501,7 @@
         {
           "key": "part1",
           "heading": "الجزء الأول",
-          "note": "٢٥ كارت — لسه بتتجهز",
+          "note": "٢٥ كارت — ملخص المراجعة والمحطات الأولى، بالترتيب.",
           "kind": "revision"
         },
         {
@@ -3695,6 +3695,208 @@
           "file": "videos/electrical/practical/prs-48.mp4",
           "dur": "0:46",
           "thumb": "thumbs/electrical-prs-48.jpg"
+        }
+      ],
+      "part1": [
+        {
+          "n": 1,
+          "title": "مقدمة باك العملي (Practical Exam Pack)",
+          "desc": "أول كارت في باك العملي: عنوان الباك والهدف منه.",
+          "file": "videos/electrical/practical/prs-01.mp4",
+          "dur": "0:56",
+          "thumb": "thumbs/electrical-prs-01.jpg"
+        },
+        {
+          "n": 2,
+          "title": "ورقة مراجعة: خريطة القوانين",
+          "desc": "كل قوانين المحطات في ورقة واحدة.",
+          "file": "videos/electrical/practical/prs-02.mp4",
+          "dur": "2:20",
+          "thumb": "thumbs/electrical-prs-02.jpg"
+        },
+        {
+          "n": 3,
+          "title": "ورقة مراجعة: القوانين (تكملة)",
+          "desc": "باقي القوانين والملاحظات المهمة.",
+          "file": "videos/electrical/practical/prs-03.mp4",
+          "dur": "2:18",
+          "thumb": "thumbs/electrical-prs-03.jpg"
+        },
+        {
+          "n": 4,
+          "title": "الملخص العملي: إزاي تستخدمه",
+          "desc": "طريقة استخدام الملخص العملي خطوة بخطوة.",
+          "file": "videos/electrical/practical/prs-04.mp4",
+          "dur": "1:01",
+          "thumb": "thumbs/electrical-prs-04.jpg"
+        },
+        {
+          "n": 5,
+          "title": "الأرقام المعنوية والقوى",
+          "desc": "التدوين الموضعي ورقمين معنويين مضروبين في قوة.",
+          "file": "videos/electrical/practical/prs-05.mp4",
+          "dur": "1:14",
+          "thumb": "thumbs/electrical-prs-05.jpg"
+        },
+        {
+          "n": 6,
+          "title": "المقاومات: شريط السماحية",
+          "desc": "الشريط الرابع: ذهبي 5% وفضي 10%.",
+          "file": "videos/electrical/practical/prs-06.mp4",
+          "dur": "1:53",
+          "thumb": "thumbs/electrical-prs-06.jpg"
+        },
+        {
+          "n": 7,
+          "title": "محطة ٢: مصدر التيار المستمر",
+          "desc": "ضبط مصدر الـ DC والتأكد منه.",
+          "file": "videos/electrical/practical/prs-07.mp4",
+          "dur": "1:16",
+          "thumb": "thumbs/electrical-prs-07.jpg"
+        },
+        {
+          "n": 8,
+          "title": "الفرق بين المقروء والمضبوط",
+          "desc": "الفرق = المقروء ناقص المضبوط.",
+          "file": "videos/electrical/practical/prs-08.mp4",
+          "dur": "1:24",
+          "thumb": "thumbs/electrical-prs-08.jpg"
+        },
+        {
+          "n": 9,
+          "title": "أخطاء شائعة",
+          "desc": "أخطاء شائعة في المحطات الأولى.",
+          "file": "videos/electrical/practical/prs-09.mp4",
+          "dur": "1:22",
+          "thumb": "thumbs/electrical-prs-09.jpg"
+        },
+        {
+          "n": 10,
+          "title": "معنى النتايج",
+          "desc": "إزاي تقرا نتيجة المحطة صح.",
+          "file": "videos/electrical/practical/prs-10.mp4",
+          "dur": "1:31",
+          "thumb": "thumbs/electrical-prs-10.jpg"
+        },
+        {
+          "n": 11,
+          "title": "محطة ٤: قانون أوم مع مقاومة و LED",
+          "desc": "قانون أوم على مقاومة و LED.",
+          "file": "videos/electrical/practical/prs-11.mp4",
+          "dur": "1:17",
+          "thumb": "thumbs/electrical-prs-11.jpg"
+        },
+        {
+          "n": 12,
+          "title": "مثال محلول",
+          "desc": "مثال محلول على المحطة.",
+          "file": "videos/electrical/practical/prs-12.mp4",
+          "dur": "1:29",
+          "thumb": "thumbs/electrical-prs-12.jpg"
+        },
+        {
+          "n": 13,
+          "title": "التوالي والتوازي",
+          "desc": "توصيل R1 على التوالي مع توازي R2 و R3.",
+          "file": "videos/electrical/practical/prs-13.mp4",
+          "dur": "1:29",
+          "thumb": "thumbs/electrical-prs-13.jpg"
+        },
+        {
+          "n": 14,
+          "title": "قوانين كيرشوف KVL و KCL",
+          "desc": "مجموع الجهود = صفر في الحلقة، ومجموع التيارات = صفر عند العقدة.",
+          "file": "videos/electrical/practical/prs-14.mp4",
+          "dur": "2:03",
+          "thumb": "thumbs/electrical-prs-14.jpg"
+        },
+        {
+          "n": 15,
+          "title": "محطة ٦: شحن وتفريغ المكثف",
+          "desc": "شحن المكثف وتفريغه.",
+          "file": "videos/electrical/practical/prs-15.mp4",
+          "dur": "1:30",
+          "thumb": "thumbs/electrical-prs-15.jpg"
+        },
+        {
+          "n": 16,
+          "title": "قوانين المكثف وثابت الزمن",
+          "desc": "C = Q/V و τ = RC ومعادلات الشحن والتفريغ.",
+          "file": "videos/electrical/practical/prs-16.mp4",
+          "dur": "2:11",
+          "thumb": "thumbs/electrical-prs-16.jpg"
+        },
+        {
+          "n": 17,
+          "title": "أخطاء شائعة (المكثفات)",
+          "desc": "أخطاء شائعة في تجربة المكثف.",
+          "file": "videos/electrical/practical/prs-17.mp4",
+          "dur": "1:48",
+          "thumb": "thumbs/electrical-prs-17.jpg"
+        },
+        {
+          "n": 18,
+          "title": "مثال محلول (المكثفات)",
+          "desc": "مثال محلول على المكثفات.",
+          "file": "videos/electrical/practical/prs-18.mp4",
+          "dur": "2:26",
+          "thumb": "thumbs/electrical-prs-18.jpg"
+        },
+        {
+          "n": 19,
+          "title": "قراءة القيمة العظمى",
+          "desc": "قراءة Vm من الموجة أو من المصدر.",
+          "file": "videos/electrical/practical/prs-19.mp4",
+          "dur": "2:23",
+          "thumb": "thumbs/electrical-prs-19.jpg"
+        },
+        {
+          "n": 20,
+          "title": "الأدوات: آلة حاسبة بسين وجيب",
+          "desc": "أدوات المحطة: آلة حاسبة فيها sine و cosine.",
+          "file": "videos/electrical/practical/prs-20.mp4",
+          "dur": "1:38",
+          "thumb": "thumbs/electrical-prs-20.jpg"
+        },
+        {
+          "n": 21,
+          "title": "زاوية الطور",
+          "desc": "φ = 360 × f × Δt.",
+          "file": "videos/electrical/practical/prs-21.mp4",
+          "dur": "2:15",
+          "thumb": "thumbs/electrical-prs-21.jpg"
+        },
+        {
+          "n": 22,
+          "title": "القياس ومقارنته بالتوقع",
+          "desc": "تقيس كل جهد وتيار وتقارن بالتوقع.",
+          "file": "videos/electrical/practical/prs-22.mp4",
+          "dur": "1:43",
+          "thumb": "thumbs/electrical-prs-22.jpg"
+        },
+        {
+          "n": 23,
+          "title": "مثال محلول (التيار المتردد)",
+          "desc": "مثال محلول على دوائر التيار المتردد.",
+          "file": "videos/electrical/practical/prs-23.mp4",
+          "dur": "2:18",
+          "thumb": "thumbs/electrical-prs-23.jpg"
+        },
+        {
+          "n": 24,
+          "title": "الأدوات: الأفوميتر",
+          "desc": "أفوميتر على وضع الجهد والتيار.",
+          "file": "videos/electrical/practical/prs-24.mp4",
+          "dur": "2:17",
+          "thumb": "thumbs/electrical-prs-24.jpg"
+        },
+        {
+          "n": 25,
+          "title": "محطة ١٢: المصادر المعتمدة",
+          "desc": "المصادر المعتمدة (dependent sources).",
+          "file": "videos/electrical/practical/prs-25.mp4",
+          "dur": "2:08",
+          "thumb": "thumbs/electrical-prs-25.jpg"
         }
       ]
     },
