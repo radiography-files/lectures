@@ -487,6 +487,24 @@
           "dur": "29:16",
           "thumb": "thumbs/radiation-physics-lecture-07.jpg",
           "desc": "المحاضرة دي عن التحكم في الـ scatter عن طريق تحديد حجم المجال: ليه الـ beam restrictors مهمة (تحديد الـ field of view وتقليل الجرعة على الأنسجة اللي مش محتاجة وتقليل الـ scatter اللي بيوصل للـ image receptor فبيحسّن الـ contrast وجودة الصورة)، وأنواعها التلاتة: الـ Aperture Diaphragms و الـ Cones and Cylinders والـ Collimators، مع مقارنة بين الـ fixed shutters (aperture diaphragms) والـ adjustable shutters (collimators) من حيث المكان وطريقة العمل وإمكانية التعديل، ومميزات وعيوب كل نوع، وبعدها الـ Collimator بالتفصيل: الـ light beam diaphragm والـ light source والمـ mirror اللي بيقف على 45° عشان يحاذي الـ light field مع الـ radiation field، وفكرة الـ PBL (positive beam limitation) في الـ automatic collimator وإن الـ X-ray field ما يزيدش عن مساحة الـ image receptor مع tolerance حوالي 2% من الـ SID، وإزاي بنتأكد من المحاذاة عملياً (اختبار الـ mirror alignment واختبار الـ light field/radiation field congruence بالـ radiopaque markers على الحواف ومسافة 100 سم)، وإزاي الـ collimation بتغيّر الـ exposure factors: بنزوّد الـ mAs مش الـ kVp عشان نعوّض الفوتونات اللي اتشالت وما نزودش الـ scatter."
+        },
+        {
+          "n": 9,
+          "lec": 8,
+          "title": "المحاضرة ٨: تفاعل الأشعة مع المادة — الـ Attenuation والـ Photoelectric والـ Compton — الجزء الأول",
+          "file": "videos/radiation-physics/lecture-08-part-1.mp4",
+          "dur": "19:19",
+          "thumb": "thumbs/radiation-physics-lecture-08-part-1.jpg",
+          "desc": "الجزء الأول بيتكلم عن إزاي الأشعة بتتفاعل مع المادة جوه الجسم: الـ attenuation وأنواع التفاعلات الخمسة — (1) الـ Coherent (classical) scattering اللي بيحصل مع الفوتونات منخفضة الطاقة من غير تأين، (2) الـ Photoelectric Effect وتفاصيله (علاقته بـ Z³ و 1/E³ والـ K-edge و إنه المسؤول عن الـ contrast)، (3) الـ Compton Scattering اللي بيعتمد على الـ electron density مش على الـ Z وبيطلع منه الـ scatter، (4) الـ Pair Production و (5) الـ Photodisintegration، والـ Differential Absorption وإزاي منها بتتكوّن الصورة في الـ radiography والـ fluoroscopy والـ radionuclide imaging، وتأثير الـ atomic number والـ kVp على الـ contrast، والـ contrast agents زي الباريوم واليود، والـ characteristic radiation، وجدول الـ relative frequency لكل نوع تفاعل عند الطاقات المختلفة."
+        },
+        {
+          "n": 10,
+          "lec": 8,
+          "title": "المحاضرة ٨: الـ Scatter Radiation — اتجاهه والحماية منه والعوامل اللي بتتحكم فيه — الجزء الثاني",
+          "file": "videos/radiation-physics/lecture-08-part-2.mp4",
+          "dur": "18:20",
+          "thumb": "thumbs/radiation-physics-lecture-08-part-2.jpg",
+          "desc": "الجزء التاني مخصص للـ scatter radiation: اتجاه الـ scatter (الـ small angle forward scatter) وإزاي بيوصل للـ image receptor، والعوامل اللي بتزيده — حجم الـ field وسمك الجزء المصوّر والـ kVp — وتأثير كل عامل على جودة الصورة وجرعة المريض، وبعدها الحماية: الـ radiation protection للعاملين في التصوير الطبي بالقواعد التلاتة (الـ time والـ distance والـ shielding) ومبدأ الـ ALARA وحدود الجرعة السنوية (20 mSv للعاملين و 1 mSv للجمهور)، والـ technical protection (الـ filtration والـ collimation والـ grids والـ gonadal shielding)، وتأثير الـ kVp على جرعة المريض، وجدول أنواع التفاعلات حسب الطاقة، والاعتبارات الخاصة بفحوصات الـ contrast."
         }
       ]
     },
