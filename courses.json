@@ -482,6 +482,14 @@
           "dur": "22:50",
           "thumb": "thumbs/mathematics-lecture-06.jpg",
           "desc": "المحاضرة السادسة: المشتقات — قواعد الـ differentiation: الـ constant rule (مشتقة الثابت صفر)، والـ power rule (x^n → n x^{n-1}) بجدول أمثلة، والـ constant multiple rule، وقاعدتي الجمع والطرح مع أمثلة على الـ polynomials، والـ product rule (مشتقة الأول × الثاني + الأول × مشتقة الثاني) بمثال، والـ quotient rule بمثال على كسر، والـ chain rule أو مشتقة قوة دالة d/dx [f(x)]^n = n [f(x)]^{n-1} f'(x)، ومشتقات بعض الدوال الأساسية زي 1/√x."
+        },
+        {
+          "n": 7,
+          "title": "الرياضيات ٧: مشتقات الدوال الأسية واللوغاريتمية",
+          "file": "videos/mathematics/lecture-07.mp4",
+          "dur": "26:25",
+          "thumb": "thumbs/mathematics-lecture-07.jpg",
+          "desc": "المحاضرة السابعة: مشتقات الدوال الأسية واللوغاريتمية — مشتقة الـ logarithmic function (d/dx ln u = (1/u) du/dx) ومشتقة log_a، وأمثلة زي ln(x² + 1) و log₂(3x² - 4x)، وأمثلة بتجمع الـ product و الـ quotient مع e^x و ln زي x²e^x + (x - 1)/(x + 1) و x ln(x² + 1) + e^{x³}، ومشتقات الدوال المثلثية الستة (sin و cos و tan و cot و sec و csc) بالـ chain rule وأمثلة عليها، ومشتقة الدوال الـ parametric (dy/dx = (dy/dt)/(dx/dt)) بأمثلة زي x = 3cos2t و y = 4sin3t، والـ logarithmic differentiation للحالات اللي الأس فيها فيه x زي y = x^x و y = (sin x)^{sec x}."
         }
       ]
     },
