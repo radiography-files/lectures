@@ -629,6 +629,42 @@
           "dur": "12:19",
           "thumb": "thumbs/physics-week-03-part-2.jpg",
           "desc": "الجزء الثاني: الـ Heat Capacity (C = Q/ΔT) والـ Specific Heat (c = Q/mΔT) والـ Molar Specific Heat والفرق بين الـ heat capacity والـ specific heat، ومثال محلول على حساب ارتفاع حرارة جسم لاعب (٨.٠ × ١٠⁵ J → ΔT = ١.٥ °C)، وطرق انتقال الحرارة الثلاثة (conduction و convection و radiation)، وتغيرات الطور (melting و evaporation و sublimation و condensation و freezing) والـ Latent Heat of fusion والـ vaporization، ومثال محلول على إذابة التلج في كوب لمونيدا وحساب كتلة التلج اللي ساحت، وأسئلة على المحاضرة (الفرق بين temperature و temperature degree، ودرجة الحرارة اللي عندها القراءة بالـ Celsius تساوي الـ Fahrenheit وهي −٤٠)."
+        },
+        {
+          "n": 7,
+          "lec": 4,
+          "title": "الترموديناميكا: القوانين والحالات والعمليات — Physics الأسبوع الرابع (OFRPY102) — الجزء الأول",
+          "file": "videos/physics/week-04-part-1.mp4",
+          "dur": "11:44",
+          "thumb": "thumbs/physics-week-04-part-1.jpg",
+          "desc": "الجزء الأول: الـ Thermodynamics — تعريفه كدراسة العلاقة بين الـ heat والـ work والـ internal energy وتفاعل النظام مع الوسط حواليه، والـ Lecture Outline (القوانين والحالات، والـ zeroth و first و second law، وأنواع العمليات)، وأنواع الـ system (open و closed و isolated)، والـ state variables اللي بتوصف حالة النظام (pressure و temperature و volume و number of moles و internal energy)، والـ Zeroth Law of Thermodynamics (لو A في اتزان حراري مع B و B مع C يبقى A مع C، أي نفس الـ temperature)، والـ First Law (ΔU = Q − W وحفظ الطاقة)، والـ Second Law (الـ entropy بتزيد في النظام المعزول)."
+        },
+        {
+          "n": 8,
+          "lec": 4,
+          "title": "الترموديناميكا: القوانين والحالات والعمليات — Physics الأسبوع الرابع (OFRPY102) — الجزء الثاني",
+          "file": "videos/physics/week-04-part-2.mp4",
+          "dur": "11:00",
+          "thumb": "thumbs/physics-week-04-part-2.jpg",
+          "desc": "الجزء الثاني: تكملة الـ second law والفرق بين الـ reversible والـ irreversible process والـ entropy ΔS = Q/T، وأنواع العمليات حسب الـ first law: adiabatic (مفيش تبادل حرارة Q = 0 و ΔU = −W)، و isothermal (درجة الحرارة ثابتة و ΔU = 0 و Q = W)، و isobaric (ضغط ثابت و W = PΔV زي غليان الماية في حلة)، و isochoric (حجم ثابت و W = 0 و ΔU = Q زي تسخين غاز في container مقفول)، وأمثلة على كل عملية، وأسئلة على المحاضرة."
+        },
+        {
+          "n": 9,
+          "lec": 5,
+          "title": "الحركة التوافقية البسيطة والبندول والتخميد — Physics الأسبوع الخامس (OFRPY102) — الجزء الأول",
+          "file": "videos/physics/week-05-part-1.mp4",
+          "dur": "12:37",
+          "thumb": "thumbs/physics-week-05-part-1.jpg",
+          "desc": "الجزء الأول: الحركة الدورية والـ Simple Harmonic Motion — الـ Lecture Outline (مقدمة و SHM و Hooke's law والبندول البسيط والحركة الدائرية والبندول الفيزيائي والـ damped motion)، وأمثلة على الحركة الدورية، وقانون Hooke (F = −kx والـ spring constant)، ومعادلة الـ SHM (a = −ω²x) والـ angular frequency ω = 2πf = √(k/m) والـ period، ومثالين محلولين: ميزان زنبركي بكتلة ٠.٢٠٠ kg و k = ٤٠٠ N/m، ومساعدين عربية (shock absorbers) بـ k = ٥.٠٠ × ١٠⁴ N/m وكتلة ١١٠٠ kg وحساب الـ frequency."
+        },
+        {
+          "n": 10,
+          "lec": 5,
+          "title": "الحركة التوافقية البسيطة والبندول والتخميد — Physics الأسبوع الخامس (OFRPY102) — الجزء الثاني",
+          "file": "videos/physics/week-05-part-2.mp4",
+          "dur": "13:25",
+          "thumb": "thumbs/physics-week-05-part-2.jpg",
+          "desc": "الجزء الثاني: الـ Simple Pendulum (القوة المرجعية والـ small angle approximation و T = 2π√(L/g))، والـ Circular Motion وعلاقتها بالـ SHM (x = A cos ωt و ω = 2πf والـ phase)، والـ Physical Pendulum (T = 2π√(I/mgd))، ومثال محلول على قضيب منتظم (I = ⅓ mL² والـ period ٢.٥ s وحساب g)، والـ Damped Oscillations: معادلة الحركة ومعامل التخميد و ω_d، والحالات الثلاثة underdamped و critically damped و overdamped، وإزاي الـ damping بيطوّل الزمن اللي النظام بيوصل فيه للاتزان."
         }
       ]
     }
