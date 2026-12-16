@@ -93,8 +93,13 @@ def lecture_count(items):
     return len(items)
 
 
+def course_lec_count(c):
+    """A course can declare lec_total when a lecture number is skipped on purpose."""
+    return max(lecture_count(c.get("lectures")), int(c.get("lec_total") or 0))
+
+
 def counts(c):
-    n_lec = lecture_count(c.get("lectures"))
+    n_lec = course_lec_count(c)
     n_sec = len(c.get("sections") or [])
     n_pra = len(c.get("practice") or [])
     n_tut = len(c.get("tutorials") or [])
@@ -159,7 +164,7 @@ door_page("second-year.html", "مواد سنتك", "current",
           "مواد سنة تانية بس في اللينك ده، وكل محاضرة جديدة بتتضاف في آخر المادة بتاعتها.")
 
 for c in data["courses"]:
-    n_lec = lecture_count(c.get("lectures"))
+    n_lec = course_lec_count(c)
     n_sec = len(c.get("sections") or [])
     n_pra = len(c.get("practice") or [])
     n_tut = len(c.get("tutorials") or [])
