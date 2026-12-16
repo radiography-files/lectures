@@ -80,7 +80,7 @@ def group_html(course, key, heading, note, kind):
     note_html = f"<p class=\"groupnote\">{html.escape(note)}</p>" if note else ""
     return f"<h2 class=\"group\">{html.escape(heading)}</h2>\n{note_html}\n<ol class=\"lectures\">" + "\n".join(rows) + "</ol>\n"
 
-YEARS = [("current", "مواد سنتك", None),
+YEARS = [("current", "مواد سنتك", "second-year.html"),
          ("first", "السنة الأولى", "first-year.html")]
 EMPTY = ("لسه مفيش محاضرات هنا — أول ما أول محاضرة تتنزل هتظهر في المكان ده على طول.")
 
@@ -137,17 +137,23 @@ body = (f"<h1>{html.escape(data['title'])}</h1>\n<p class=\"sub\">{html.escape(d
         "<footer>Designed by Omar Khaled · @aimo011</footer>")
 (out / "index.html").write_text(page(data["title"], body), encoding="utf-8")
 
-fy = [c for c in data["courses"] if c.get("year") == "first"]
-fy_body = ("<a class=\"back\" href=\"index.html\">← كل المواد</a>\n"
-           f"<h1>السنة الأولى</h1>\n<p class=\"sub\">مكتبة المحاضرات · شرح كل مادة بالصوت، مرتّب بالمادة</p>\n")
-if fy:
-    fy_body += "<ul class=\"courses\">" + "\n".join(course_card(c) for c in fy) + "</ul>\n"
-else:
-    fy_body += f"<ul class=\"courses\"><li class=\"gap\">{EMPTY}</li></ul>\n"
-fy_body += ("<div class=\"note\">كل مادة من مواد السنة الأولى بتظهر هنا في نفس اللينك، "
-            "وكل محاضرة جديدة بتتضاف في آخر المادة بتاعتها.</div>\n"
-            "<footer>Designed by Omar Khaled · @aimo011</footer>")
-(out / "first-year.html").write_text(page("السنة الأولى", fy_body), encoding="utf-8")
+def door_page(filename, heading, key, note):
+    items = [c for c in data["courses"] if c.get("year", "current") == key]
+    body = (f"<h1>{html.escape(heading)}</h1>\n"
+            "<p class=\"sub\">مكتبة المحاضرات · شرح كل مادة بالصوت، مرتّب بالمادة</p>\n")
+    if items:
+        body += "<ul class=\"courses\">" + "\n".join(course_card(c) for c in items) + "</ul>\n"
+    else:
+        body += f"<ul class=\"courses\"><li class=\"gap\">{EMPTY}</li></ul>\n"
+    body += (f"<div class=\"note\">{html.escape(note)}</div>\n"
+             "<footer>Designed by Omar Khaled · @aimo011</footer>")
+    (out / filename).write_text(page(heading, body), encoding="utf-8")
+
+
+door_page("first-year.html", "السنة الأولى", "first",
+          "كل مادة من مواد السنة الأولى بتظهر هنا في نفس اللينك، وكل محاضرة جديدة بتتضاف في آخر المادة بتاعتها.")
+door_page("second-year.html", "مواد سنتك", "current",
+          "مواد سنة تانية بس في اللينك ده، وكل محاضرة جديدة بتتضاف في آخر المادة بتاعتها.")
 
 for c in data["courses"]:
     n_lec = lecture_count(c.get("lectures"))
@@ -160,9 +166,10 @@ for c in data["courses"]:
         bits.append(f"{n_sec} سكشن")
     if n_pra:
         bits.append(f"{n_pra} براكتس")
-    back = "first-year.html" if c.get("year") == "first" else "index.html"
+    back = "first-year.html" if c.get("year") == "first" else "second-year.html"
+    back_label = "السنة الأولى" if c.get("year") == "first" else "مواد سنتك"
     sub_bits = " · ".join([x for x in [html.escape(c.get("ar") or "")] + bits if x])
-    body = (f"<a class=\"back\" href=\"{back}\">← {'السنة الأولى' if c.get('year') == 'first' else 'كل المواد'}</a>\n"
+    body = (f"<a class=\"back\" href=\"{back}\">← {back_label}</a>\n"
             f"<h1>{html.escape(c['name'])}</h1>\n"
             f"<p class=\"sub\">{sub_bits}</p>\n")
     lec = {l["n"]: l for l in (c.get("lectures") or [])}
