@@ -358,6 +358,14 @@
           "dur": "8:10",
           "thumb": "thumbs/mechatronics-lab-01.jpg",
           "desc": "لاب ١: مقدمة الميكاترونيكس — ١٥ سلايد."
+        },
+        {
+          "n": 2,
+          "title": "Lab 2 — Design Process",
+          "file": "videos/mechatronics/lab-02-design-process.mp4",
+          "dur": "8:08",
+          "thumb": "thumbs/mechatronics-lab-02.jpg",
+          "desc": "لاب ٢: خطوات التصميم — ١٤ سلايد."
         }
       ]
     },
