@@ -981,7 +981,643 @@
           "thumb": "thumbs/physics-week-10-part-2.jpg",
           "desc": "الجزء الثاني كله عن الطفو: قاعدة أرخميدس وقوة الطفو (buoyant force) اللي بتساوي وزن المائع المُزاح، وإزاي الجسم بيطفو أو بيغرق على حسب كثافته وكثافة المائع، مع أمثلة محلولة على كرة ألمنيوم في الميه وحساب قوة الطفو وكثافتها، وعلى تمثال دهب معلّق في ميه البحر وحساب الشد في السلك، وقصة تاج أرخميدس وحساب كثافة التاج."
         }
-      ]
+      ],
+      "revision": [
+        {
+          "n": 1,
+          "title": "مقدمة باك العملي (Practical Exam Pack)",
+          "desc": "أول كارت في باك العملي: عنوان الباك والهدف منه.",
+          "file": "videos/physics/practical/prs-01.mp4",
+          "dur": "0:59",
+          "thumb": "thumbs/physics-prs-01.jpg"
+        },
+        {
+          "n": 2,
+          "title": "محتويات الباك",
+          "desc": "فهرس باك العملي والمراجعة.",
+          "file": "videos/physics/practical/prs-02.mp4",
+          "dur": "1:11",
+          "thumb": "thumbs/physics-prs-02.jpg"
+        },
+        {
+          "n": 3,
+          "title": "ورقة مراجعة في صفحة: خريطة القوانين",
+          "desc": "كل قوانين المحطات في ورقة واحدة.",
+          "file": "videos/physics/practical/prs-03.mp4",
+          "dur": "2:50",
+          "thumb": "thumbs/physics-prs-03.jpg"
+        },
+        {
+          "n": 4,
+          "title": "إزاي تستخدم الملخص العملي",
+          "desc": "طريقة استخدام الملخص العملي خطوة بخطوة.",
+          "file": "videos/physics/practical/prs-04.mp4",
+          "dur": "1:33",
+          "thumb": "thumbs/physics-prs-04.jpg"
+        },
+        {
+          "n": 5,
+          "title": "الـ vernier: خطوات القراءة",
+          "desc": "قراءة التدريج الرئيسي عند صفر الـ vernier بالمليمتر، وتحديد تدريج الـ vernier اللي ينطبق على تدريج رئيسي.",
+          "file": "videos/physics/practical/prs-05.mp4",
+          "dur": "2:23",
+          "thumb": "thumbs/physics-prs-05.jpg"
+        },
+        {
+          "n": 6,
+          "title": "الـ vernier caliper: الأدوات",
+          "desc": "أدوات المحطة: الـ vernier caliper.",
+          "file": "videos/physics/practical/prs-06.mp4",
+          "dur": "1:02",
+          "thumb": "thumbs/physics-prs-06.jpg"
+        },
+        {
+          "n": 7,
+          "title": "الأدوات: المسطرة الدائرية",
+          "desc": "أدوات المحطة والمسطرة الدائرية.",
+          "file": "videos/physics/practical/prs-07.mp4",
+          "dur": "1:23",
+          "thumb": "thumbs/physics-prs-07.jpg"
+        },
+        {
+          "n": 8,
+          "title": "قراءات الأسطوانة المعدنية",
+          "desc": "القراءات على الأسطوانة المعدنية زي ما تتكتب في المعمل.",
+          "file": "videos/physics/practical/prs-08.mp4",
+          "dur": "1:32",
+          "thumb": "thumbs/physics-prs-08.jpg"
+        },
+        {
+          "n": 9,
+          "title": "قانون الـ least count للـ vernier",
+          "desc": "الـ least count = تدريج رئيسي ÷ عدد تدريجات الـ vernier = 1/50 = 0.02 mm.",
+          "file": "videos/physics/practical/prs-09.mp4",
+          "dur": "2:57",
+          "thumb": "thumbs/physics-prs-09.jpg"
+        },
+        {
+          "n": 10,
+          "title": "الميكرومتر: الدقة والخطأ الصفري",
+          "desc": "الدقة مش الصحّة: ميكرومتر مقروء بغير اهتمام بيكون دقيق لكن غلط، عشان كده بيتأكد من الـ zero error ويطرحه.",
+          "file": "videos/physics/practical/prs-10.mp4",
+          "dur": "2:29",
+          "thumb": "thumbs/physics-prs-10.jpg"
+        },
+        {
+          "n": 11,
+          "title": "البندول البسيط: طول الخيط",
+          "desc": "ضبط طول L من نقطة التعليق للمسطرة وتسجيله.",
+          "file": "videos/physics/practical/prs-11.mp4",
+          "dur": "2:45",
+          "thumb": "thumbs/physics-prs-11.jpg"
+        },
+        {
+          "n": 12,
+          "title": "الأدوات: الحامل المعدني",
+          "desc": "أدوات محطة البندول: الحامل والقاعدة.",
+          "file": "videos/physics/practical/prs-12.mp4",
+          "dur": "0:54",
+          "thumb": "thumbs/physics-prs-12.jpg"
+        },
+        {
+          "n": 13,
+          "title": "الرسم: T² ضد L والميل",
+          "desc": "الرسم البياني T² على المحور الرأسي و L على الأفقي، والميل = T²/L.",
+          "file": "videos/physics/practical/prs-13.mp4",
+          "dur": "0:58",
+          "thumb": "thumbs/physics-prs-13.jpg"
+        },
+        {
+          "n": 14,
+          "title": "القراءات والحساب",
+          "desc": "جدول القراءات وطريقة الحساب.",
+          "file": "videos/physics/practical/prs-14.mp4",
+          "dur": "2:06",
+          "thumb": "thumbs/physics-prs-14.jpg"
+        },
+        {
+          "n": 15,
+          "title": "مثال محلول",
+          "desc": "مثال محلول على المحطة.",
+          "file": "videos/physics/practical/prs-15.mp4",
+          "dur": "3:04",
+          "thumb": "thumbs/physics-prs-15.jpg"
+        },
+        {
+          "n": 16,
+          "title": "محطة ٣: درجة انصهار الشمع",
+          "desc": "درجة انصهار شمع البارافين والحرارة الكامنة.",
+          "file": "videos/physics/practical/prs-16.mp4",
+          "dur": "2:20",
+          "thumb": "thumbs/physics-prs-16.jpg"
+        },
+        {
+          "n": 17,
+          "title": "منحنى التبريد والـ plateau",
+          "desc": "لما الحرارة الكامنة تدخل، محور الزمن كله بيتزحزح والـ plateau بيظهر.",
+          "file": "videos/physics/practical/prs-17.mp4",
+          "dur": "1:55",
+          "thumb": "thumbs/physics-prs-17.jpg"
+        },
+        {
+          "n": 18,
+          "title": "قراءة منحنى التبريد",
+          "desc": "٣٠ ثانية = 0.5 دقيقة، و 90°C مثال على القراءة.",
+          "file": "videos/physics/practical/prs-18.mp4",
+          "dur": "0:45",
+          "thumb": "thumbs/physics-prs-18.jpg"
+        },
+        {
+          "n": 19,
+          "title": "القراءات والحساب",
+          "desc": "جدول القراءات: الكمية ووحدتها وإزاي تجيبها.",
+          "file": "videos/physics/practical/prs-19.mp4",
+          "dur": "1:05",
+          "thumb": "thumbs/physics-prs-19.jpg"
+        },
+        {
+          "n": 20,
+          "title": "تجربة تبريد كاملة",
+          "desc": "تجربة تبريد زي اللي في ملف السكشن.",
+          "file": "videos/physics/practical/prs-20.mp4",
+          "dur": "1:35",
+          "thumb": "thumbs/physics-prs-20.jpg"
+        },
+        {
+          "n": 21,
+          "title": "مثال محلول: ٥٠ جم شمع",
+          "desc": "٥٠ جم شمع بيتصهروا ويتسخنوا لـ 90°.",
+          "file": "videos/physics/practical/prs-21.mp4",
+          "dur": "3:03",
+          "thumb": "thumbs/physics-prs-21.jpg"
+        },
+        {
+          "n": 22,
+          "title": "مقارنة النتايج",
+          "desc": "مقارنة الشغل المكتوب مع 95° وحوالي ٢٥ دقيقة.",
+          "file": "videos/physics/practical/prs-22.mp4",
+          "dur": "1:53",
+          "thumb": "thumbs/physics-prs-22.jpg"
+        },
+        {
+          "n": 23,
+          "title": "الاستطالة: طرح الطول الطبيعي",
+          "desc": "تطرح الطول الطبيعي عشان تجيب الاستطالة x.",
+          "file": "videos/physics/practical/prs-23.mp4",
+          "dur": "2:45",
+          "thumb": "thumbs/physics-prs-23.jpg"
+        },
+        {
+          "n": 24,
+          "title": "الاستطالة والطول الطبيعي",
+          "desc": "تعريف الاستطالة والطول الطبيعي.",
+          "file": "videos/physics/practical/prs-24.mp4",
+          "dur": "0:48",
+          "thumb": "thumbs/physics-prs-24.jpg"
+        },
+        {
+          "n": 25,
+          "title": "الاستطالة مع الأوزان",
+          "desc": "بدون وزن، ووزن m، ووزن 2m: وزن أكبر استطالة أكبر.",
+          "file": "videos/physics/practical/prs-25.mp4",
+          "dur": "0:47",
+          "thumb": "thumbs/physics-prs-25.jpg"
+        },
+        {
+          "n": 26,
+          "title": "طريقة الشغل على المحطة",
+          "desc": "المحطة الحقيقية في ملف السكشن.",
+          "file": "videos/physics/practical/prs-26.mp4",
+          "dur": "1:03",
+          "thumb": "thumbs/physics-prs-26.jpg"
+        },
+        {
+          "n": 27,
+          "title": "قراءات الأوزان الخمسة",
+          "desc": "قراءات الأوزان الخمسة مع الطول الطبيعي.",
+          "file": "videos/physics/practical/prs-27.mp4",
+          "dur": "1:16",
+          "thumb": "thumbs/physics-prs-27.jpg"
+        },
+        {
+          "n": 28,
+          "title": "مثال محلول: سوستة طولها ١٢ سم",
+          "desc": "سوستة طولها الطبيعي 12.0 سم مع كتلة معلومة.",
+          "file": "videos/physics/practical/prs-28.mp4",
+          "dur": "2:44",
+          "thumb": "thumbs/physics-prs-28.jpg"
+        },
+        {
+          "n": 29,
+          "title": "الوحدة N/m وليست معامل يونج",
+          "desc": "ثابت السوستة بوحدة N/m، ومش معامل يونج اللي محتاج الطول والمساحة.",
+          "file": "videos/physics/practical/prs-29.mp4",
+          "dur": "1:52",
+          "thumb": "thumbs/physics-prs-29.jpg"
+        },
+        {
+          "n": 30,
+          "title": "تجربة الرنين: أنبوبة في أسطوانة ماء",
+          "desc": "تملأ الأسطوانة ماء وتغمر الأنبوبة فيها.",
+          "file": "videos/physics/practical/prs-30.mp4",
+          "dur": "3:08",
+          "thumb": "thumbs/physics-prs-30.jpg"
+        },
+        {
+          "n": 31,
+          "title": "أخطاء في المقارنة",
+          "desc": "الحرارة بتتقارن بمرجع غلط.",
+          "file": "videos/physics/practical/prs-31.mp4",
+          "dur": "1:06",
+          "thumb": "thumbs/physics-prs-31.jpg"
+        },
+        {
+          "n": 32,
+          "title": "العقد والبطون في الأنبوبة",
+          "desc": "A = بطن (الطرف المفتوح) و N = عقدة (سطح الماء).",
+          "file": "videos/physics/practical/prs-32.mp4",
+          "dur": "0:53",
+          "thumb": "thumbs/physics-prs-32.jpg"
+        },
+        {
+          "n": 33,
+          "title": "القراءات والحساب",
+          "desc": "جدول القراءات وطريقة الحساب.",
+          "file": "videos/physics/practical/prs-33.mp4",
+          "dur": "2:04",
+          "thumb": "thumbs/physics-prs-33.jpg"
+        },
+        {
+          "n": 34,
+          "title": "الرنين الأول وتصحيح الطرف",
+          "desc": "الرنين الأول لانبوبة مقفولة من طرف: L+e = λ/4، وتصحيح الطرف e = 0.6r.",
+          "file": "videos/physics/practical/prs-34.mp4",
+          "dur": "3:10",
+          "thumb": "thumbs/physics-prs-34.jpg"
+        },
+        {
+          "n": 35,
+          "title": "الرنين والعمود الأقصر",
+          "desc": "الأنبوبة بتترن مع عمود أقصر وحاصل ضرب f×L ثابت.",
+          "file": "videos/physics/practical/prs-35.mp4",
+          "dur": "2:04",
+          "thumb": "thumbs/physics-prs-35.jpg"
+        },
+        {
+          "n": 36,
+          "title": "العدسة: الطريقة الأولى (جسم بعيد)",
+          "desc": "توجيه العدسة لجسم بعيد وتحريك الشاشة.",
+          "file": "videos/physics/practical/prs-36.mp4",
+          "dur": "2:37",
+          "thumb": "thumbs/physics-prs-36.jpg"
+        },
+        {
+          "n": 37,
+          "title": "مقارنة الطرق التلاتة",
+          "desc": "قارن الطرق التلاتة وتوقع إنهم يتفقوا.",
+          "file": "videos/physics/practical/prs-37.mp4",
+          "dur": "1:01",
+          "thumb": "thumbs/physics-prs-37.jpg"
+        },
+        {
+          "n": 38,
+          "title": "الصورة في العدسة المحدبة",
+          "desc": "الجسم أبعد من 2F وبين F و 2F.",
+          "file": "videos/physics/practical/prs-38.mp4",
+          "dur": "0:55",
+          "thumb": "thumbs/physics-prs-38.jpg"
+        },
+        {
+          "n": 39,
+          "title": "القراءات والحساب",
+          "desc": "جدول القراءات وطريقة الحساب.",
+          "file": "videos/physics/practical/prs-39.mp4",
+          "dur": "1:54",
+          "thumb": "thumbs/physics-prs-39.jpg"
+        },
+        {
+          "n": 40,
+          "title": "الرسم: خط ميله ‎-1",
+          "desc": "الطريقة العامة بتدي خط مستقيم ميله ‎-1.",
+          "file": "videos/physics/practical/prs-40.mp4",
+          "dur": "3:05",
+          "thumb": "thumbs/physics-prs-40.jpg"
+        },
+        {
+          "n": 41,
+          "title": "النظرية: العدسة المحدبة",
+          "desc": "العدسة المحدبة أسمك في النص.",
+          "file": "videos/physics/practical/prs-41.mp4",
+          "dur": "2:13",
+          "thumb": "thumbs/physics-prs-41.jpg"
+        },
+        {
+          "n": 42,
+          "title": "الأدوات: المسطرة",
+          "desc": "مسطرة أو تدريج ملزوق على الأسطوانة.",
+          "file": "videos/physics/practical/prs-42.mp4",
+          "dur": "2:46",
+          "thumb": "thumbs/physics-prs-42.jpg"
+        },
+        {
+          "n": 43,
+          "title": "تغيّر معامل الانكسار مع الحرارة",
+          "desc": "القياس بعد الضهر بيدي قيمة n متغيرة.",
+          "file": "videos/physics/practical/prs-43.mp4",
+          "dur": "1:03",
+          "thumb": "thumbs/physics-prs-43.jpg"
+        },
+        {
+          "n": 44,
+          "title": "القراءات والحساب",
+          "desc": "جدول القراءات وطريقة الحساب.",
+          "file": "videos/physics/practical/prs-44.mp4",
+          "dur": "1:12",
+          "thumb": "thumbs/physics-prs-44.jpg"
+        },
+        {
+          "n": 45,
+          "title": "قراءات الكور الخمسة في الجلسرين",
+          "desc": "قراءات خمس كور صلب في الجلسرين محسوبة.",
+          "file": "videos/physics/practical/prs-45.mp4",
+          "dur": "2:26",
+          "thumb": "thumbs/physics-prs-45.jpg"
+        },
+        {
+          "n": 46,
+          "title": "مثال محلول",
+          "desc": "مثال محلول على المحطة.",
+          "file": "videos/physics/practical/prs-46.mp4",
+          "dur": "3:25",
+          "thumb": "thumbs/physics-prs-46.jpg"
+        },
+        {
+          "n": 47,
+          "title": "محطة ٨: قانون سنل ومعامل الانكسار",
+          "desc": "قانون سنل ومعامل انكسار الأكريليك.",
+          "file": "videos/physics/practical/prs-47.mp4",
+          "dur": "2:35",
+          "thumb": "thumbs/physics-prs-47.jpg"
+        },
+        {
+          "n": 48,
+          "title": "تحديد حدود القطعة",
+          "desc": "تعلّم حدود القطعة وما تحركهاش بعد كده.",
+          "file": "videos/physics/practical/prs-48.mp4",
+          "dur": "2:24",
+          "thumb": "thumbs/physics-prs-48.jpg"
+        },
+        {
+          "n": 49,
+          "title": "قراءة المنقلة والرسم",
+          "desc": "صور المنقلة: زاوية السقوط على ناحية والانكسار على الناحية التانية، والرسم sin i ضد sin r.",
+          "file": "videos/physics/practical/prs-49.mp4",
+          "dur": "0:45",
+          "thumb": "thumbs/physics-prs-49.jpg"
+        },
+        {
+          "n": 50,
+          "title": "القراءات والحساب",
+          "desc": "جدول القراءات وطريقة الحساب.",
+          "file": "videos/physics/practical/prs-50.mp4",
+          "dur": "2:40",
+          "thumb": "thumbs/physics-prs-50.jpg"
+        },
+        {
+          "n": 51,
+          "title": "قانون سنل والصيغة",
+          "desc": "n1 sin θ1 = n2 sin θ2، ومن الهوا للأكريليك sin i = n sin r.",
+          "file": "videos/physics/practical/prs-51.mp4",
+          "dur": "2:50",
+          "thumb": "thumbs/physics-prs-51.jpg"
+        },
+        {
+          "n": 52,
+          "title": "الميل = معامل الانكسار",
+          "desc": "ميل الخط هو معامل الانكسار.",
+          "file": "videos/physics/practical/prs-52.mp4",
+          "dur": "1:55",
+          "thumb": "thumbs/physics-prs-52.jpg"
+        },
+        {
+          "n": 53,
+          "title": "المسعر: الأدوات",
+          "desc": "كأس ماء في درجة حرارة الغرفة ومناديل، والمسعر.",
+          "file": "videos/physics/practical/prs-53.mp4",
+          "dur": "2:45",
+          "thumb": "thumbs/physics-prs-53.jpg"
+        },
+        {
+          "n": 54,
+          "title": "اتجاه الخطأ المتوقع",
+          "desc": "معرفة اتجاه الخطأ المتوقع مهمة.",
+          "file": "videos/physics/practical/prs-54.mp4",
+          "dur": "0:46",
+          "thumb": "thumbs/physics-prs-54.jpg"
+        },
+        {
+          "n": 55,
+          "title": "طريقة المسعر وجدول القراءات",
+          "desc": "تلات أوعية: المسعر لوحده، وبالماء، وبالماء والمعدن السخن، وجدول الكميات.",
+          "file": "videos/physics/practical/prs-55.mp4",
+          "dur": "1:05",
+          "thumb": "thumbs/physics-prs-55.jpg"
+        },
+        {
+          "n": 56,
+          "title": "كميات اتزان الحرارة",
+          "desc": "الكميات في اتزان الحرارة بالقيم المستخدمة.",
+          "file": "videos/physics/practical/prs-56.mp4",
+          "dur": "2:01",
+          "thumb": "thumbs/physics-prs-56.jpg"
+        },
+        {
+          "n": 57,
+          "title": "مثال محلول: حديد ٥٠ جم",
+          "desc": "عينة حديد 50 جم بتتسخن في البخار.",
+          "file": "videos/physics/practical/prs-57.mp4",
+          "dur": "2:41",
+          "thumb": "thumbs/physics-prs-57.jpg"
+        },
+        {
+          "n": 58,
+          "title": "افتراض عدم فقد الحرارة",
+          "desc": "الطريقة بتفترض إن مفيش حرارة بتتوه للوسط.",
+          "file": "videos/physics/practical/prs-58.mp4",
+          "dur": "1:19",
+          "thumb": "thumbs/physics-prs-58.jpg"
+        },
+        {
+          "n": 59,
+          "title": "بنك الأسئلة: البداية",
+          "desc": "أول كارت في بنك أسئلة العملي.",
+          "file": "videos/physics/practical/prs-59.mp4",
+          "dur": "1:20",
+          "thumb": "thumbs/physics-prs-59.jpg"
+        },
+        {
+          "n": 60,
+          "title": "بنك الأسئلة: سؤال ٧",
+          "desc": "تدريجات نص المليمتر على جسم الميكرومتر.",
+          "file": "videos/physics/practical/prs-60.mp4",
+          "dur": "1:13",
+          "thumb": "thumbs/physics-prs-60.jpg"
+        },
+        {
+          "n": 61,
+          "title": "بنك الأسئلة: سؤال ١٤",
+          "desc": "تحويل 9.32 mm لسنتيمتر بالأرقام المعنوية.",
+          "file": "videos/physics/practical/prs-61.mp4",
+          "dur": "1:20",
+          "thumb": "thumbs/physics-prs-61.jpg"
+        },
+        {
+          "n": 62,
+          "title": "بنك الأسئلة: سؤال ٢٣",
+          "desc": "ميل رسم T² ضد L = 4.0 s²/m.",
+          "file": "videos/physics/practical/prs-62.mp4",
+          "dur": "1:13",
+          "thumb": "thumbs/physics-prs-62.jpg"
+        },
+        {
+          "n": 63,
+          "title": "بنك الأسئلة: سؤال ٣٠",
+          "desc": "درجة انصهار الشمع من منحنى التبريد.",
+          "file": "videos/physics/practical/prs-63.mp4",
+          "dur": "1:12",
+          "thumb": "thumbs/physics-prs-63.jpg"
+        },
+        {
+          "n": 64,
+          "title": "بنك الأسئلة: سؤال ٣٧",
+          "desc": "بُعد بصلة الترمومتر عن حيطة الأنبوبة.",
+          "file": "videos/physics/practical/prs-64.mp4",
+          "dur": "1:18",
+          "thumb": "thumbs/physics-prs-64.jpg"
+        },
+        {
+          "n": 65,
+          "title": "بنك الأسئلة: سؤال ٤٤",
+          "desc": "وحدة ثابت السوستة k.",
+          "file": "videos/physics/practical/prs-65.mp4",
+          "dur": "1:21",
+          "thumb": "thumbs/physics-prs-65.jpg"
+        },
+        {
+          "n": 66,
+          "title": "بنك الأسئلة: سؤال ٥٢",
+          "desc": "مضاعفة الكتلة المعلقة في حدود المرونة.",
+          "file": "videos/physics/practical/prs-66.mp4",
+          "dur": "1:20",
+          "thumb": "thumbs/physics-prs-66.jpg"
+        },
+        {
+          "n": 67,
+          "title": "بنك الأسئلة: سؤال ٦٠",
+          "desc": "شوكة 512 هرتز بترن عند L = 16.1 سم.",
+          "file": "videos/physics/practical/prs-67.mp4",
+          "dur": "1:25",
+          "thumb": "thumbs/physics-prs-67.jpg"
+        },
+        {
+          "n": 68,
+          "title": "بنك الأسئلة: سؤال ٦٩",
+          "desc": "استخدام ميل خط L ضد 1/f.",
+          "file": "videos/physics/practical/prs-68.mp4",
+          "dur": "1:34",
+          "thumb": "thumbs/physics-prs-68.jpg"
+        },
+        {
+          "n": 69,
+          "title": "بنك الأسئلة: سؤال ٧٨",
+          "desc": "جسم حقيقي قدام عدسة محدبة بيدي صورة.",
+          "file": "videos/physics/practical/prs-69.mp4",
+          "dur": "1:24",
+          "thumb": "thumbs/physics-prs-69.jpg"
+        },
+        {
+          "n": 70,
+          "title": "بنك الأسئلة: سؤال ٨٦",
+          "desc": "الكورة عند السرعة الحدية.",
+          "file": "videos/physics/practical/prs-70.mp4",
+          "dur": "1:29",
+          "thumb": "thumbs/physics-prs-70.jpg"
+        },
+        {
+          "n": 71,
+          "title": "بنك الأسئلة: سؤال ٩٥",
+          "desc": "لو الجلسرين سخن أثناء التجربة.",
+          "file": "videos/physics/practical/prs-71.mp4",
+          "dur": "1:12",
+          "thumb": "thumbs/physics-prs-71.jpg"
+        },
+        {
+          "n": 72,
+          "title": "بنك الأسئلة: سؤال ١٠٣",
+          "desc": "الضوء من الهوا للأكريليك.",
+          "file": "videos/physics/practical/prs-72.mp4",
+          "dur": "1:19",
+          "thumb": "thumbs/physics-prs-72.jpg"
+        },
+        {
+          "n": 73,
+          "title": "بنك الأسئلة: سؤال ١١١",
+          "desc": "تعريف معامل انكسار الوسط.",
+          "file": "videos/physics/practical/prs-73.mp4",
+          "dur": "1:10",
+          "thumb": "thumbs/physics-prs-73.jpg"
+        },
+        {
+          "n": 74,
+          "title": "بنك الأسئلة: سؤال ١١٨",
+          "desc": "ليه عينة الحديد بتتسخن في البخار.",
+          "file": "videos/physics/practical/prs-74.mp4",
+          "dur": "1:15",
+          "thumb": "thumbs/physics-prs-74.jpg"
+        },
+        {
+          "n": 75,
+          "title": "بنك الأسئلة: سؤال ١٢٥",
+          "desc": "0.09 كجم ماء من 25 لـ 29°.",
+          "file": "videos/physics/practical/prs-75.mp4",
+          "dur": "0:36",
+          "thumb": "thumbs/physics-prs-75.jpg"
+        },
+        {
+          "n": 76,
+          "title": "أسئلة مختلطة",
+          "desc": "أسئلة على شكل الامتحان.",
+          "file": "videos/physics/practical/prs-76.mp4",
+          "dur": "1:32",
+          "thumb": "thumbs/physics-prs-76.jpg"
+        },
+        {
+          "n": 77,
+          "title": "بنك الأسئلة: سؤال ١٣٥",
+          "desc": "تضعيف الزمن الدوري في تجربة البندول.",
+          "file": "videos/physics/practical/prs-77.mp4",
+          "dur": "1:25",
+          "thumb": "thumbs/physics-prs-77.jpg"
+        },
+        {
+          "n": 78,
+          "title": "بنك الأسئلة: سؤال ١٤٤",
+          "desc": "في أي تجربة درجة حرارة المادة بتتقاس.",
+          "file": "videos/physics/practical/prs-78.mp4",
+          "dur": "1:39",
+          "thumb": "thumbs/physics-prs-78.jpg"
+        },
+        {
+          "n": 79,
+          "title": "بنك الأسئلة: سؤال ١٥٣",
+          "desc": "إيه اللي يخلي قيمة g من البندول غلط.",
+          "file": "videos/physics/practical/prs-79.mp4",
+          "dur": "1:00",
+          "thumb": "thumbs/physics-prs-79.jpg"
+        }
+      ],
+      "revision_heading": "العملي / المراجعة",
+      "revision_note": "باك العملي والمراجعة للامتحان، ٧٩ كارت بالترتيب."
     },
     {
       "slug": "public-administration",
