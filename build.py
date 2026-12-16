@@ -194,6 +194,9 @@ for c in data["courses"]:
             rows.append(f"<li class=\"gap\">محاضرة {n} — قريباً</li>")
     if rows:
         body += "<h2 class=\"group\">المحاضرات</h2>\n<ol class=\"lectures\">" + "\n".join(rows) + "</ol>\n"
+    elif not (c.get("tutorials") or c.get("sections") or c.get("practice")):
+        body += ("<h2 class=\"group\">المحاضرات</h2>\n<ol class=\"lectures\">"
+                 f"<li class=\"gap\">{EMPTY}</li></ol>\n")
     body += group_html(c, "tutorials", "التوتوريالز", "", "tutorial")
     body += group_html(c, "sections", "السكاشن",
                        "مفيش سكشن ٣ في ملفات الدكتور، فالترقيم مكمّل زي ما هو (١، ٢، ٤، ٥…) ومش هنعيد ترقيم الباقي.",
