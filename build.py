@@ -53,7 +53,7 @@ def item_html(course, item, kind, badge=None):
     desc = f"<p class=\"desc\">{html.escape(item['desc'])}</p>" if item.get("desc") else ""
     tag = f" · <span class=\"tag\">{html.escape(item['tag'])}</span>" if item.get("tag") else ""
     note = f"<div class=\"inote\">{html.escape(item['note'])}</div>" if item.get("note") else ""
-    label = {"section": "سكشن", "practice": "جزء", "tutorial": "توتوريال"}.get(kind, "محاضرة")
+    label = {"section": "سكشن", "practice": "جزء", "tutorial": "توتوريال", "revision": "كارت"}.get(kind, "محاضرة")
     shown = item.get("lec", item["n"])
     return ("<li class=\"lecture\">"
             "<div class=\"head\">"
@@ -82,7 +82,8 @@ def group_html(course, key, heading, note, kind):
         if n in by_n:
             rows.append(item_html(course, by_n[n], kind))
         elif n in gaps:
-            rows.append(f"<li class=\"gap\">مفيش سكشن {n} في ملفات الدكتور، فالترقيم مكمّل زي ما هو</li>")
+            gtext = course.get("gap_text") or "مفيش سكشن {n} في ملفات الدكتور، فالترقيم مكمّل زي ما هو"
+            rows.append(f"<li class=\"gap\">{html.escape(gtext.format(n=n))}</li>")
     note_html = f"<p class=\"groupnote\">{html.escape(note)}</p>" if note else ""
     return f"<h2 class=\"group\">{html.escape(heading)}</h2>\n{note_html}\n<ol class=\"lectures\">" + "\n".join(rows) + "</ol>\n"
 
@@ -235,6 +236,8 @@ for c in data["courses"]:
     body += group_html(c, "practice", "البراكتس — ٥٠ حالة",
                        "البراكتس مقسوم جزئين، كل جزء بياخد نص الحالات بالترتيب (١–٢٥ و٢٦–٥٠).",
                        "practice")
+    body += group_html(c, "revision", c.get("revision_heading", "العملي / المراجعة"),
+                       c.get("revision_note", ""), "revision")
     body += "<footer>Designed by Omar Khaled · @aimo011</footer>"
     (out / f"{c['slug']}.html").write_text(page(c["name"], body), encoding="utf-8")
 
