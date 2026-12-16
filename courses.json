@@ -1074,7 +1074,6 @@
       "ar": "تقنيات الأشعة الأساسية",
       "year": "current",
       "repo": "lectures",
-      "hidden": true,
       "lectures": [
         {
           "n": 1,
@@ -1093,6 +1092,15 @@
           "dur": "14:36",
           "thumb": "thumbs/basic-radiation-technique-lecture-01-part-2.jpg",
           "desc": "الجزء الثاني عن اليد والرسغ (hand & wrist): معايير (criteria) تصوير اليد كاملة والـ carpals، وتمركز المجال عند مفصل MCP التالت، ومن غير دوران للسلاميات أو الـ metacarpals، والـ exposure factors، والوضعية الجانبية للمنطقة (fan lateral hand)، والـ PA wrist projection والـ PA oblique wrist، ومعايير تصوير الرسغ: ظهور الـ distal radius والـ ulna والـ carpals، وتمركز المجال عند منتصف الـ carpals، ومن غير دوران."
+        },
+        {
+          "n": 3,
+          "lec": 1,
+          "title": "الجزء الثالث: بروزات الرسغ (Scaphoid و Carpal Bridge) والساعد",
+          "file": "videos/basic-radiation-technique/lecture-01-part-3.mp4",
+          "dur": "13:29",
+          "thumb": "thumbs/basic-radiation-technique-lecture-01-part-3.jpg",
+          "desc": "الجزء الثالث عن بروزات الرسغ والساعد: الوضعية PA axial للـ scaphoid مع انحراف الـ ulna (ulnar deviation) وزاوية CR من ١٠° لـ ١٥° (أو ٢٥° اختياري)، والـ radial deviation، والـ carpal bridge tangential projection واليد مثنية للأمام (hyperflexed)، والـ AP forearm والـ lateral forearm مع ثني الكوع ٩٠°."
         },
         {
           "n": 4,
