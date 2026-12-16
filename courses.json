@@ -1436,6 +1436,33 @@
           "dur": "25:29",
           "thumb": "thumbs/dark-room-lecture-07.jpg",
           "desc": "المحاضرة السابعة عن التصوير الرقمي (digital radiography): تعريفه كصورة رقمية بتظهر على الشاشة على طول، وأنواعه (CR بالـ photostimulable phosphor plates جوه كاسيت، و DR بالـ flat panel detectors)، والفرق بين نظام الـ CR والـ DR، والـ phosphor-plate radiography، وإزاي الـ PSP plate بتتقري وتتحوّل لصورة رقمية في الـ scanner، ومزايا الـ CR وتكلفته، ومراحل الـ image acquisition والـ display، ومزايا DR على الفيلم التقليدي، والـ detectors والـ flat-panel detectors، وطريقتين التحويل (indirect و direct)، والـ direct FPD بالـ amorphous selenium والـ electron-hole pairs، ومكونات الـ FPD، والـ indirect FPD بالـ scintillator والـ a-Si، والـ thin film transistors (TFT)، وسرعة ظهور الصورة، و CMOS و CCD، والـ line-scan detector والـ laser diode، والـ direct digital radiography (DDR)، ومقارنة تكوين الشحنة وقراءتها بين النوعين."
+        },
+        {
+          "n": 10,
+          "lec": 8,
+          "title": "المحاضرة ٨: جودة الصورة والفيلم — التباين والحدة والكثافة",
+          "file": "videos/dark-room/lecture-08.mp4",
+          "dur": "26:55",
+          "thumb": "thumbs/dark-room-lecture-08.jpg",
+          "desc": "المحاضرة الثامنة عن جودة الصورة والفيلم: معايير الصورة الكويسة التلاتة (contrast و definition و density)، وتعريف الـ contrast والفرق بين الأسود والأبيض في المناطق المتجاورة، والعوامل اللي بتأثر عليه (الـ kVp والتوصية باستخدام kV أقل لما نحتاج تباين عالي، وعوامل التحميض، ودخول الضوء للغرفة المظلمة، والـ safelight الضعيف، وعوامل الفيلم)، وأسباب التباين العالي والمنخفض، وإزاي نجيب definition عالي (focal spot صغير وزيادة الـ focus-to-film distance)، وتأثير حجم الكريستال ونوع الشاشة، والـ film density والكثافة العالية وأسبابها، وطرق فحص جودة الفيلم (بالضوء المنعكس والمنقول)، والأخطاء اللي بتحصل قبل التحميض (التخزين والحرارة والرطوبة، والكاسيت والشاشات والـ poor contact، والتعامل في الضوء)، والأخطاء أثناء التحميض (مرحلة الـ developer وحرارة ١٨–٢٠°)، والقواعد اللي بتمنعها."
+        },
+        {
+          "n": 11,
+          "lec": 9,
+          "title": "المحاضرة ٩: أخطاء الأفلام وعيوب الصورة — الأسباب والحلول",
+          "file": "videos/dark-room/lecture-09.mp4",
+          "dur": "15:58",
+          "thumb": "thumbs/dark-room-lecture-09.jpg",
+          "desc": "المحاضرة التاسعة عن أخطاء الأفلام وعيوب الصورة: تعريف الـ fog وأنواعه (light fog و radiation fog والـ safelight القريب أو الفلتر الغلط)، والـ fog اللي مش متجانس (أحمر أو أصفر أو بنفسجي) وأسبابه (فيلم اتشال قبل ما التثبيت يخلص، fixer مستهلك، صناديق الفيلم مش مقفولة، تسريب ضوء للغرفة المظلمة)، والنقط السودا والخطوط المتفرعة (static)، والنقط الشفافة من الأجسام الغريبة، والنقط البيضا من فقاعات الهوا، والخطوط الطولية من الـ clamps الوسخة أو تنقيط الماية من الهواكن اللي فوق، واصفرار الفيلم من الكيماويات المستهلكة، والعلامات الهلالية السودا من الثني، والـ reticulation من الغسيل في ماية سخنة، وبصمات الصوابع، وإزالة طبقة الـ gelatin من الـ clips، وبروتوكول ضمان الجودة في الغرفة المظلمة."
+        },
+        {
+          "n": 12,
+          "lec": 10,
+          "title": "المحاضرة ١٠: PACS و RIS و HIS و DICOM",
+          "file": "videos/dark-room/lecture-10.mp4",
+          "dur": "16:54",
+          "thumb": "thumbs/dark-room-lecture-10.jpg",
+          "desc": "المحاضرة العاشرة عن أنظمة الصورة في القسم: الـ PACS (Picture Archiving and Communication System) وتعريفه ووظيفته في نقل الصور من مكان التصوير لمحطات عرض مختلفة، ومكوناته الأساسية ومحطات العرض والـ user interface، وفوايده (المريض بيتصور في أماكن مختلفة وأكتر من طبيب بيحتاج يشوف الصور)، والـ RIS (Radiology Information System) ووظايفه (التسجيل وإنشاء التقارير والفواتير)، والـ HIS (Hospital Information System)، والـ DICOM كمعيار لتخزين ونقل الصور الطبية والتوافق بين الأجهزة (CT و MRI و X-ray)، والـ HL7 لتبادل البيانات الإكلينيكية، وأنظمة نقل الأفلام القديمة (pneumatic tube) ومشاكلها (الضياع والتلف والتخزين)، وأنظمة إعداد التقارير (التعرف على الصوت والـ structured reporting)."
         }
       ],
       "sections": [
