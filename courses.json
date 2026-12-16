@@ -3652,7 +3652,16 @@
       "ar": "الكهرباء",
       "year": "first",
       "repo": "lectures",
-      "lectures": [],
+      "lectures": [
+        {
+          "n": 1,
+          "title": "المحاضرة ١: Basic Concepts",
+          "file": "videos/electrical/lecture-01-basic-concepts.mp4",
+          "dur": "15:07",
+          "thumb": "thumbs/electrical-lecture-01.jpg",
+          "desc": "المحاضرة ١ — المفاهيم الأساسية: مفاهيم أساسية · الوحدات والسوابق · وحدات النظام الدولي · سوابق النظام الدولي · الشحنة · شحنة الإلكترون والبروتون · التيار · علاقة التيار بالشحنة · تيار مستمر ومتردد · الجهد · القدرة · القدرة الممتصة والمُسلّمة · القدرة (تكملة) · مثال ٣ · مصادر الدائرة · المصادر المعتمدة · عناصر الدائرة · مثال ١."
+        }
+      ],
       "count_cards": true,
       "extras": [
         {
@@ -4055,7 +4064,8 @@
           "dur": "2:08",
           "thumb": "thumbs/electrical-prs-25.jpg"
         }
-      ]
+      ],
+      "count_cards_with_lectures": true
     },
     {
       "slug": "basic-radiation-technique",

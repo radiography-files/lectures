@@ -120,7 +120,8 @@ def counts(c):
     n_pra = len(c.get("practice") or [])
     n_tut = len(c.get("tutorials") or [])
     n_pend = len(c.get("pending") or [])
-    n_cards = sum(len(c.get(k) or []) for k in ("revision", "part1", "qbank", "extras_cards"))
+    card_keys = {"revision", "part1", "qbank", "extras_cards"} | {e["key"] for e in (c.get("extras") or [])}
+    n_cards = sum(len(c.get(k) or []) for k in card_keys)
     parts = []
     if n_pend:
         parts.append(f"{lec_text(c, n_lec)} من {lec_text(c, n_lec + n_pend)}")
@@ -132,7 +133,7 @@ def counts(c):
         parts.append(f"{n_pra} براكتس")
     if n_tut:
         parts.append(f"{n_tut} توتوريال")
-    if n_cards and not n_lec:
+    if n_cards and (not n_lec or c.get("count_cards_with_lectures")):
         parts.append(f"{n_cards} كارت")
     return " · ".join(parts) or "قريب"
 
@@ -201,7 +202,7 @@ for c in data["courses"]:
     sub_bits = " · ".join([x for x in [html.escape(c.get("ar") or "")] + bits if x])
     if c.get("count_cards"):
         total = sum(len(c.get(k) or []) for k in
-                    ("revision", "part1", "qbank", "practice", "sections", "tutorials", "lectures"))
+                    ("revision", "part1", "qbank", "practice", "sections", "tutorials"))
         if total:
             sub_bits = " · ".join([x for x in [sub_bits, f"{total} كارت"] if x])
     body = (f"<a class=\"back\" href=\"{back}\">← {back_label}</a>\n"
