@@ -478,6 +478,15 @@
           "dur": "24:41",
           "thumb": "thumbs/radiation-physics-lecture-06.jpg",
           "desc": "المحاضرة دي مخصصة للـ Filtration: بتبدأ بمراجعة سريعة للـ primary X-ray beam وللـ absorbers اللي بيقللوا شدته — الـ inherent filtration المبنية في الأنبوبة (الـ glass envelope والـ oil والـ tube housing) والـ added filtration من الألواح المعدنية اللي بتتحط جوه الحاوية — والـ beam hardening وتأثيره على الـ spectrum. وبعدها الـ linear attenuation coefficient وقانون الـ exponential attenuation وعوامله (μ و μ/ρ و Z و E والـ physical density)، وحدود القانون والـ effective attenuation coefficient، والـ Half Value Layer (HVL) وإزاي بتوصف جودة الشعاع، وإزاي الـ filter thickness بيتحدد على أساس الـ inherent filtration والـ regulatory total filtration والـ kVp (فوق 70 kVp محتاج ٢.٥ مم Al والـ mammography ٠.٥ مم Al)، وإيه اللي بيحصل لما الـ filtration تزيد أكتر من اللازم (الفوتونات منخفضة الطاقة بتقل والـ mean energy بتعلى لكن الـ exposure time بيطول والـ mAs بتضيع)، والفرق بين الـ unfiltered والـ filtered spectrum عند 90 kVp، وفي الآخر الـ Compensating Filters وأنواعها (wedge و trough و bowing) والـ Ferlic collimator-mounted filters والـ contact bow-tie filter، ووظيفتها إنها توحّد الـ optical density على مناطق الجسم اللي سماكتها مختلفة بدل ما جزء يطلع overexposed وجزء underexposed."
+        },
+        {
+          "n": 8,
+          "lec": 7,
+          "title": "المحاضرة ٧: الـ Scatter Control — الـ Beam Restrictors والـ Collimators",
+          "file": "videos/radiation-physics/lecture-07.mp4",
+          "dur": "29:16",
+          "thumb": "thumbs/radiation-physics-lecture-07.jpg",
+          "desc": "المحاضرة دي عن التحكم في الـ scatter عن طريق تحديد حجم المجال: ليه الـ beam restrictors مهمة (تحديد الـ field of view وتقليل الجرعة على الأنسجة اللي مش محتاجة وتقليل الـ scatter اللي بيوصل للـ image receptor فبيحسّن الـ contrast وجودة الصورة)، وأنواعها التلاتة: الـ Aperture Diaphragms و الـ Cones and Cylinders والـ Collimators، مع مقارنة بين الـ fixed shutters (aperture diaphragms) والـ adjustable shutters (collimators) من حيث المكان وطريقة العمل وإمكانية التعديل، ومميزات وعيوب كل نوع، وبعدها الـ Collimator بالتفصيل: الـ light beam diaphragm والـ light source والمـ mirror اللي بيقف على 45° عشان يحاذي الـ light field مع الـ radiation field، وفكرة الـ PBL (positive beam limitation) في الـ automatic collimator وإن الـ X-ray field ما يزيدش عن مساحة الـ image receptor مع tolerance حوالي 2% من الـ SID، وإزاي بنتأكد من المحاذاة عملياً (اختبار الـ mirror alignment واختبار الـ light field/radiation field congruence بالـ radiopaque markers على الحواف ومسافة 100 سم)، وإزاي الـ collimation بتغيّر الـ exposure factors: بنزوّد الـ mAs مش الـ kVp عشان نعوّض الفوتونات اللي اتشالت وما نزودش الـ scatter."
         }
       ]
     },
