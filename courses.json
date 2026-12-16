@@ -391,6 +391,14 @@
           "desc": "المحاضرة السابعة: مفصل الكاحل — أجزاء عظام الساق (medial malleolus و lateral malleolus والـ articular facets والـ fibular notch والـ malleolar fossa)، وعظام القدم (talus و calcaneus والـ cuboid والـ navicular والـ cuneiforms والـ metatarsals والـ phalanges)، ومفصل الكاحل بين الـ tibia والـ fibula والـ talus، وشكله في الـ AP والـ lateral view مع تسمية كل عظمة."
         },
         {
+          "n": 8,
+          "title": "المحاضرة ٨: العمود الفقري",
+          "file": "videos/anatomy/lecture-08.mp4",
+          "dur": "15:12",
+          "thumb": "thumbs/anatomy-lecture-08.jpg",
+          "desc": "بيمشي على الـ vertebral column: تقسيمه لخمس مناطق (7 cervical و 12 thoracic و 5 lumbar و 5 sacral و 4 coccygeal) وعدد فقرات كل منطقة ووظيفتها، وتشريح الـ typical vertebra (الـ body والـ vertebral arch والـ vertebral foramen والـ processes: spinous و transverse و articular)، والـ cervical vertebrae وخصوصية C1 و C2، وبعدها الـ radiographic appearance: الـ AP/PA view والـ lateral view وإزاي بيظهروا في الأشعة — الـ articular facets والـ intervertebral discs والـ spinous processes والـ transverse processes والـ pedicles والـ vertebral bodies، والـ thoracic spine والـ lumbar spine في الـ AP والـ lateral views، مع صور أشعة للفقرات العنقية والصدرية والقطنية."
+        },
+        {
           "n": 9,
           "title": "المحاضرة ٩: الجمجمة والفك السفلي",
           "file": "videos/anatomy/lecture-09.mp4",
@@ -399,9 +407,7 @@
           "desc": "المحاضرة التاسعة: الجمجمة والفك السفلي — عظام الجمجمة الـ 22 (21 عظمة ثابتة + mandible)، والـ sutures اللي بتربطهم كـ fibrous joints، والـ neurocranium و viscerocranium والـ calvaria، والـ normae الخمسة (verticalis و frontalis و lateralis و occipitalis و basalis) والـ coronal و sagittal و lambdoid sutures، وعظام الوجه والـ orbit والـ nasal bones والـ vomer والـ maxilla، وشكل الجمجمة في الـ AP view والخطوط اللي بتتشاف في الفيلم (sagittal suture و crista galli و cribriform plate و petrous ridge و maxillary sinus و nasal septum و base of skull)."
         }
       ],
-      "pending": [
-        8
-      ]
+      "pending": []
     },
     {
       "slug": "radiation-physics",
