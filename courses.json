@@ -1105,6 +1105,14 @@
       ],
       "sections": [
         {
+          "n": 0,
+          "title": "سكشن ٠: مقدمة — المصطلحات التشريحية ووضعيات الجسم وتقييم الصورة",
+          "file": "videos/basic-radiation-technique/section-00.mp4",
+          "dur": "16:56",
+          "thumb": "thumbs/basic-radiation-technique-section-00.jpg",
+          "desc": "سكشن ٠ (مقدمة): المصطلحات التشريحية (anatomical terminology) زي الـ anterior و posterior و medial و lateral، ومصطلحات الوضعية (positioning terminology): الـ extension والـ flexion والـ abduction والـ adduction والـ rotation والـ supination والـ pronation، ووضعيات الجسم المختلفة، وبعدها الـ aftercare وتقييم جودة الصورة (assessment of image quality): تحديد هوية المريض والمنطقة المطلوبة والـ markers والـ projection الصحيحة والـ exposure المناسب والـ resolution والـ collimation والـ artifacts وإمتى نحتاج إعادة التصوير، وبيختم على معاملات التعريض في جهاز الأشعة (exposure parameters): الـ kVp والـ mAs وزمن التعريض."
+        },
+        {
           "n": 1,
           "title": "سكشن ١: مفصل الكتف — الوضعيات (Shoulder Joint)",
           "file": "videos/basic-radiation-technique/section-01.mp4",
@@ -1113,12 +1121,12 @@
           "desc": "سكشن ١ عن مفصل الكتف (shoulder joint): عظام ومفاصل الحزام الصدري (shoulder girdle) — الـ clavicle والـ scapula والـ acromion والـ coracoid process والـ glenoid cavity، ومفاصل الـ acromioclavicular والـ sternoclavicular والـ glenohumeral، وبعدها الوضعيات (projections) بالـ centering والـ image characteristics بتاعة كل واحدة: الـ shoulder girdle AP والـ shoulder joint AP، والـ supero-inferior (axial) والـ lateral oblique (Y view) للـ scapula، والـ clavicle PA والـ infero-superior، والـ acromioclavicular joint AP، وبيختم إن الـ respiration تكون ممسوكة (arrested) في تصوير الـ clavicle عشان نقلل حركة المريض."
         },
         {
-          "n": 0,
-          "title": "سكشن ٠: مقدمة — المصطلحات التشريحية ووضعيات الجسم وتقييم الصورة",
-          "file": "videos/basic-radiation-technique/section-00.mp4",
-          "dur": "16:56",
-          "thumb": "thumbs/basic-radiation-technique-section-00.jpg",
-          "desc": "سكشن ٠ (مقدمة): المصطلحات التشريحية (anatomical terminology) زي الـ anterior و posterior و medial و lateral، ومصطلحات الوضعية (positioning terminology): الـ extension والـ flexion والـ abduction والـ adduction والـ rotation والـ supination والـ pronation، ووضعيات الجسم المختلفة، وبعدها الـ aftercare وتقييم جودة الصورة (assessment of image quality): تحديد هوية المريض والمنطقة المطلوبة والـ markers والـ projection الصحيحة والـ exposure المناسب والـ resolution والـ collimation والـ artifacts وإمتى نحتاج إعادة التصوير، وبيختم على معاملات التعريض في جهاز الأشعة (exposure parameters): الـ kVp والـ mAs وزمن التعريض."
+          "n": 2,
+          "title": "سكشن ٢: العضد والكوع والساعد والرسغ — الوضعيات",
+          "file": "videos/basic-radiation-technique/section-02.mp4",
+          "dur": "18:26",
+          "thumb": "thumbs/basic-radiation-technique-section-02.jpg",
+          "desc": "سكشن ٢ عن العضد والكوع والساعد والرسغ (humerus, elbow, forearm, wrist): الوضعيات بالـ centering والـ image characteristics بتاعة كل واحدة — الـ humerus AP والـ humerus lateral، والـ elbow AP، والـ elbow axial (AP for trauma) بطريقة Coyle، والـ elbow lateral، والـ forearm AP والـ forearm lateral، والـ wrist AP، وبعدها صور وضعية المريض (patient positioning) على الترابيزة لكل وضعية، وآخر جزء تشريح عظام الرسغ (carpals) على الفيلم ومراجعة سريعة."
         }
       ],
       "sections_note": ""
