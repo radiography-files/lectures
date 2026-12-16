@@ -469,6 +469,15 @@
           "dur": "23:42",
           "thumb": "thumbs/radiation-physics-lecture-05.jpg",
           "desc": "بيكمّل مكونات جهاز الأشعة: الـ High-Voltage Cables بطبقاتها — الـ conductor والـ non-metallic (semi-conducting) shields اللي بتشتغل كـ screens لمنع الـ stress concentrations (الـ inner layer على الـ conductor strands والـ outer layer على الـ insulation)، والـ high-voltage insulation (dielectric) زي الـ EPR، والـ metallic shield (braided أو foil) ووظايفه في الـ containment والـ grounding والـ noise، وبعدها الـ tube housing ودوره، وأخيراً الـ Filtration: الـ inherent filtration المبنية جوه الأنبوبة وحاويتها (الـ glass أو metal envelope والـ beryllium window والـ oil والـ glass) والهدف منها تصلّب الشعاع (beam hardening) وإزالة الـ low-energy photons اللي بتزود جرعة المريض من غير فايدة، والـ aluminium equivalent والـ added filtration والـ total filtration المطلوبة حسب الـ kVp (٠.٥ مم Al تحت ٥٠ kVp و ١.٥ مم من ٥٠ لـ ٧٠ و ٢.٥ مم فوق ٧٠) مع مثال محلول."
+        },
+        {
+          "n": 7,
+          "lec": 6,
+          "title": "المحاضرة ٦: الـ Filters والـ Collimators",
+          "file": "videos/radiation-physics/lecture-06.mp4",
+          "dur": "24:41",
+          "thumb": "thumbs/radiation-physics-lecture-06.jpg",
+          "desc": "المحاضرة دي مخصصة للـ Filtration: بتبدأ بمراجعة سريعة للـ primary X-ray beam وللـ absorbers اللي بيقللوا شدته — الـ inherent filtration المبنية في الأنبوبة (الـ glass envelope والـ oil والـ tube housing) والـ added filtration من الألواح المعدنية اللي بتتحط جوه الحاوية — والـ beam hardening وتأثيره على الـ spectrum. وبعدها الـ linear attenuation coefficient وقانون الـ exponential attenuation وعوامله (μ و μ/ρ و Z و E والـ physical density)، وحدود القانون والـ effective attenuation coefficient، والـ Half Value Layer (HVL) وإزاي بتوصف جودة الشعاع، وإزاي الـ filter thickness بيتحدد على أساس الـ inherent filtration والـ regulatory total filtration والـ kVp (فوق 70 kVp محتاج ٢.٥ مم Al والـ mammography ٠.٥ مم Al)، وإيه اللي بيحصل لما الـ filtration تزيد أكتر من اللازم (الفوتونات منخفضة الطاقة بتقل والـ mean energy بتعلى لكن الـ exposure time بيطول والـ mAs بتضيع)، والفرق بين الـ unfiltered والـ filtered spectrum عند 90 kVp، وفي الآخر الـ Compensating Filters وأنواعها (wedge و trough و bowing) والـ Ferlic collimator-mounted filters والـ contact bow-tie filter، ووظيفتها إنها توحّد الـ optical density على مناطق الجسم اللي سماكتها مختلفة بدل ما جزء يطلع overexposed وجزء underexposed."
         }
       ]
     },
