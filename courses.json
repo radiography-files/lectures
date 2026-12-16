@@ -1355,7 +1355,26 @@
       "year": "current",
       "repo": "lectures",
       "sections_note": "",
-      "lectures": [],
+      "lectures": [
+        {
+          "n": 1,
+          "lec": 1,
+          "title": "الجزء الأول: أساسيات الإشعاع وإنتاج الأشعة وأنواع التصوير",
+          "file": "videos/dark-room/lecture-01-part-1.mp4",
+          "dur": "27:26",
+          "thumb": "thumbs/dark-room-lecture-01-part-1.jpg",
+          "desc": "الجزء الأول من المحاضرة الأولى عن أساسيات الإشعاع: تعريف الـ electromagnetic radiation (موجة بتنتقل في الفراغ بسرعة الضوء) والـ ionizing radiation اللي بيفصل الإلكترونات عن الذرات، وطرق إنتاج الـ X-rays (إلكترونات متسارعة على target معدني داخل tube مفرغ)، والـ X-ray tube ومكوناته، وأنواع التصوير (plain radiography و fluoroscopy و CT و mammography) ومقارنة بينهم، وتطور الـ radiographic processing من الـ manual للـ automatic للـ digital، ومكونات الـ automatic processor والـ chemicals، والـ silver halide crystals والـ latent image وطبقات الفيلم."
+        },
+        {
+          "n": 2,
+          "lec": 1,
+          "title": "الجزء الثاني: تفاعل الأشعة مع الفيلم والغرفة المظلمة والتحميض",
+          "file": "videos/dark-room/lecture-01-part-2.mp4",
+          "dur": "32:05",
+          "thumb": "thumbs/dark-room-lecture-01-part-2.jpg",
+          "desc": "الجزء الثاني عن تفاعل الـ X-rays مع الـ radiographic film وإزاي الـ processing بيحوّل الصورة المخفية لصورة مرئية، وتصنيف مناطق الصورة (radiolucent و radiopaque)، وتعريف الـ X-ray darkroom ومواصفاته (light-tight و safelight بالـ red filter والتهوية ودرجة الحرارة)، ووظايفه وتصميمه والمعدات الأساسية فيه، وخطوات الـ manual film processing، وبعدها الـ fixing و washing و drying، والـ darkroom quality control، وتخزين الأفلام وحمايتها، وملخص سريع."
+        }
+      ],
       "sections": [
         {
           "n": 1,
