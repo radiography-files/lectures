@@ -99,6 +99,15 @@ def course_lec_count(c):
     return max(lecture_count(c.get("lectures")), int(c.get("lec_total") or 0))
 
 
+def lec_text(c, n):
+    """The lecture part of a count, honouring a course's own unit (e.g. ١١ فيديو)."""
+    unit = c.get("unit", "محاضرة")
+    text = f"{n} {unit}"
+    if c.get("arabic_digits"):
+        text = "".join("٠١٢٣٤٥٦٧٨٩"[int(ch)] if ch.isdigit() else ch for ch in text)
+    return text
+
+
 def counts(c):
     n_lec = course_lec_count(c)
     n_sec = len(c.get("sections") or [])
@@ -107,9 +116,9 @@ def counts(c):
     n_pend = len(c.get("pending") or [])
     parts = []
     if n_pend:
-        parts.append(f"{n_lec} من {n_lec + n_pend} محاضرة")
+        parts.append(f"{lec_text(c, n_lec)} من {lec_text(c, n_lec + n_pend)}")
     elif n_lec:
-        parts.append(f"{n_lec} محاضرة")
+        parts.append(lec_text(c, n_lec))
     if n_sec:
         parts.append(f"{n_sec} سكشن")
     if n_pra:
@@ -171,7 +180,7 @@ for c in data["courses"]:
     n_tut = len(c.get("tutorials") or [])
     bits = []
     if n_lec:
-        bits.append(f"{n_lec} محاضرة")
+        bits.append(lec_text(c, n_lec))
     if n_sec:
         bits.append(f"{n_sec} سكشن")
     if n_pra:

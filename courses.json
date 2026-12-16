@@ -1221,7 +1221,9 @@
           "thumb": "thumbs/scientific-research-11-study-designs.jpg",
           "desc": "الفيديو الأخير عن تصميمات الدراسة في البحث الطبي (study designs): الأنواع المختلفة وإمتى نستخدم كل نوع وإيه مزايا وعيوب كل تصميم."
         }
-      ]
+      ],
+      "unit": "فيديو",
+      "arabic_digits": true
     }
   ]
 }
