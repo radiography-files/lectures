@@ -611,6 +611,24 @@
           "dur": "11:15",
           "thumb": "thumbs/physics-week-02-part-2.jpg",
           "desc": "الجزء الثاني: تكملة الـ Conversion of Units بمثال تحويل سرعة عربية من m/s لـ miles/h و km/h، و quiz على تحويل المسافات، وتطبيق في الصحة: الـ Body Mass Index (BMI = mass/height²) وحسابه بالـ kg و m وبعدها بالـ pounds و inches، ومثال محلول (٨٥ kg و ١.٧٢ m → ٢٨.٧ kg/m² overweight)، وبعدها الـ Dimensional Analysis: رموز الـ dimensions [M] و [L] و [T]، وأبعاد الـ area والـ velocity والـ acceleration، وجدول الأبعاد للـ force والـ pressure والـ energy والـ power والـ coefficient of viscosity، ومثال على استنتاج قانون المسافة a^n t^m بالـ dimensional analysis، وأسئلة على المحاضرة."
+        },
+        {
+          "n": 5,
+          "lec": 3,
+          "title": "الحرارة ودرجة الحرارة: التعريف والمقاييس والانتقال — Physics الأسبوع الثالث (OFRPY102) — الجزء الأول",
+          "file": "videos/physics/week-03-part-1.mp4",
+          "dur": "12:11",
+          "thumb": "thumbs/physics-week-03-part-1.jpg",
+          "desc": "الجزء الأول: الـ Heat & Temperature — الـ Lecture Outline (temperature و thermometers و scales و heat transfer)، وأنواع الترمومترات (digital و forehead و mercury)، والأساس الفيزيائي للترمومتر (تغير منتظم مع الحرارة)، ومقاييس الحرارة والتحويل بينها (Celsius و Kelvin و Fahrenheit بالقوانين F = 9/5 C + 32 و C = 5/9 (F − 32))، ومثال محلول على التحويل من Fahrenheit لـ Celsius و Kelvin، وبعدها الفرق بين الـ temperature والـ heat: إن الـ heat طاقة بتنتقل بسبب فرق الحرارة مش محتوى الجسم، ووحدات الحرارة (الـ calorie والـ Btu والـ mechanical equivalent of heat 1 cal = 4.1868 J)."
+        },
+        {
+          "n": 6,
+          "lec": 3,
+          "title": "الحرارة ودرجة الحرارة: السعة الحرارية والانتقال وتغيرات الطور — Physics الأسبوع الثالث (OFRPY102) — الجزء الثاني",
+          "file": "videos/physics/week-03-part-2.mp4",
+          "dur": "12:19",
+          "thumb": "thumbs/physics-week-03-part-2.jpg",
+          "desc": "الجزء الثاني: الـ Heat Capacity (C = Q/ΔT) والـ Specific Heat (c = Q/mΔT) والـ Molar Specific Heat والفرق بين الـ heat capacity والـ specific heat، ومثال محلول على حساب ارتفاع حرارة جسم لاعب (٨.٠ × ١٠⁵ J → ΔT = ١.٥ °C)، وطرق انتقال الحرارة الثلاثة (conduction و convection و radiation)، وتغيرات الطور (melting و evaporation و sublimation و condensation و freezing) والـ Latent Heat of fusion والـ vaporization، ومثال محلول على إذابة التلج في كوب لمونيدا وحساب كتلة التلج اللي ساحت، وأسئلة على المحاضرة (الفرق بين temperature و temperature degree، ودرجة الحرارة اللي عندها القراءة بالـ Celsius تساوي الـ Fahrenheit وهي −٤٠)."
         }
       ]
     }
