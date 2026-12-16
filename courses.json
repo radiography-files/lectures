@@ -407,7 +407,18 @@
           "desc": "المحاضرة التاسعة: الجمجمة والفك السفلي — عظام الجمجمة الـ 22 (21 عظمة ثابتة + mandible)، والـ sutures اللي بتربطهم كـ fibrous joints، والـ neurocranium و viscerocranium والـ calvaria، والـ normae الخمسة (verticalis و frontalis و lateralis و occipitalis و basalis) والـ coronal و sagittal و lambdoid sutures، وعظام الوجه والـ orbit والـ nasal bones والـ vomer والـ maxilla، وشكل الجمجمة في الـ AP view والخطوط اللي بتتشاف في الفيلم (sagittal suture و crista galli و cribriform plate و petrous ridge و maxillary sinus و nasal septum و base of skull)."
         }
       ],
-      "pending": []
+      "pending": [],
+      "sections_note": "",
+      "sections": [
+        {
+          "n": 1,
+          "title": "سكشن ١: المصطلحات الأشعة العامة (General Radiological Terms)",
+          "file": "videos/anatomy/section-01.mp4",
+          "dur": "7:09",
+          "thumb": "thumbs/anatomy-section-01.jpg",
+          "desc": "سكشن ١ (Radiological Anatomy 1) عن المصطلحات الأشعة العامة: الفرق بين الـ radiopaque (امتصاص أعلى وبيبان أبيض زي الـ cortical bone) والـ radiolucent (امتصاص أقل وبيبان غامق زي الهوا)، والمصطلحات العامة لعظام الجسم (general bony terminology) — البروزات (elevations) زي process و spine و tubercle و tuberosity و trochanter و epicondyle و crest و ridge و line و condyle، والانخفاضات (depressions) زي fossa و notch و groove و sulcus و foramen و canal و meatus، وبيختم بحيل حفظ سريعة (memory tricks) للتفريق بينهم."
+        }
+      ]
     },
     {
       "slug": "radiation-physics",
