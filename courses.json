@@ -3490,6 +3490,215 @@
       "revision_note": "باك العملي والمراجعة للامتحان، ٦١ كارت بالترتيب."
     },
     {
+      "slug": "electrical",
+      "name": "Electrical",
+      "ar": "الكهرباء",
+      "year": "first",
+      "repo": "lectures",
+      "lectures": [],
+      "count_cards": true,
+      "extras": [
+        {
+          "key": "part1",
+          "heading": "الجزء الأول",
+          "note": "٢٥ كارت — لسه بتتجهز",
+          "kind": "revision"
+        },
+        {
+          "key": "qbank",
+          "heading": "بنك الأسئلة",
+          "note": "٢٣ كارت من بنك أسئلة العملي، بالترتيب.",
+          "kind": "revision"
+        }
+      ],
+      "qbank": [
+        {
+          "n": 26,
+          "title": "بنك الأسئلة: البداية",
+          "desc": "أول كارت في بنك أسئلة العملي.",
+          "file": "videos/electrical/practical/prs-26.mp4",
+          "dur": "1:12",
+          "thumb": "thumbs/electrical-prs-26.jpg"
+        },
+        {
+          "n": 27,
+          "title": "بنك الأسئلة: سؤال ٨ (قيمة المقاومة)",
+          "desc": "مقاومة ألوانها بني وأسود وأحمر وذهبي.",
+          "file": "videos/electrical/practical/prs-27.mp4",
+          "dur": "1:06",
+          "thumb": "thumbs/electrical-prs-27.jpg"
+        },
+        {
+          "n": 28,
+          "title": "بنك الأسئلة: سؤال ١٧ (البادئة nano)",
+          "desc": "البادئة nano المكتوبة n معناها مضاعف قد إيه.",
+          "file": "videos/electrical/practical/prs-28.mp4",
+          "dur": "1:05",
+          "thumb": "thumbs/electrical-prs-28.jpg"
+        },
+        {
+          "n": 29,
+          "title": "بنك الأسئلة: سؤال ٢٥ (مقاومتين على التوازي)",
+          "desc": "560 أوم على التوازي مع 330 أوم.",
+          "file": "videos/electrical/practical/prs-29.mp4",
+          "dur": "1:04",
+          "thumb": "thumbs/electrical-prs-29.jpg"
+        },
+        {
+          "n": 30,
+          "title": "بنك الأسئلة: سؤال ٣٥ (أربع مقاومات على التوالي)",
+          "desc": "أربع مقاومات 1 كيلو أوم على التوالي.",
+          "file": "videos/electrical/practical/prs-30.mp4",
+          "dur": "1:07",
+          "thumb": "thumbs/electrical-prs-30.jpg"
+        },
+        {
+          "n": 31,
+          "title": "بنك الأسئلة: سؤال ٤٤ (الفرق في الجهد)",
+          "desc": "تيار 18.2 مللي أمبير في مقاومة 220 أوم.",
+          "file": "videos/electrical/practical/prs-31.mp4",
+          "dur": "1:15",
+          "thumb": "thumbs/electrical-prs-31.jpg"
+        },
+        {
+          "n": 32,
+          "title": "بنك الأسئلة: سؤال ٥٣ (المقاومة من الميل)",
+          "desc": "المقاومة من ميل خط التيار ضد الجهد.",
+          "file": "videos/electrical/practical/prs-32.mp4",
+          "dur": "1:05",
+          "thumb": "thumbs/electrical-prs-32.jpg"
+        },
+        {
+          "n": 33,
+          "title": "بنك الأسئلة: سؤال ٦١ (كيرشوف)",
+          "desc": "4.08 فولت + 3.84 فولت في معمل كيرشوف.",
+          "file": "videos/electrical/practical/prs-33.mp4",
+          "dur": "1:07",
+          "thumb": "thumbs/electrical-prs-33.jpg"
+        },
+        {
+          "n": 34,
+          "title": "بنك الأسئلة: سؤال ٦٩ (ثابت الزمن RC)",
+          "desc": "ثابت الزمن لمقاومة 100 كيلو ومكثف 100 ميكرو.",
+          "file": "videos/electrical/practical/prs-34.mp4",
+          "dur": "1:07",
+          "thumb": "thumbs/electrical-prs-34.jpg"
+        },
+        {
+          "n": 35,
+          "title": "بنك الأسئلة: سؤال ٧٩ (وحدة R×C)",
+          "desc": "وحدة حاصل ضرب المقاومة في السعة.",
+          "file": "videos/electrical/practical/prs-35.mp4",
+          "dur": "1:10",
+          "thumb": "thumbs/electrical-prs-35.jpg"
+        },
+        {
+          "n": 36,
+          "title": "بنك الأسئلة: سؤال ٨٩ (القيمة العظمى)",
+          "desc": "مصدر 220 فولت RMS وقيمته العظمى.",
+          "file": "videos/electrical/practical/prs-36.mp4",
+          "dur": "1:05",
+          "thumb": "thumbs/electrical-prs-36.jpg"
+        },
+        {
+          "n": 37,
+          "title": "بنك الأسئلة: سؤال ٩٩ (مكثفات على التوالي)",
+          "desc": "مكثفين 100 و 220 ميكرو على التوالي.",
+          "file": "videos/electrical/practical/prs-37.mp4",
+          "dur": "1:12",
+          "thumb": "thumbs/electrical-prs-37.jpg"
+        },
+        {
+          "n": 38,
+          "title": "بنك الأسئلة: سؤال ١٠٨ (مكثفين ١٠٠)",
+          "desc": "مكثفين 100 ميكرو على التوالي.",
+          "file": "videos/electrical/practical/prs-38.mp4",
+          "dur": "1:09",
+          "thumb": "thumbs/electrical-prs-38.jpg"
+        },
+        {
+          "n": 39,
+          "title": "بنك الأسئلة: سؤال ١١٨ (السرعة الزاوية)",
+          "desc": "السرعة الزاوية لمصدر 60 هرتز.",
+          "file": "videos/electrical/practical/prs-39.mp4",
+          "dur": "1:08",
+          "thumb": "thumbs/electrical-prs-39.jpg"
+        },
+        {
+          "n": 40,
+          "title": "بنك الأسئلة: سؤال ١٢٧ (الـ phasor)",
+          "desc": "الـ phasor كخط دوار بيمثل كمية جيبية.",
+          "file": "videos/electrical/practical/prs-40.mp4",
+          "dur": "1:13",
+          "thumb": "thumbs/electrical-prs-40.jpg"
+        },
+        {
+          "n": 41,
+          "title": "بنك الأسئلة: سؤال ١٣٥ (قيمة الموجة)",
+          "desc": "موجة جيبية أقصى قيمة ليها 20 فولت عند 135 درجة.",
+          "file": "videos/electrical/practical/prs-41.mp4",
+          "dur": "1:13",
+          "thumb": "thumbs/electrical-prs-41.jpg"
+        },
+        {
+          "n": 42,
+          "title": "بنك الأسئلة: سؤال ١٤٣ (مقسم التيار)",
+          "desc": "التيار في فرع 8 أوم في مقسم.",
+          "file": "videos/electrical/practical/prs-42.mp4",
+          "dur": "1:07",
+          "thumb": "thumbs/electrical-prs-42.jpg"
+        },
+        {
+          "n": 43,
+          "title": "بنك الأسئلة: سؤال ١٥٢ (القدرة)",
+          "desc": "تيار 18.5 مللي أمبير عند 7.89 فولت.",
+          "file": "videos/electrical/practical/prs-43.mp4",
+          "dur": "1:10",
+          "thumb": "thumbs/electrical-prs-43.jpg"
+        },
+        {
+          "n": 44,
+          "title": "بنك الأسئلة: سؤال ١٦٢ (الطاقة)",
+          "desc": "عنصر 60 وات شغال دقيقتين.",
+          "file": "videos/electrical/practical/prs-44.mp4",
+          "dur": "0:58",
+          "thumb": "thumbs/electrical-prs-44.jpg"
+        },
+        {
+          "n": 45,
+          "title": "أسئلة مختلطة",
+          "desc": "أسئلة على شكل الامتحان.",
+          "file": "videos/electrical/practical/prs-45.mp4",
+          "dur": "1:21",
+          "thumb": "thumbs/electrical-prs-45.jpg"
+        },
+        {
+          "n": 46,
+          "title": "بنك الأسئلة: سؤال ١٧٧ (مكثفات على التوالي)",
+          "desc": "100 و 220 ميكرو على التوالي.",
+          "file": "videos/electrical/practical/prs-46.mp4",
+          "dur": "1:22",
+          "thumb": "thumbs/electrical-prs-46.jpg"
+        },
+        {
+          "n": 47,
+          "title": "بنك الأسئلة: سؤال ١٨٦ (المحول)",
+          "desc": "ملف ثانوي 110 فولت RMS وقيمته العظمى.",
+          "file": "videos/electrical/practical/prs-47.mp4",
+          "dur": "1:21",
+          "thumb": "thumbs/electrical-prs-47.jpg"
+        },
+        {
+          "n": 48,
+          "title": "بنك الأسئلة: سؤال ١٩٥ (الأميتر)",
+          "desc": "إزاي الأميتر بيتوصل لقياس تيار فرع.",
+          "file": "videos/electrical/practical/prs-48.mp4",
+          "dur": "0:46",
+          "thumb": "thumbs/electrical-prs-48.jpg"
+        }
+      ]
+    },
+    {
       "slug": "basic-radiation-technique",
       "name": "Basic Radiation Technique",
       "ar": "تقنيات الأشعة الأساسية",

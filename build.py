@@ -196,6 +196,11 @@ for c in data["courses"]:
     back = "first-year.html" if c.get("year") == "first" else "second-year.html"
     back_label = "السنة الأولى" if c.get("year") == "first" else "مواد سنتك"
     sub_bits = " · ".join([x for x in [html.escape(c.get("ar") or "")] + bits if x])
+    if c.get("count_cards"):
+        total = sum(len(c.get(k) or []) for k in
+                    ("revision", "part1", "qbank", "practice", "sections", "tutorials", "lectures"))
+        if total:
+            sub_bits = " · ".join([x for x in [sub_bits, f"{total} كارت"] if x])
     body = (f"<a class=\"back\" href=\"{back}\">← {back_label}</a>\n"
             f"<h1>{html.escape(c['name'])}</h1>\n"
             f"<p class=\"sub\">{sub_bits}</p>\n")
@@ -225,7 +230,7 @@ for c in data["courses"]:
                 rows.append(f"<li class=\"gap\">محاضرة {n} — قريباً</li>")
     if rows:
         body += "<h2 class=\"group\">المحاضرات</h2>\n<ol class=\"lectures\">" + "\n".join(rows) + "</ol>\n"
-    elif not (c.get("tutorials") or c.get("sections") or c.get("practice")):
+    elif not (c.get("tutorials") or c.get("sections") or c.get("practice") or c.get("revision") or c.get("extras")):
         body += ("<h2 class=\"group\">المحاضرات</h2>\n<ol class=\"lectures\">"
                  f"<li class=\"gap\">{EMPTY}</li></ol>\n")
     body += group_html(c, "tutorials", "التوتوريالز", "", "tutorial")
@@ -238,6 +243,9 @@ for c in data["courses"]:
                        "practice")
     body += group_html(c, "revision", c.get("revision_heading", "العملي / المراجعة"),
                        c.get("revision_note", ""), "revision")
+    for extra in (c.get("extras") or []):
+        body += group_html(c, extra["key"], extra["heading"], extra.get("note", ""),
+                           extra.get("kind", "revision"))
     body += "<footer>Designed by Omar Khaled · @aimo011</footer>"
     (out / f"{c['slug']}.html").write_text(page(c["name"], body), encoding="utf-8")
 
