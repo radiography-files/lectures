@@ -1418,6 +1418,24 @@
           "dur": "22:33",
           "thumb": "thumbs/dark-room-lecture-05.jpg",
           "desc": "المحاضرة الخامسة عن الـ automatic processing: تعريفه كطريقة معالجة بمعدات بتتحكم في الحركة والزمن والحرارة، وخط سير الفيلم (تغذية ثم developer ثم fixer ثم washing ثم drying)، ومزاياه (الوقت بينزل من حوالي ساعة لـ ٩٠ ثانية)، ومكونات النظام، وعيوبه (تكلفة الجهاز عالية وصيانة يومية)، ووحداته بالتفصيل (transport unit و developer unit و washing unit و dryer)، والصيانة (تنظيف يومي للـ feed tray والـ crossover rollers)، وبروتوكولات التشغيل والتنظيف والتأكد من الجاهزية، وتعريف الفيلم (كتابة بيانات المريض والفحص عليه) وأرشفته وحفظه في مظروف واقي، والأفلام الخاصة (cine/heart 35mm و dental)، والـ safelight المباشر وغير المباشر وفلاتر الـ safelight ومسافة العمل، وأهم النقط."
+        },
+        {
+          "n": 8,
+          "lec": 6,
+          "title": "المحاضرة ٦: الكاسيت والشاشات المكثفة والفيلم",
+          "file": "videos/dark-room/lecture-06.mp4",
+          "dur": "23:47",
+          "thumb": "thumbs/dark-room-lecture-06.jpg",
+          "desc": "المحاضرة السادسة عن الكاسيت (cassette) والشاشات المكثفة والفيلم: تعريف الكاسيت ووظيفته كحامل للـ screen-film system أو للـ imaging plate، ومواد الكاسيت (وش بلاستيك أو كربون وظهر رصاص لمنع الـ backscatter)، ومكوناته (شاشة أمامية وشاشة خلفية و lead blocker)، ووظيفة الشاشات المكثفة (بتضاعف تأثير الفوتون وتطلع ضوء أكتر فبتقلل الـ mAs وجرعة المريض)، وطبقات الشاشة والـ phosphor، والـ rare earth elements وإنها أسرع وكفاءتها في امتصاص الأشعة أعلى، والـ spectral matching بين لون ضوء الشاشة وحساسية الفيلم، ومقاسات الكاسيت، وتخزينها والعناية بيها، وتفريغ الكاسيت وتحميله في ضوء الـ safelight، وتعليق الفيلم وتخزين الأفلام بعد التحميض، وطبقات فيلم الأشعة (base و substratum و emulsion)، وأنواع الفيلم (screen-type و direct exposure و non-screen)، والمقاسات الشائعة، وظروف تخزين الفيلم غير المعرّض (١٣ درجة ورطوبة ٥٠٪)، وملخص سريع."
+        },
+        {
+          "n": 9,
+          "lec": 7,
+          "title": "المحاضرة ٧: التصوير الرقمي (Digital Radiography) — CR و DR",
+          "file": "videos/dark-room/lecture-07.mp4",
+          "dur": "25:29",
+          "thumb": "thumbs/dark-room-lecture-07.jpg",
+          "desc": "المحاضرة السابعة عن التصوير الرقمي (digital radiography): تعريفه كصورة رقمية بتظهر على الشاشة على طول، وأنواعه (CR بالـ photostimulable phosphor plates جوه كاسيت، و DR بالـ flat panel detectors)، والفرق بين نظام الـ CR والـ DR، والـ phosphor-plate radiography، وإزاي الـ PSP plate بتتقري وتتحوّل لصورة رقمية في الـ scanner، ومزايا الـ CR وتكلفته، ومراحل الـ image acquisition والـ display، ومزايا DR على الفيلم التقليدي، والـ detectors والـ flat-panel detectors، وطريقتين التحويل (indirect و direct)، والـ direct FPD بالـ amorphous selenium والـ electron-hole pairs، ومكونات الـ FPD، والـ indirect FPD بالـ scintillator والـ a-Si، والـ thin film transistors (TFT)، وسرعة ظهور الصورة، و CMOS و CCD، والـ line-scan detector والـ laser diode، والـ direct digital radiography (DDR)، ومقارنة تكوين الشحنة وقراءتها بين النوعين."
         }
       ],
       "sections": [
