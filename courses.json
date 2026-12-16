@@ -1121,8 +1121,7 @@
           "desc": "سكشن ٠ (مقدمة): المصطلحات التشريحية (anatomical terminology) زي الـ anterior و posterior و medial و lateral، ومصطلحات الوضعية (positioning terminology): الـ extension والـ flexion والـ abduction والـ adduction والـ rotation والـ supination والـ pronation، ووضعيات الجسم المختلفة، وبعدها الـ aftercare وتقييم جودة الصورة (assessment of image quality): تحديد هوية المريض والمنطقة المطلوبة والـ markers والـ projection الصحيحة والـ exposure المناسب والـ resolution والـ collimation والـ artifacts وإمتى نحتاج إعادة التصوير، وبيختم على معاملات التعريض في جهاز الأشعة (exposure parameters): الـ kVp والـ mAs وزمن التعريض."
         }
       ],
-      "sections_note": "",
-      "sections_order": "desc"
+      "sections_note": ""
     },
     {
       "slug": "scientific-research",
