@@ -30,6 +30,7 @@ h2.group:first-of-type{border-top:0;padding-top:0}
 .meta{color:#8fa1c2;font-size:.82rem;margin-top:2px;line-height:1.9}
 .desc{color:#a9b8d4;font-size:.88rem;margin:0 0 12px}
 video{width:100%;max-width:420px;margin:0 auto;border-radius:12px;background:#000;display:block}
+video.land{max-width:100%}
 .tag{display:inline-block;margin-right:6px;background:#2a2413;border:1px solid #4d4220;color:#f0d98a;border-radius:999px;padding:1px 8px;font-size:.75rem}
 .dl{display:inline-block;margin-top:10px;color:#8fd9cb;font-size:.85rem;text-decoration:none;border-bottom:1px solid #24544c;padding-bottom:1px}
 .gap{background:transparent;border:1px dashed #2a3a58;border-radius:14px;padding:14px;color:#7d8fb0;font-size:.88rem;text-align:center}
@@ -51,6 +52,7 @@ def page(title, body, refresh=None):
 
 def item_html(course, item, kind, badge=None):
     url = RAW % course.get("repo", "lectures") + item["file"]
+    land = " class=\"land\"" if item.get("land") else ""
     desc = f"<p class=\"desc\">{html.escape(item['desc'])}</p>" if item.get("desc") else ""
     tag = f" · <span class=\"tag\">{html.escape(item['tag'])}</span>" if item.get("tag") else ""
     note = f"<div class=\"inote\">{html.escape(item['note'])}</div>" if item.get("note") else ""
@@ -60,10 +62,10 @@ def item_html(course, item, kind, badge=None):
             "<div class=\"head\">"
             f"<span class=\"num\">{(badge if badge is not None else item['n']):02d}</span>"
             f"<div><h2 class=\"ltitle\">{html.escape(item['title'])}</h2>"
-            f"<div class=\"meta\">{label} {shown} · {html.escape(item.get('dur',''))}{tag}</div></div>"
+            f"<div class=\"meta\">{label}{'' if item.get('grp') else ' ' + str(shown)} · {html.escape(item.get('dur',''))}{tag}</div></div>"
             "</div>"
             f"{note}{desc}"
-            f"<video controls preload=\"none\" playsinline poster=\"{item['thumb']}\" src=\"{url}\"></video>"
+            f"<video{land} controls preload=\"none\" playsinline poster=\"{item['thumb']}\" src=\"{url}\"></video>"
             f"<a class=\"dl\" href=\"{url}\" download>تحميل</a>"
             "</li>")
 
@@ -71,6 +73,20 @@ def group_html(course, key, heading, note, kind):
     items = course.get(key) or []
     if not items:
         return ""
+    if kind == "section" and any("grp" in i for i in items):
+        # sections that carry a "grp" render as one heading per section, items inside it
+        titles = course.get("section_titles") or {}
+        by = {}
+        for it in items:
+            by.setdefault(it["grp"], []).append(it)
+        out = []
+        for g in sorted(by):
+            t = titles.get(str(g))
+            head = f"السكشن {g}" + (f" — {t}" if t else "")
+            out.append(f"<h2 class=\"group\">{html.escape(head)}</h2>")
+            rows = "".join(item_html(course, it, kind) for it in sorted(by[g], key=lambda i: i["n"]))
+            out.append("<ol class=\"lectures\">" + rows + "</ol>")
+        return "\n".join(out) + "\n"
     gaps = set(course.get(key + "_gaps") or [])
     by_n = {i["n"]: i for i in items}
     top = (max(by_n) + 1) if by_n else 0   # a gap right after the last item still shows
@@ -87,6 +103,13 @@ def group_html(course, key, heading, note, kind):
             rows.append(f"<li class=\"gap\">{html.escape(gtext.format(n=n))}</li>")
     note_html = f"<p class=\"groupnote\">{html.escape(note)}</p>" if note else ""
     return f"<h2 class=\"group\">{html.escape(heading)}</h2>\n{note_html}\n<ol class=\"lectures\">" + "\n".join(rows) + "</ol>\n"
+
+def sections_html(course):
+    return group_html(course, "sections", "السكاشن",
+                      course.get("sections_note",
+                                  "مفيش سكشن ٣ في ملفات الدكتور، فالترقيم مكمّل زي ما هو (١، ٢، ٤، ٥…) ومش هنعيد ترقيم الباقي."),
+                      "section")
+
 
 YEARS = [("current", "مواد سنتك", "second-year.html"),
          ("first", "السنة الأولى", "first-year.html")]
@@ -135,7 +158,8 @@ def lec_text(c, n):
 
 def counts(c):
     n_lec = course_lec_count(c)
-    n_sec = len(c.get("sections") or [])
+    secs = c.get("sections") or []
+    n_sec = len({i.get("grp") for i in secs}) if any("grp" in i for i in secs) else len(secs)
     n_pra = len(c.get("practice") or [])
     n_tut = len(c.get("tutorials") or [])
     n_pend = len(c.get("pending") or [])
@@ -204,7 +228,8 @@ door_page("second-year.html", "مواد سنتك", "current",
 
 for c in data["courses"]:
     n_lec = course_lec_count(c)
-    n_sec = len(c.get("sections") or [])
+    secs = c.get("sections") or []
+    n_sec = len({i.get("grp") for i in secs}) if any("grp" in i for i in secs) else len(secs)
     n_pra = len(c.get("practice") or [])
     n_tut = len(c.get("tutorials") or [])
     bits = []
@@ -235,6 +260,8 @@ for c in data["courses"]:
     body = (f"<a class=\"back\" href=\"{back}\">← {back_label}</a>\n"
             f"<h1>{html.escape(c['name'])}</h1>\n"
             f"<p class=\"sub\">{sub_bits}</p>\n")
+    if c.get("sections_first"):
+        body += sections_html(c)
     lec = {l["n"]: l for l in (c.get("lectures") or [])}
     pend = set(c.get("pending") or [])
     top = max(list(lec) + list(pend) + [0])
@@ -266,10 +293,8 @@ for c in data["courses"]:
         body += ("<h2 class=\"group\">المحاضرات</h2>\n<ol class=\"lectures\">"
                  f"<li class=\"gap\">{EMPTY}</li></ol>\n")
     body += group_html(c, "tutorials", "التوتوريالز", "", "tutorial")
-    body += group_html(c, "sections", "السكاشن",
-                       c.get("sections_note",
-                             "مفيش سكشن ٣ في ملفات الدكتور، فالترقيم مكمّل زي ما هو (١، ٢، ٤، ٥…) ومش هنعيد ترقيم الباقي."),
-                       "section")
+    if not c.get("sections_first"):
+        body += sections_html(c)
     body += group_html(c, "practice", "البراكتس — ٥٠ حالة",
                        "البراكتس مقسوم جزئين، كل جزء بياخد نص الحالات بالترتيب (١–٢٥ و٢٦–٥٠).",
                        "practice")
