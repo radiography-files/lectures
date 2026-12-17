@@ -62,7 +62,7 @@ def item_html(course, item, kind, badge=None):
             "<div class=\"head\">"
             f"<span class=\"num\">{(badge if badge is not None else item['n']):02d}</span>"
             f"<div><h2 class=\"ltitle\">{html.escape(item['title'])}</h2>"
-            f"<div class=\"meta\">{label}{'' if item.get('grp') else ' ' + str(shown)} · {html.escape(item.get('dur',''))}{tag}</div></div>"
+            f"<div class=\"meta\">{label}{'' if (item.get('grp') or item.get('nonum')) else ' ' + str(shown)} · {html.escape(item.get('dur',''))}{tag}</div></div>"
             "</div>"
             f"{note}{desc}"
             f"<video{land} controls preload=\"none\" playsinline poster=\"{item['thumb']}\" src=\"{url}\"></video>"
@@ -262,6 +262,9 @@ for c in data["courses"]:
             f"<p class=\"sub\">{sub_bits}</p>\n")
     if c.get("sections_first"):
         body += sections_html(c)
+        for extra in (c.get("extras_after_sections") or []):
+            body += group_html(c, extra["key"], extra["heading"], extra.get("note", ""),
+                               extra.get("kind", "section"))
     lec = {l["n"]: l for l in (c.get("lectures") or [])}
     pend = set(c.get("pending") or [])
     top = max(list(lec) + list(pend) + [0])
