@@ -1937,13 +1937,13 @@
           "desc": "المحاضرة ٧ — محتويات المحاضرة · إيه هي الشبكة · Wired vs Wireless · فوائد الشبكات · أنواع الشبكات · توبولوجي الشبكة (Bus و Ring) · تطبيقات الشبكات · معماريات الشبكات (Client/Server و Peer-to-Peer و LAN و WAN) · وسائط النقل (Digital و Analog والكابلات واللاسلكي) · التوصيلات · البروتوكولات (TCP/IP و Ethernet) · الإنترنت ومزوّدي الخدمة والـ WWW · مين بيحكم الإنترنت · عناوين IP."
         },
         {
-          "n": 141,
           "lec": 8,
-          "title": "المحاضرة ٨: الإنترنت والـ World Wide Web (Internet & WWW)",
-          "file": "videos/computer-skills/lecture-08.mp4",
-          "dur": "20:01",
-          "thumb": "thumbs/computer-skills-lecture-08.jpg",
-          "desc": "المحاضرة ٨ عن الإنترنت والـ World Wide Web: الفرق بين الإنترنت كشبكة عالمية والـ WWW كخدمة عليها، وإزاي بيتم تطوير website بالـ HTML tags وبنية الصفحة (head و body)، والـ File Transfer Protocol (FTP) واستخداماته في نقل الملفات، والأجهزة اللي بتشغّل الشبكة: الـ switch اللي بيبعت الداتا لجهاز واحد بس، والـ hub اللي بيبعتها لكل الأجهزة، والـ router اللي بيوصّل شبكتين أو أكتر ويوجّه الترافيك على الإنترنت، وتعريف الـ URL والـ home page والـ web site."
+          "n": 1,
+          "title": "المحاضرة ٨: Internet & WWW — الشبكة المنزلية وخدمات الإنترنت والويب وصفحته والبرمجة والبريد وFTP",
+          "file": "videos/computer-skills/lecture-08-full.mp4",
+          "dur": "16:20",
+          "thumb": "thumbs/computer-skills-lecture-08-full.jpg",
+          "desc": "المحاضرة ٨ — محتويات المحاضرة · الإنترنت · أجهزة الشبكة المنزلية (المودم والسويتش والراوتر والـ wireless access point) · خدمات الإنترنت · الـ World Wide Web وخوادم الويب · المتصفحات · إزاي تعمل موقع: HTML و CSS و JavaScript والـ Front-End · البريد الإلكتروني · نقل الملفات FTP."
         },
         {
           "lec": 9,
