@@ -2646,6 +2646,12 @@
       "count_cards": true,
       "extras": [
         {
+          "key": "labs",
+          "heading": "اللابـات",
+          "note": "لابات المادة على سلايدات الدكتور، بالترتيب.",
+          "kind": "section"
+        },
+        {
           "key": "part1",
           "heading": "الجزء الأول",
           "note": "٢٥ كارت — ملخص المراجعة والمحطات الأولى، بالترتيب.",
@@ -3046,7 +3052,39 @@
           "thumb": "thumbs/electrical-prs-25.jpg"
         }
       ],
-      "count_cards_with_lectures": true
+      "count_cards_with_lectures": true,
+      "labs": [
+        {
+          "n": 1,
+          "label": "لاب",
+          "title": "لاب ١: مقدمة إلى معمل الكهرباء",
+          "file": "videos/electrical/labs/lab-01.mp4",
+          "dur": "3:12",
+          "land": true,
+          "thumb": "thumbs/electrical-lab-01.jpg",
+          "desc": "أول لاب في المادة على سلايدات الدكتور: مقدمة وأهداف اللاب، والأدوات والخطوات، وأمثلة على قراءة أكواد ألوان المقاومات وخطوات القياس والنتيجة."
+        },
+        {
+          "n": 2,
+          "label": "لاب",
+          "title": "لاب ٢: المقاومات على التوالي والتوازي",
+          "file": "videos/electrical/labs/lab-02.mp4",
+          "dur": "3:10",
+          "land": true,
+          "thumb": "thumbs/electrical-lab-02.jpg",
+          "desc": "اللاب الثاني: مقدمة اللاب وقواعد التوصيل على التوالي والتوازي، ونتائج التجربة واستنتاجها — المقاومة في التوالي بتزيد بعدد المقاومات وفي التوازي بتقل وبتفضل أقل من أصغر مقاومة، والنتايج التجريبية قريبة من الحسابات النظرية."
+        },
+        {
+          "n": 3,
+          "label": "لاب",
+          "title": "لاب ٣: قانون أوم",
+          "file": "videos/electrical/labs/lab-03.mp4",
+          "dur": "2:03",
+          "land": true,
+          "thumb": "thumbs/electrical-lab-03.jpg",
+          "desc": "اللاب الثالث: مقدمة اللاب وقانون أوم، والأدوات اللي محتاجينها (مقاومات، LED، أسلاك توصيل، بورد، مصدر قدرة)، والخطوات والنتيجة."
+        }
+      ]
     },
     {
       "slug": "basic-radiation-technique",
