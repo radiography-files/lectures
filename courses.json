@@ -1868,181 +1868,19 @@
     },
     {
       "slug": "computer-skills",
-      "name": "Computer Skills",
-      "ar": "الحاسب الآلي",
+      "name": "مهارات الحاسب (OFRS105)",
+      "ar": "",
       "year": "first",
       "repo": "lectures",
       "lectures": [
         {
           "lec": 1,
           "n": 1,
-          "title": "المقدمة: مهارات الحاسب (Computer Fundamentals)",
-          "desc": "أول سلايد في المادة: عنوان المحاضرة والهدف منها.",
-          "file": "videos/computer-skills/lecture-01-card-01.mp4",
-          "dur": "0:45",
-          "thumb": "thumbs/computer-skills-lecture-01-card-01.jpg"
-        },
-        {
-          "lec": 1,
-          "n": 2,
-          "title": "نتائج التعلم (Learning Outcomes)",
-          "desc": "اللي المفروض تخرج بيه من المحاضرة الأولى.",
-          "file": "videos/computer-skills/lecture-01-card-02.mp4",
-          "dur": "0:55",
-          "thumb": "thumbs/computer-skills-lecture-01-card-02.jpg"
-        },
-        {
-          "lec": 1,
-          "n": 3,
-          "title": "نتائج التعلم — تكملة",
-          "desc": "باقي نتائج التعلم اللي المفروض تخرج بيها.",
-          "file": "videos/computer-skills/lecture-01-card-03.mp4",
-          "dur": "0:42",
-          "thumb": "thumbs/computer-skills-lecture-01-card-03.jpg"
-        },
-        {
-          "lec": 1,
-          "n": 4,
-          "title": "محتويات المحاضرة (Table of contents)",
-          "desc": "عرض لعناصر المحاضرة بالترتيب.",
-          "file": "videos/computer-skills/lecture-01-card-04.mp4",
-          "dur": "0:44",
-          "thumb": "thumbs/computer-skills-lecture-01-card-04.jpg"
-        },
-        {
-          "lec": 1,
-          "n": 5,
-          "title": "محتويات المحاضرة — تكملة",
-          "desc": "باقي عناصر المحاضرة.",
-          "file": "videos/computer-skills/lecture-01-card-05.mp4",
-          "dur": "0:43",
-          "thumb": "thumbs/computer-skills-lecture-01-card-05.jpg"
-        },
-        {
-          "lec": 1,
-          "n": 6,
-          "title": "خطة المادة (Course Plan)",
-          "desc": "خطة المحاضرات على الترم.",
-          "file": "videos/computer-skills/lecture-01-card-06.mp4",
-          "dur": "1:06",
-          "thumb": "thumbs/computer-skills-lecture-01-card-06.jpg"
-        },
-        {
-          "lec": 1,
-          "n": 7,
-          "title": "الكتب المرجعية (Text Books)",
-          "desc": "الكتب والمراجع اللي المادة ماشية عليها.",
-          "file": "videos/computer-skills/lecture-01-card-07.mp4",
-          "dur": "0:52",
-          "thumb": "thumbs/computer-skills-lecture-01-card-07.jpg"
-        },
-        {
-          "lec": 1,
-          "n": 8,
-          "title": "التقييم والدرجات (Assessments)",
-          "desc": "توزيع الدرجات وطرق التقييم.",
-          "file": "videos/computer-skills/lecture-01-card-08.mp4",
-          "dur": "0:52",
-          "thumb": "thumbs/computer-skills-lecture-01-card-08.jpg"
-        },
-        {
-          "lec": 1,
-          "n": 9,
-          "title": "رسائل مهمة للطلبة (Important Messages)",
-          "desc": "نصايح وتعليمات الدكتور للطلبة.",
-          "file": "videos/computer-skills/lecture-01-card-09.mp4",
-          "dur": "0:48",
-          "thumb": "thumbs/computer-skills-lecture-01-card-09.jpg"
-        },
-        {
-          "lec": 1,
-          "n": 10,
-          "title": "الإنسان والكمبيوتر (Human & Computer)",
-          "desc": "الفرق بين قدرات الإنسان والكمبيوتر والمقارنة بينهم.",
-          "file": "videos/computer-skills/lecture-01-card-10.mp4",
-          "dur": "0:46",
-          "thumb": "thumbs/computer-skills-lecture-01-card-10.jpg"
-        },
-        {
-          "lec": 1,
-          "n": 11,
-          "title": "مجالات استخدام الكمبيوتر (Computer Study)",
-          "desc": "الكمبيوتر دخل في كل حاجة: الطب والتعليم والصناعة والبنوك.",
-          "file": "videos/computer-skills/lecture-01-card-11.mp4",
-          "dur": "0:52",
-          "thumb": "thumbs/computer-skills-lecture-01-card-11.jpg"
-        },
-        {
-          "lec": 1,
-          "n": 12,
-          "title": "مكونات الكمبيوتر (Computer Components)",
-          "desc": "الكمبيوتر = عتاد (hardware) + برمجيات (software).",
-          "file": "videos/computer-skills/lecture-01-card-12.mp4",
-          "dur": "0:54",
-          "thumb": "thumbs/computer-skills-lecture-01-card-12.jpg"
-        },
-        {
-          "lec": 1,
-          "n": 13,
-          "title": "العتاد — تعريفه (Hardware)",
-          "desc": "العتاد هو الأجزاء المادية اللي بتتشاف وتتلمس.",
-          "file": "videos/computer-skills/lecture-01-card-13.mp4",
-          "dur": "0:58",
-          "thumb": "thumbs/computer-skills-lecture-01-card-13.jpg"
-        },
-        {
-          "lec": 1,
-          "n": 14,
-          "title": "العتاد — مكوناته ومسار البيانات (Hardware)",
-          "desc": "مسار البيانات من الإدخال (keyboard و mouse) للمعالج والذاكرة للإخراج (monitor و printer).",
-          "file": "videos/computer-skills/lecture-01-card-14.mp4",
-          "dur": "0:58",
-          "thumb": "thumbs/computer-skills-lecture-01-card-14.jpg"
-        },
-        {
-          "lec": 1,
-          "n": 15,
-          "title": "أنواع البيانات (Text و Number و Image و Audio و Video)",
-          "desc": "أشكال البيانات اللي الكمبيوتر بيتعامل معاها.",
-          "file": "videos/computer-skills/lecture-01-card-15.mp4",
-          "dur": "0:52",
-          "thumb": "thumbs/computer-skills-lecture-01-card-15.jpg"
-        },
-        {
-          "lec": 1,
-          "n": 16,
-          "title": "لغة الآلة (Machine Language)",
-          "desc": "الكمبيوتر بيفهم لغة الآلة بس (0 و 1).",
-          "file": "videos/computer-skills/lecture-01-card-16.mp4",
-          "dur": "1:04",
-          "thumb": "thumbs/computer-skills-lecture-01-card-16.jpg"
-        },
-        {
-          "lec": 1,
-          "n": 17,
-          "title": "البرمجيات — تعريفها (Software)",
-          "desc": "البرمجيات هي البرامج والتطبيقات اللي بتشغّل العتاد.",
-          "file": "videos/computer-skills/lecture-01-card-17.mp4",
-          "dur": "1:01",
-          "thumb": "thumbs/computer-skills-lecture-01-card-17.jpg"
-        },
-        {
-          "lec": 1,
-          "n": 18,
-          "title": "البرمجيات — أنواعها (Software)",
-          "desc": "تقسيم البرمجيات: نظام وتطبيقات ولغات برمجة.",
-          "file": "videos/computer-skills/lecture-01-card-18.mp4",
-          "dur": "0:50",
-          "thumb": "thumbs/computer-skills-lecture-01-card-18.jpg"
-        },
-        {
-          "lec": 1,
-          "n": 19,
-          "title": "خاتمة المحاضرة",
-          "desc": "آخر سلايد في المحاضرة.",
-          "file": "videos/computer-skills/lecture-01-card-19.mp4",
-          "dur": "0:56",
-          "thumb": "thumbs/computer-skills-lecture-01-card-19.jpg"
+          "title": "المحاضرة ١: Computer Fundamentals — خطة المقرر والعتاد والبرمجيات",
+          "file": "videos/databases/lecture-01-computer-fundamentals.mp4",
+          "dur": "16:43",
+          "thumb": "thumbs/databases-01.jpg",
+          "desc": "المحاضرة ١ — خطة المقرر ومقدمة الحاسب: أهداف المقرر · خطة المقرر · الكتب المرجعية · التقييم · الحاسب مقابل الإنسان · مهارات الحاسب · مكونات الكمبيوتر · العتاد (Hardware) · لغة الإنسان ولغة الآلة · البرمجيات (Software)."
         },
         {
           "lec": 2,
@@ -3116,6 +2954,15 @@
           "thumb": "thumbs/computer-skills-lecture-05-card-38.jpg"
         },
         {
+          "lec": 6,
+          "n": 1,
+          "title": "المحاضرة ٦: مقدمة قواعد البيانات ونظم إدارتها ولاب",
+          "file": "videos/databases/lecture-06-intro-to-databases-and-dbms-lab.mp4",
+          "dur": "23:05",
+          "thumb": "thumbs/databases-06.jpg",
+          "desc": "المحاضرة ٦ — ٣٣ سلايد = ٣٣ كليب. النظري (١–٢٢): مقدمة المحاضرة · أهداف المحاضرة · سؤال الحالة: داتا ولا معلومة · الداتا مقابل المعلومة · مثال داتا داخلة ومعلومة خارجة · تعريف قاعدة البيانات · الجداول والصفوف والأعمدة · مثال قاعدة بيانات علائقية · نظام إدارة قواعد البيانات · مصطلحات الكمبيوتر الأساسية · سؤال الحالة التاني · تحولات الحوسبة · السبعينات: المينفريم · التمانينات: الديسكتوب · التسعينات: كلاينت سيرفر · الألفينات: الحوسبة الشبكية · العشرية التانية: الحوسبة السحابية · خط زمن قواعد البيانات ١ · خط زمن قواعد البيانات ٢ · أمثلة: مدارس وبنوك وطيران · أمثلة: اتصالات وتمويل وموارد بشرية · ملخص المحاضرة. اللاب (٢٣–٣٣): فاصل: الجزء التاني اللاب · أهداف اللاب · نظام الملفات مقابل نظام الإدارة · مكونات نظام الإدارة الأساسية · أنواع أنظمة إدارة القواعد · تشغيل قاعدة البيانات في اللاب · تمرين ١: استكشاف النظام · تمرين ٢: إنشاء الجداول والإدخال · تمرين ٣: الاستعلام والتعديل · أسئلة المراجعة والتاسك · توزيع الدرجات."
+        },
+        {
           "n": 139,
           "lec": 7,
           "title": "المحاضرة ٧: شبكات الحاسب (Computer Networks) — الجزء الأول",
@@ -3141,6 +2988,15 @@
           "dur": "20:01",
           "thumb": "thumbs/computer-skills-lecture-08.jpg",
           "desc": "المحاضرة ٨ عن الإنترنت والـ World Wide Web: الفرق بين الإنترنت كشبكة عالمية والـ WWW كخدمة عليها، وإزاي بيتم تطوير website بالـ HTML tags وبنية الصفحة (head و body)، والـ File Transfer Protocol (FTP) واستخداماته في نقل الملفات، والأجهزة اللي بتشغّل الشبكة: الـ switch اللي بيبعت الداتا لجهاز واحد بس، والـ hub اللي بيبعتها لكل الأجهزة، والـ router اللي بيوصّل شبكتين أو أكتر ويوجّه الترافيك على الإنترنت، وتعريف الـ URL والـ home page والـ web site."
+        },
+        {
+          "lec": 9,
+          "n": 1,
+          "title": "المحاضرة ٩: أساسيات HTML وأول صفحة",
+          "file": "videos/databases/lecture-09-html-basics-first-page.mp4",
+          "dur": "10:11",
+          "thumb": "thumbs/databases-09.jpg",
+          "desc": "المحاضرة ٩ — ١٥ سلايد = ١٥ كليب: مقدمة المحاضرة · يعني إيه HTML · إزاي الصفحة بتوصل لك · هيكل مستند HTML · الوسوم والعناصر · العناوين والفقرات · اللينكات والصور · القوايم · الجداول · تجميع أول صفحة · ملخص وتدريب · سؤال ١: إيه الناتج · سؤال ٢: إيه الناتج · سؤال ٣: اكتب الكود · نهاية المحاضرة."
         },
         {
           "n": 142,
@@ -4616,40 +4472,10 @@
       "ar": "قواعد البيانات",
       "repo": "lectures",
       "year": "first",
-      "pending": [
-        2,
-        3,
-        4,
-        5,
-        7,
-        8
-      ],
-      "lectures": [
-        {
-          "n": 1,
-          "title": "المحاضرة ١: Computer Fundamentals — خطة المقرر والعتاد والبرمجيات",
-          "file": "videos/databases/lecture-01-computer-fundamentals.mp4",
-          "dur": "16:43",
-          "thumb": "thumbs/databases-01.jpg",
-          "desc": "المحاضرة ١ — خطة المقرر ومقدمة الحاسب: أهداف المقرر · خطة المقرر · الكتب المرجعية · التقييم · الحاسب مقابل الإنسان · مهارات الحاسب · مكونات الكمبيوتر · العتاد (Hardware) · لغة الإنسان ولغة الآلة · البرمجيات (Software)."
-        },
-        {
-          "n": 6,
-          "title": "المحاضرة ٦: مقدمة قواعد البيانات ونظم إدارتها ولاب",
-          "file": "videos/databases/lecture-06-intro-to-databases-and-dbms-lab.mp4",
-          "dur": "23:05",
-          "thumb": "thumbs/databases-06.jpg",
-          "desc": "المحاضرة ٦ — ٣٣ سلايد = ٣٣ كليب. النظري (١–٢٢): مقدمة المحاضرة · أهداف المحاضرة · سؤال الحالة: داتا ولا معلومة · الداتا مقابل المعلومة · مثال داتا داخلة ومعلومة خارجة · تعريف قاعدة البيانات · الجداول والصفوف والأعمدة · مثال قاعدة بيانات علائقية · نظام إدارة قواعد البيانات · مصطلحات الكمبيوتر الأساسية · سؤال الحالة التاني · تحولات الحوسبة · السبعينات: المينفريم · التمانينات: الديسكتوب · التسعينات: كلاينت سيرفر · الألفينات: الحوسبة الشبكية · العشرية التانية: الحوسبة السحابية · خط زمن قواعد البيانات ١ · خط زمن قواعد البيانات ٢ · أمثلة: مدارس وبنوك وطيران · أمثلة: اتصالات وتمويل وموارد بشرية · ملخص المحاضرة. اللاب (٢٣–٣٣): فاصل: الجزء التاني اللاب · أهداف اللاب · نظام الملفات مقابل نظام الإدارة · مكونات نظام الإدارة الأساسية · أنواع أنظمة إدارة القواعد · تشغيل قاعدة البيانات في اللاب · تمرين ١: استكشاف النظام · تمرين ٢: إنشاء الجداول والإدخال · تمرين ٣: الاستعلام والتعديل · أسئلة المراجعة والتاسك · توزيع الدرجات."
-        },
-        {
-          "n": 9,
-          "title": "المحاضرة ٩: أساسيات HTML وأول صفحة",
-          "file": "videos/databases/lecture-09-html-basics-first-page.mp4",
-          "dur": "10:11",
-          "thumb": "thumbs/databases-09.jpg",
-          "desc": "المحاضرة ٩ — ١٥ سلايد = ١٥ كليب: مقدمة المحاضرة · يعني إيه HTML · إزاي الصفحة بتوصل لك · هيكل مستند HTML · الوسوم والعناصر · العناوين والفقرات · اللينكات والصور · القوايم · الجداول · تجميع أول صفحة · ملخص وتدريب · سؤال ١: إيه الناتج · سؤال ٢: إيه الناتج · سؤال ٣: اكتب الكود · نهاية المحاضرة."
-        }
-      ]
+      "pending": [],
+      "lectures": [],
+      "hidden": true,
+      "redirect_to": "computer-skills.html"
     }
   ]
 }

@@ -40,12 +40,13 @@ footer{margin-top:40px;color:#6c7c9a;font-size:.8rem;text-align:center}
 .note{background:#131c2e;border:1px dashed #24334f;border-radius:14px;padding:14px;color:#93a4c4;font-size:.88rem;margin-top:22px}
 """
 
-def page(title, body):
+def page(title, body, refresh=None):
     return ("<!doctype html>\n<html lang=\"ar\" dir=\"rtl\">\n<head>\n"
             "<meta charset=\"utf-8\">\n"
             "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n"
             "<meta name=\"theme-color\" content=\"#0b1220\">\n"
-            f"<title>{html.escape(title)}</title>\n<style>{CSS}</style>\n</head>\n<body>\n"
+            + (f"<meta http-equiv=\"refresh\" content=\"0;url={refresh}\">\n" if refresh else "")
+            + f"<title>{html.escape(title)}</title>\n<style>{CSS}</style>\n</head>\n<body>\n"
             f"<div class=\"wrap\">{body}</div>\n</body>\n</html>\n")
 
 def item_html(course, item, kind, badge=None):
@@ -98,6 +99,24 @@ def lecture_count(items):
     if any("lec" in i for i in items):
         return len({i.get("lec", i["n"]) for i in items})
     return len(items)
+
+
+def dur_secs(d):
+    try:
+        parts = [int(x) for x in str(d).split(":")]
+    except Exception:
+        return 0
+    s = 0
+    for v in parts:
+        s = s * 60 + v
+    return s
+
+
+def card_chip(items):
+    """A lecture that is a set of short cards gets a card count; a full lecture gets none."""
+    if items and max(dur_secs(i.get("dur", "")) for i in items) >= 180:
+        return ""
+    return f"{len(items)} كارت"
 
 
 def course_lec_count(c):
@@ -199,6 +218,14 @@ for c in data["courses"]:
         bits.append(f"{n_tut} توتوريال")
     back = "first-year.html" if c.get("year") == "first" else "second-year.html"
     back_label = "السنة الأولى" if c.get("year") == "first" else "مواد سنتك"
+    if c.get("redirect_to"):
+        target = c["redirect_to"]
+        body = (f"<h1>{html.escape(c['name'])}</h1>\n"
+                "<p class=\"sub\">الصفحة دي اتدمجت في صفحة المقرر، وكل المحاضرات بقت هناك.</p>\n"
+                f"<a class=\"back\" href=\"{target}\">افتح صفحة المقرر ←</a>\n"
+                "<footer>Designed by Omar Khaled · @aimo011</footer>")
+        (out / f"{c['slug']}.html").write_text(page(c["name"], body, refresh=target), encoding="utf-8")
+        continue
     sub_bits = " · ".join([x for x in [html.escape(c.get("ar") or "")] + bits if x])
     if c.get("count_cards"):
         total = sum(len(c.get(k) or []) for k in
@@ -222,8 +249,9 @@ for c in data["courses"]:
             if not items:
                 rows.append(f"<li class=\"gap\">محاضرة {lec_no} — قريباً</li>")
                 continue
+            chip = card_chip(items)
             rows.append(f"<li class=\"lechead\"><h2 class=\"group\">المحاضرة {lec_no}"
-                        f"<span class=\"count\">{len(items)} كارت</span></h2></li>")
+                        + (f"<span class=\"count\">{chip}</span>" if chip else "") + "</h2></li>")
             for k, it in enumerate(items, 1):
                 rows.append(item_html(c, it, "lecture", badge=k))
     else:
