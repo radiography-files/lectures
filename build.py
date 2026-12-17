@@ -124,7 +124,7 @@ def counts(c):
     n_cards = sum(len(c.get(k) or []) for k in card_keys)
     parts = []
     if n_pend:
-        parts.append(f"{lec_text(c, n_lec)} من {lec_text(c, n_lec + n_pend)}")
+        parts.append(f"{n_lec} من {lec_text(c, n_lec + n_pend)}")
     elif n_lec:
         parts.append(lec_text(c, n_lec))
     if n_sec:
