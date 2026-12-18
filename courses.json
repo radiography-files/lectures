@@ -1873,7 +1873,107 @@
         }
       ],
       "revision_heading": "العملي / المراجعة",
-      "revision_note": "باك العملي والمراجعة للامتحان، ٧٩ كارت بالترتيب."
+      "revision_note": "باك العملي والمراجعة للامتحان، ٧٩ كارت بالترتيب.",
+      "qa": [
+        {
+          "n": 1,
+          "label": "أسئلة",
+          "title": "أسئلة الموجات",
+          "file": "videos/physics/qa/waves-questions.mp4",
+          "dur": "3:15",
+          "thumb": "thumbs/physics-waves-questions.jpg",
+          "desc": "حل أسئلة الموجات: الطول الموجي والتردد والسرعة والعلاقة بينهم، والموجات الموقوفة والعُقد والبطون، والفرق بين الموجات المستعرضة والطولية."
+        },
+        {
+          "n": 2,
+          "label": "أسئلة",
+          "title": "الوحدات والأبعاد",
+          "file": "videos/physics/qa/units-dimensions.mp4",
+          "dur": "2:34",
+          "thumb": "thumbs/physics-units-dimensions.jpg",
+          "desc": "أسئلة الوحدات والأبعاد: تحويل الوحدات، وتحليل الأبعاد للتحقق من المعادلات، ووحدات النظام الدولي للكميات الأساسية والمشتقة."
+        },
+        {
+          "n": 3,
+          "label": "أسئلة",
+          "title": "الثرموديناميك",
+          "file": "videos/physics/qa/thermodynamics.mp4",
+          "dur": "2:35",
+          "thumb": "thumbs/physics-thermodynamics.jpg",
+          "desc": "أسئلة الثرموديناميك: الحرارة والشغل والقانون الأول، والتمدد الحراري، وتغيرات الحالة."
+        },
+        {
+          "n": 4,
+          "label": "أسئلة",
+          "title": "أدوات القياس (فيرنيير/ميكروميتر)",
+          "file": "videos/physics/qa/measuring-tools.mp4",
+          "dur": "2:53",
+          "land": true,
+          "thumb": "thumbs/physics-measuring-tools.jpg",
+          "desc": "أدوات القياس في الفيزيا: الفيرنيير كاليبر والميكروميتر، وقراءة التدريج والتدريج الفرعي وحساب الدقة، وأمثلة على قراءات وأخطاء القياس."
+        },
+        {
+          "n": 5,
+          "label": "أسئلة",
+          "title": "الحرارة النوعية",
+          "file": "videos/physics/qa/specific-heat.mp4",
+          "dur": "3:01",
+          "land": true,
+          "thumb": "thumbs/physics-specific-heat.jpg",
+          "desc": "الحرارة النوعية: قانون Q = mcΔT، وطرق حساب الحرارة الممتصة والمفقودة، ومسائل الخلط والتوازن الحراري."
+        }
+      ],
+      "bank": [
+        {
+          "n": 1,
+          "label": "بنك",
+          "title": "بنك المراجعة — جزء ١",
+          "file": "videos/physics/bank/review-bank-1.mp4",
+          "dur": "7:27",
+          "thumb": "thumbs/physics-review-bank-1.jpg",
+          "desc": "نص بنك المراجعة: أسئلة متتابعة على المنهج بالحل."
+        },
+        {
+          "n": 2,
+          "label": "بنك",
+          "title": "بنك المراجعة — جزء ٢",
+          "file": "videos/physics/bank/review-bank-2.mp4",
+          "dur": "2:42",
+          "thumb": "thumbs/physics-review-bank-2.jpg",
+          "desc": "تكمِلة بنك المراجعة: باقي الأسئلة بالحل."
+        }
+      ],
+      "pack": [
+        {
+          "n": 1,
+          "label": "باك",
+          "title": "باك العملي — ٩ محطات",
+          "file": "videos/physics/pack/practical-pack.mp4",
+          "dur": "5:54",
+          "thumb": "thumbs/physics-practical-pack.jpg",
+          "desc": "باك العملي في الفيزيا: ٩ محطات بالشرح والحل."
+        }
+      ],
+      "extras": [
+        {
+          "key": "qa",
+          "heading": "أسئلة وتمارين",
+          "note": "أسئلة المحاضرات وأدوات القياس، بالترتيب.",
+          "kind": "section"
+        },
+        {
+          "key": "bank",
+          "heading": "بنك المراجعة",
+          "note": "بنك مراجعة الفيزيا، جزءين.",
+          "kind": "section"
+        },
+        {
+          "key": "pack",
+          "heading": "باك العملي",
+          "note": "باك العملي — ٩ محطات.",
+          "kind": "section"
+        }
+      ]
     },
     {
       "slug": "public-administration",
