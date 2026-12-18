@@ -1057,6 +1057,81 @@
           "thumb": "thumbs/mechanics-lecture-13.jpg",
           "desc": "المحاضرة ٨ تطبيقية على الميكانيكا الحيوية (applied biomechanics for health sciences): جسم الإنسان كنظام ميكانيكي — العظام والمفاصل والعضلات والأحمال الخارجية بتتمثّل بنماذج ميكانيكية مبسّطة، والمفاصل كمحاور دوران، والعضلات بتنتج قوى من خلال الأوتار، والـ free-body diagrams لعزل الجزء اللي بندرسه وإظهار القوى الخارجية بس، وأنواع الروافع (levers) في جسم الإنسان الأول والتاني والتالت بأمثلة زي بسط الرقبة والوقوف على أطراف الأصابع وثني الكوع، وعزم القوة عند المفصل M = F × d⊥ مع مثال محلول على عزم ثني الكوع (20 N × 0.30 m = 6 N·m)، وبعدها التوازن والوضعية والثبات (balance و posture و stability)، وبينتهي بميكانيكا المشي (gait biomechanics): مراحل دورة المشي والـ ground reaction force وعزوم المفاصل والتطبيقات الإكلينيكية."
         }
+      ],
+      "sections": [
+        {
+          "n": 2,
+          "label": "سكشن",
+          "title": "سكشن ٢: تحويلات الوحدات",
+          "file": "videos/mechanics/sections/section-02-unit-conversions.mp4",
+          "dur": "2:21",
+          "thumb": "thumbs/mechanics-section-02.jpg",
+          "desc": "سكشن ٢ ميكانيكا: تحويل الوحدات بين الأنظمة، والبعد والوحدات المشتقة، وتمارين تحويل بالخطوات."
+        },
+        {
+          "n": 4,
+          "label": "سكشن",
+          "title": "سكشن ٤: متوازي الأضلاع",
+          "file": "videos/mechanics/sections/section-04-parallelogram.mp4",
+          "dur": "3:06",
+          "thumb": "thumbs/mechanics-section-04.jpg",
+          "desc": "سكشن ٤ ميكانيكا: جمع متجهين بقاعدة متوازي الأضلاع، والزاوية بين المتجهين والمحصلة."
+        },
+        {
+          "n": 5,
+          "label": "سكشن",
+          "title": "سكشن ٥: المتجهات والمحصلة",
+          "file": "videos/mechanics/sections/section-05-vectors-resultant.mp4",
+          "dur": "4:09",
+          "thumb": "thumbs/mechanics-section-05.jpg",
+          "desc": "سكشن ٥ ميكانيكا: تحليل المتجهات ومحصلة عدة قوى، والمكوّنات والاتجاه."
+        }
+      ],
+      "qa": [
+        {
+          "n": 1,
+          "label": "أسئلة",
+          "title": "أسئلة الوحدات والأبعاد",
+          "file": "videos/mechanics/qa/units-mcq.mp4",
+          "dur": "1:43",
+          "thumb": "thumbs/mechanics-units-mcq.jpg",
+          "desc": "أسئلة اختيار من متعدد على الوحدات والأبعاد وقواعد تحليل الأبعاد."
+        },
+        {
+          "n": 2,
+          "label": "شيت",
+          "title": "شيت ١: البادئات والوحدات",
+          "file": "videos/mechanics/qa/sheet-1-prefixes-units.mp4",
+          "dur": "2:11",
+          "land": true,
+          "thumb": "thumbs/mechanics-sheet-1.jpg",
+          "desc": "شيت ١ ميكانيكا: البادئات (kilo/milli/micro وغيرها) وتحويل الوحدات بينها."
+        }
+      ],
+      "notes": [
+        {
+          "n": 1,
+          "label": "نوت",
+          "title": "محاضرة ١ — نوت بإيد",
+          "file": "videos/mechanics/notes/lecture-01-handwritten.mp4",
+          "dur": "4:20",
+          "thumb": "thumbs/mechanics-lecture-01-notes.jpg",
+          "desc": "محاضرة ١ ميكانيكا من النوت المكتوب بالإيد: مقدمة الميكانيكا والميكانيكا الحيوية والكميات الأساسية."
+        }
+      ],
+      "extras": [
+        {
+          "key": "qa",
+          "heading": "أسئلة وشيتات",
+          "note": "أسئلة الوحدات والأبعاد وشيت ١.",
+          "kind": "section"
+        },
+        {
+          "key": "notes",
+          "heading": "نوت بإيد",
+          "note": "ملاحظات محاضرة ١ المكتوبة بالإيد.",
+          "kind": "section"
+        }
       ]
     },
     {
@@ -2677,6 +2752,14 @@
           "dur": "1:41",
           "thumb": "thumbs/computer-skills-week-04.jpg",
           "desc": "كويز الأسبوع ٤ في الحاسب: تعريف الـworkbook، وعنوان الخلية، والاختصارات Ctrl+Home وF2، ومربع الاسم، ومحاذاة النص والأرقام، وصيغة SUM، ومشكلة ####، وWrap Text، وتنسيق النسبة."
+        },
+        {
+          "n": 65,
+          "title": "ورقة مراجعة العملي (صفحات ٢–١٣)",
+          "file": "videos/computer-skills/practical-review-sheet.mp4",
+          "dur": "9:25",
+          "thumb": "thumbs/computer-skills-practical-review.jpg",
+          "desc": "ورقة مراجعة العملي كاملة (صفحات ٢–١٣) في ٩ كليبات: مراجعة أوامر الويندوز وواجهة الأوامر وإدارة الملفات وأساسيات الإكسل والقواعد."
         }
       ],
       "revision_heading": "العملي / المراجعة",
@@ -2691,6 +2774,16 @@
           "land": true,
           "thumb": "thumbs/computer-skills-week-05.jpg",
           "desc": "الأسبوع ٥ حاسب — تطبيقات الإكسل المتقدمة: دوال ومنطق ورسومات، ودالة IF بشرطها وقيمتيها والعمليات المنطقية، والأخطاء الشائعة وحلولها (#### و#NAME? و#DIV/0! و#VALUE! و#REF!) وإظهار الصيغة."
+        },
+        {
+          "n": 2,
+          "label": "ورك بوك",
+          "title": "ورك بوك الأسبوع ٥",
+          "file": "videos/computer-skills/week-05-workbook.mp4",
+          "dur": "2:24",
+          "land": true,
+          "thumb": "thumbs/computer-skills-week-05-workbook.jpg",
+          "desc": "ورك بوك الأسبوع ٥: تدريبات الإكسل المتقدم خطوة بخطوة."
         }
       ],
       "extras": [
@@ -2716,6 +2809,15 @@
           "dur": "4:38",
           "thumb": "thumbs/computer-skills-bank.jpg",
           "desc": "بنك أسئلة الحاسب: موديل IPOS والداتا مقابل المعلومات ومبدأ GIGO وخصائص الكمبيوتر وأنواعه، ومعمارية المعالج ووحدة التحكم ووحدة الحساب والمسجلات ودورة الآلة ومستويات الكاش وسرعة الساعة والأنوية وعرض الناقل، وأجهزة الإدخال وتخطيطات الكيبورد وOCR والمايك والجرافيك."
+        },
+        {
+          "n": 2,
+          "label": "بنك",
+          "title": "بنك أسئلة ١٠٠ سؤال",
+          "file": "videos/computer-skills/question-bank-100.mp4",
+          "dur": "5:50",
+          "thumb": "thumbs/computer-skills-bank-100.jpg",
+          "desc": "بنك أسئلة الحاسب — ١٠٠ سؤال بالحل، في ٦ كليبات (أول كليبين على نفس الصفحة، والكارت بيوضّح الجزء)."
         }
       ]
     },
