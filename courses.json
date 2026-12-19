@@ -348,6 +348,18 @@
           "heading": "اللابات",
           "kind": "labs",
           "note": "لابات المادة والسلامة — ٥ فيديوهات، ٦٥ سلايد، ٣٢:٥٥ إجمالي."
+        },
+        {
+          "key": "week05",
+          "heading": "الأسبوع ٥",
+          "note": "وظائف الحساسات.",
+          "kind": "section"
+        },
+        {
+          "key": "week07",
+          "heading": "الأسبوع ٧",
+          "note": "أدوات الذكاء الاصطناعي في المشروع.",
+          "kind": "section"
         }
       ],
       "labs": [
@@ -391,6 +403,29 @@
           "thumb": "thumbs/mechatronics-lab-05.jpg",
           "desc": "السلامة في اللاب — ٧ سلايدات.",
           "label": "فيديو"
+        }
+      ],
+      "week05": [
+        {
+          "n": 1,
+          "label": "أسبوع",
+          "title": "الأسبوع ٥: وظائف الحساسات",
+          "file": "videos/mechatronics/weeks/week-05-sensors.mp4",
+          "dur": "3:58",
+          "land": true,
+          "thumb": "thumbs/mechatronics-week-05.jpg",
+          "desc": "وظائف الحساسات في الميكاترونكس: حساس الضوء LDR، وحساس النبض، وحساس الحرارة، وحساس الدخان، وحساس الغاز، وحساس اللون، وطريقة عمل كل واحد واستخدامه في المشروع."
+        }
+      ],
+      "week07": [
+        {
+          "n": 1,
+          "label": "أسبوع",
+          "title": "الأسبوع ٧: أدوات الذكاء الاصطناعي في المشروع",
+          "file": "videos/mechatronics/weeks/week-07-ai-tools.mp4",
+          "dur": "2:55",
+          "thumb": "thumbs/mechatronics-week-07.jpg",
+          "desc": "أدوات الذكاء الاصطناعي في مشروع Heart Rate Monitor بـArduino: إزاي تستخدمها في التصميم والكود وحل المشاكل خطوة بخطوة."
         }
       ]
     },
