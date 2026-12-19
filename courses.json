@@ -562,6 +562,15 @@
           "dur": "11:04",
           "thumb": "thumbs/anatomy-lecture-09.jpg",
           "desc": "المحاضرة التاسعة: الجمجمة والفك السفلي — عظام الجمجمة الـ 22 (21 عظمة ثابتة + mandible)، والـ sutures اللي بتربطهم كـ fibrous joints، والـ neurocranium و viscerocranium والـ calvaria، والـ normae الخمسة (verticalis و frontalis و lateralis و occipitalis و basalis) والـ coronal و sagittal و lambdoid sutures، وعظام الوجه والـ orbit والـ nasal bones والـ vomer والـ maxilla، وشكل الجمجمة في الـ AP view والخطوط اللي بتتشاف في الفيلم (sagittal suture و crista galli و cribriform plate و petrous ridge و maxillary sinus و nasal septum و base of skull)."
+        },
+        {
+          "n": 10,
+          "title": "الطرف السفلي — القدم والكاحل",
+          "file": "videos/anatomy/lower-limb-foot-ankle.mp4",
+          "dur": "4:32",
+          "land": true,
+          "thumb": "thumbs/anatomy-lower-limb-foot-ankle.jpg",
+          "desc": "الطرف السفلي — القدم والكاحل: عظام القدم (talus و calcaneus و cuboid و navicular و cuneiforms و metatarsals و phalanges) ومفصل الكاحل بين tibia و fibula و talus، والأربطة والمشاهد الإشعاعية AP و lateral."
         }
       ],
       "pending": [],
