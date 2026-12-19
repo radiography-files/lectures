@@ -295,6 +295,9 @@ for c in data["courses"]:
     elif not (c.get("tutorials") or c.get("sections") or c.get("practice") or c.get("revision") or c.get("extras")):
         body += ("<h2 class=\"group\">المحاضرات</h2>\n<ol class=\"lectures\">"
                  f"<li class=\"gap\">{EMPTY}</li></ol>\n")
+    for extra in (c.get("extras_first") or []):
+        body += group_html(c, extra["key"], extra["heading"], extra.get("note", ""),
+                           extra.get("kind", "section"))
     body += group_html(c, "tutorials", "التوتوريالز", "", "tutorial")
     if not c.get("sections_first"):
         body += sections_html(c)
@@ -304,6 +307,8 @@ for c in data["courses"]:
     body += group_html(c, "revision", c.get("revision_heading", "العملي / المراجعة"),
                        c.get("revision_note", ""), "revision")
     for extra in (c.get("extras") or []):
+        if extra.get("key") in {e["key"] for e in (c.get("extras_first") or [])}:
+            continue
         body += group_html(c, extra["key"], extra["heading"], extra.get("note", ""),
                            extra.get("kind", "revision"))
     body += "<footer>Designed by Omar Khaled · @aimo011</footer>"

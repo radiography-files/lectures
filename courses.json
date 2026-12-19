@@ -173,12 +173,6 @@
       "year": "current",
       "extras": [
         {
-          "key": "lecture10",
-          "heading": "محاضرة ١٠ — Skeletal system revision",
-          "note": "أسئلة امتحان وإجابات و٥ حالات، ٦ كليبات بالترتيب.",
-          "kind": "section"
-        },
-        {
           "key": "final_revision",
           "heading": "المراجعة النهائية",
           "note": "المراجعة النهائية على المنهج — ٥ أجزاء: الجهاز العظمي (صفحات ١–٦٧)، الصدر (٦٨–١٠٧)، البطن والخاتمة (١٠٨–١١٨).",
@@ -343,6 +337,14 @@
           "land": true,
           "thumb": "thumbs/pathology-lecture-10-clip-06.jpg",
           "desc": "مراجعة السkeletal system: ص ١١ — الحالات ٤–٥ والحلول."
+        }
+      ],
+      "extras_first": [
+        {
+          "key": "lecture10",
+          "heading": "محاضرة ١٠ — Skeletal system revision",
+          "note": "أسئلة امتحان وإجابات و٥ حالات، ٦ كليبات بالترتيب.",
+          "kind": "section"
         }
       ]
     },
