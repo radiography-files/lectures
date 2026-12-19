@@ -173,6 +173,12 @@
       "year": "current",
       "extras": [
         {
+          "key": "lecture10",
+          "heading": "محاضرة ١٠ — Skeletal system revision",
+          "note": "أسئلة امتحان وإجابات و٥ حالات، ٦ كليبات بالترتيب.",
+          "kind": "section"
+        },
+        {
           "key": "final_revision",
           "heading": "المراجعة النهائية",
           "note": "المراجعة النهائية على المنهج — ٥ أجزاء: الجهاز العظمي (صفحات ١–٦٧)، الصدر (٦٨–١٠٧)، البطن والخاتمة (١٠٨–١١٨).",
@@ -275,6 +281,68 @@
           "dur": "0:49",
           "thumb": "thumbs/pathology-practical-06.jpg",
           "desc": "العملي — الجزء ٦، صفحات ٥١–٥٢."
+        }
+      ],
+      "lecture10": [
+        {
+          "n": 1,
+          "label": "كليب",
+          "title": "مراجعة الهيكل — كليب 1",
+          "file": "videos/pathology/lecture-10/clip-01.mp4",
+          "dur": "1:11",
+          "land": true,
+          "thumb": "thumbs/pathology-lecture-10-clip-01.jpg",
+          "desc": "مراجعة السkeletal system: ص ٢ — الأسئلة ١–٤ وإجابات ١–٢."
+        },
+        {
+          "n": 2,
+          "label": "كليب",
+          "title": "مراجعة الهيكل — كليب 2",
+          "file": "videos/pathology/lecture-10/clip-02.mp4",
+          "dur": "1:02",
+          "land": true,
+          "thumb": "thumbs/pathology-lecture-10-clip-02.jpg",
+          "desc": "مراجعة السkeletal system: ص ٤ — الخلقي والوراثي، الروماتويد والفصال."
+        },
+        {
+          "n": 3,
+          "label": "كليب",
+          "title": "مراجعة الهيكل — كليب 3",
+          "file": "videos/pathology/lecture-10/clip-03.mp4",
+          "dur": "0:59",
+          "land": true,
+          "thumb": "thumbs/pathology-lecture-10-clip-03.jpg",
+          "desc": "مراجعة السkeletal system: ص ٥ — الأسئلة ٥–٨ وإجابات ٥–٦."
+        },
+        {
+          "n": 4,
+          "label": "كليب",
+          "title": "مراجعة الهيكل — كليب 4",
+          "file": "videos/pathology/lecture-10/clip-04.mp4",
+          "dur": "0:58",
+          "land": true,
+          "thumb": "thumbs/pathology-lecture-10-clip-04.jpg",
+          "desc": "مراجعة السkeletal system: ص ٧ — إجابات ٧–٨."
+        },
+        {
+          "n": 5,
+          "label": "كليب",
+          "title": "مراجعة الهيكل — كليب 5",
+          "file": "videos/pathology/lecture-10/clip-05.mp4",
+          "dur": "1:00",
+          "land": true,
+          "thumb": "thumbs/pathology-lecture-10-clip-05.jpg",
+          "desc": "مراجعة السkeletal system: ص ٨ — الحالات ١–٣."
+        },
+        {
+          "n": 6,
+          "label": "كليب",
+          "title": "مراجعة الهيكل — كليب 6",
+          "file": "videos/pathology/lecture-10/clip-06.mp4",
+          "dur": "1:01",
+          "land": true,
+          "thumb": "thumbs/pathology-lecture-10-clip-06.jpg",
+          "desc": "مراجعة السkeletal system: ص ١١ — الحالات ٤–٥ والحلول."
         }
       ]
     },
